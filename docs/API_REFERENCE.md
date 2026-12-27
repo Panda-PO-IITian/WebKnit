@@ -1,5 +1,7 @@
 # WebKnit — REST API Reference (v1 / Blocks 6–9)
 
+Production runs at https://webknit.vercel.app/api/v1. Batch requests with live checks return HTTP 400 in production. Only single scans can request DNS and RDAP. The local API can support live batches for development.
+
 - **Base URL (Local Development)**: `http://127.0.0.1:8000`
 - **API Version Prefix**: `/api/v1`
 - **Interactive OpenAPI Docs**: `/docs` (Swagger UI), `/redoc` (ReDoc), `/openapi.json`

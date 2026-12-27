@@ -2,6 +2,8 @@
 
 WebKnit checks URLs for phishing indicators and explains which signals contributed to the result. It combines a Random Forest classifier with domain and brand verification. A research dashboard lets you compare six classifiers and inspect anonymised mistakes.
 
+[Live scanner](https://webknit.vercel.app/) · [Research dashboard](https://webknit.vercel.app/research) · [Deployment guide](docs/DEPLOYMENT.md)
+
 [Getting started](#getting-started) · [Evaluation](#evaluation) · [Model card](docs/MODEL_CARD.md) · [API reference](docs/API_REFERENCE.md) · [Contributing](CONTRIBUTING.md)
 
 ![WebKnit scanner with Standard Scan and Advanced Scan controls](docs/images/scanner.png)

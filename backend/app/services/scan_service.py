@@ -389,6 +389,12 @@ class ScanService:
         """
         opts = live_checks or LiveCheckOptions()
         live_requested = opts.any_requested()
+        if live_requested and self._settings.env == "production":
+            raise WebKnitAPIError(
+                ErrorCode.INVALID_REQUEST,
+                "Batch scans are offline. Use Advanced Scan for a single address.",
+                status_code=400,
+            )
         max_batch = (
             min(self._settings.max_batch_size, self._settings.live_max_batch_size)
             if live_requested

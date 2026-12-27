@@ -1,0 +1,8 @@
+pyproject.toml
+experiments/
+notebooks/
+tests/
+docs/
+frontend/node_modules/
+frontend/dist/
+.env*

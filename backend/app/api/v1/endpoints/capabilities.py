@@ -196,7 +196,7 @@ def get_capabilities(
         threat_intel_enabled=ti_enabled,
         max_url_length=s.max_url_length,
         max_batch_size_offline=s.max_batch_size,
-        max_batch_size_live=min(s.max_batch_size, s.live_max_batch_size),
+        max_batch_size_live=0 if s.env == "production" else min(s.max_batch_size, s.live_max_batch_size),
         live_checks=live_checks,
         threat_intel_providers=providers,
     )
