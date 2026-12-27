@@ -115,7 +115,7 @@ describe("ScanResult rendering and evidence integrity", () => {
     expect(screen.getByTestId("check-status-dns")).not.toHaveTextContent(/Unavailable|Error/i);
     expect(screen.getByTestId("check-status-rdap")).toHaveTextContent(/Unavailable/i);
     expect(screen.getByTestId("check-status-tls")).toHaveTextContent(/Error/i);
-    expect(screen.getByTestId("check-status-redirect_analysis")).toHaveTextContent(/Not selected/i);
+    expect(screen.queryByTestId("check-status-redirect_analysis")).not.toBeInTheDocument();
   });
 
   it("expands Technical Details and labels raw ML score as benchmark-relative, not a calibrated probability", async () => {

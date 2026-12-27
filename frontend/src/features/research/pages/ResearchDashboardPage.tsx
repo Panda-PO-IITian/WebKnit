@@ -15,6 +15,8 @@ import { Badge } from "../../../components/ui/Badge";
 import { PublicLayout } from "../../../layouts/PublicLayout";
 import { useResearchStore, type ResearchResourceKey } from "../hooks/useResearchStore";
 import { formatLatestSourceTimestamp } from "../utils/researchFormatters";
+import { ScatterChart } from "lucide-react";
+import { PcaClusteringSection } from "../components/sections/PcaClusteringSection";
 import { DatasetMethodologySection } from "../components/sections/DatasetMethodologySection";
 import { DomainIntelligenceSection } from "../components/sections/DomainIntelligenceSection";
 import { FeatureAnalysisSection } from "../components/sections/FeatureAnalysisSection";
@@ -69,6 +71,13 @@ const SECTION_NAV: readonly SectionNavItem[] = [
     shortLabel: "Domains",
     resources: ["overview", "brands"],
     icon: Building2,
+  },
+  {
+    id: "pca-clustering",
+    label: "PCA & Clustering",
+    shortLabel: "PCA & Clustering",
+    resources: ["pca", "clustering"],
+    icon: ScatterChart,
   },
   {
     id: "findings",
@@ -279,6 +288,13 @@ export default function ResearchDashboardPage() {
               />
             )}
 
+            {activeSection === "pca-clustering" && (
+              <PcaClusteringSection
+                pca={state.pca} clustering={state.clustering}
+                onRetryPca={() => void retry("pca")}
+                onRetryClustering={() => void retry("clustering")}
+              />
+            )}
             {activeSection === "findings" && (
               <FindingsLimitationsSection
                 overview={state.overview}

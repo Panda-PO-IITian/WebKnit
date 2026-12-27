@@ -1,6 +1,6 @@
 import { Layers, Link2, Lock, ShieldCheck } from "lucide-react";
 import { Card } from "../../../components/ui/Card";
-import type { CapabilitiesResponse } from "../schemas/scanTypes";
+import type { CapabilitiesResponse, LiveCheckOptions } from "../schemas/scanTypes";
 import { BatchScannerForm } from "./BatchScannerForm";
 import { ScannerForm } from "./ScannerForm";
 import styles from "./scanner.module.css";
@@ -15,7 +15,7 @@ export interface ScannerHeroProps {
   capabilities: CapabilitiesResponse | null;
   backendReachable: boolean | null;
   isScanning: boolean;
-  onSubmitSingle: (url: string, advanced?: boolean) => void;
+  onSubmitSingle: (url: string, checks?: LiveCheckOptions, consent?: boolean) => void;
   onSubmitBatch: (urls: string[]) => void;
   onPasteNotice?: (msg: string) => void;
 }
@@ -115,9 +115,7 @@ export function ScannerHero({
               <ScannerForm
                 url={url}
                 onChangeUrl={onChangeUrl}
-                advancedAvailable={backendReachable !== false && ["dns", "rdap"].every(
-                  (key) => capabilities?.live_checks?.some((item) => item.check_name === key && item.available && !item.requires_third_party_consent),
-                )}
+                capabilities={backendReachable === false ? null : capabilities}
                 onSubmit={onSubmitSingle}
                 isScanning={isScanning}
                 maxUrlLength={maxUrlLen}
@@ -141,7 +139,7 @@ export function ScannerHero({
               No server-side scan history retained
             </span>
             <span className={styles.privacyFootItem}>
-              No visits to the submitted website
+              Standard and batch scans never visit the site
             </span>
             <span className={styles.privacyFootItem}>
               A low risk score cannot guarantee safety

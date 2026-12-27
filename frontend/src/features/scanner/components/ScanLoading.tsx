@@ -32,7 +32,7 @@ export function ScanLoading({ mode, liveChecksSelected, onCancel }: ScanLoadingP
             </p>
             <p className={styles.loadingSub}>
               {liveChecksSelected
-                ? "Advanced Scan is checking DNS and domain registration. This can take a few seconds."
+                ? "Advanced Scan is running your selected checks. This can take a few seconds."
                 : "Evaluating URL structure and domain identity offline."}
             </p>
           </div>

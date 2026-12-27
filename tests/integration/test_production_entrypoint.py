@@ -19,7 +19,9 @@ def test_production_scan_modes():
     ):
         assert client.get("/api/v1/ready").json()["ready"]
         caps = client.get("/api/v1/capabilities").json()
-        assert {c["check_name"] for c in caps["live_checks"] if c["available"]} == {"dns", "rdap"}
+        assert {c["check_name"] for c in caps["live_checks"] if c["available"]} == {
+            "dns", "rdap", "tls", "redirect_analysis", "live_page_inspection", "threat_intelligence",
+        }
         url = "https://example.org/"
         assert client.post("/api/v1/scan", json={"url": url}).status_code == 200
         assert client.post("/api/v1/scan/batch", json={"urls": [url]}).status_code == 200

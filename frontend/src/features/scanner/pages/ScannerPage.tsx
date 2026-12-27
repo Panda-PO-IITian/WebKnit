@@ -15,6 +15,7 @@ import { useRecentScans, type RecentScanEntry } from "../hooks/useRecentScans";
 import { useScan } from "../hooks/useScan";
 import {
   DEFAULT_LIVE_CHECK_OPTIONS,
+  type LiveCheckOptions,
   type URLScanResponse,
 } from "../schemas/scanTypes";
 import { buildCopyableSummary } from "../utils/scanFormatter";
@@ -87,11 +88,9 @@ export function ScannerPage() {
     window.requestAnimationFrame(() => detailRef.current?.scrollIntoView?.({block: "start"}));
   }, [openBatchItemResult]);
   const handleSubmitSingle = useCallback(
-    (submittedUrl: string, advanced = false) => {
-      setAdvancedPending(advanced);
-      void submitSingleScan(submittedUrl, {
-        ...DEFAULT_LIVE_CHECK_OPTIONS, dns: advanced, rdap: advanced,
-      }, false);
+    (submittedUrl: string, checks?: LiveCheckOptions, consent = false) => {
+      setAdvancedPending(Boolean(checks));
+      void submitSingleScan(submittedUrl, checks ?? { ...DEFAULT_LIVE_CHECK_OPTIONS }, consent);
     },
     [submitSingleScan],
   );

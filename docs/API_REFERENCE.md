@@ -1,6 +1,6 @@
 # WebKnit — REST API Reference (v1 / Blocks 6–9)
 
-Production runs at https://webknit.vercel.app/api/v1. Batch requests with live checks return HTTP 400 in production. Only single scans can request DNS and RDAP. The local API can support live batches for development.
+Production runs at https://webknit.vercel.app/api/v1. Batch requests with live checks return HTTP 400 in production. Single scans can request individual live checks. External threat intelligence requires explicit third-party URL sharing consent. The local API can support live batches for development.
 
 - **Base URL (Local Development)**: `http://127.0.0.1:8000`
 - **API Version Prefix**: `/api/v1`

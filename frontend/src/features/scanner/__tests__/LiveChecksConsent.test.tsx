@@ -39,32 +39,12 @@ function renderWithCapabilities(
 }
 
 describe("Offline-first scanner UI visibility and live-check safety defaults", () => {
-  it("hides Advanced Security Checks UI, all six live-check controls, Disabled on server badges, and third-party consent controls", async () => {
-    const { container } = renderWithCapabilities(MOCK_CAPABILITIES_DEFAULT);
-
-    expect(screen.getByRole("button", { name: "Advanced Scan" })).toBeDisabled();
-    await waitFor(() => {
-      expect(screen.getByText(/Offline analysis active/i)).toBeInTheDocument();
-    });
-
-    expect(screen.queryByTestId("advanced-options-toggle")).not.toBeInTheDocument();
-    expect(screen.queryByText(/Advanced security checks/i)).not.toBeInTheDocument();
-    expect(screen.queryByText(/Disabled on server/i)).not.toBeInTheDocument();
-    expect(screen.queryByTestId("third-party-consent-checkbox")).not.toBeInTheDocument();
-    expect(screen.queryByTestId("active-contact-notice")).not.toBeInTheDocument();
-
-    const checkKeys = [
-      "dns",
-      "rdap",
-      "tls",
-      "redirect_analysis",
-      "live_page_inspection",
-      "threat_intelligence",
-    ];
-    for (const key of checkKeys) {
-      expect(screen.queryByTestId(`live-check-${key}`)).not.toBeInTheDocument();
-    }
-    expect(container.querySelectorAll('input[type="checkbox"]')).toHaveLength(0);
+  it("shows all six checks but disables unavailable services", async () => {
+    renderWithCapabilities(MOCK_CAPABILITIES_DEFAULT);
+    await userEvent.click(screen.getByTestId("advanced-options-toggle"));
+    expect(screen.getAllByRole("checkbox")).toHaveLength(6);
+    screen.getAllByRole("checkbox").forEach(box => expect(box).toBeDisabled());
+    expect(screen.getByText("Run Advanced Scan")).toBeDisabled();
   });
 
   it("keeps Standard Scan offline even when the server supports live checks", async () => {
@@ -72,7 +52,8 @@ describe("Offline-first scanner UI visibility and live-check safety defaults", (
     const sentPayloads: unknown[] = [];
     renderWithCapabilities(MOCK_CAPABILITIES_LIVE_ENABLED, (p) => sentPayloads.push(p));
 
-    expect(screen.queryByTestId("advanced-options-toggle")).not.toBeInTheDocument();
+    await user.click(screen.getByTestId("advanced-options-toggle"));
+    await user.click(await screen.findByTestId("live-check-dns"));
     expect(screen.queryByTestId("third-party-consent-checkbox")).not.toBeInTheDocument();
 
     const urlInput = screen.getByLabelText(/Web address to inspect/i);
@@ -101,15 +82,18 @@ it("only requests domain checks for the explicit Advanced Scan submission", asyn
   const user = userEvent.setup({ delay: null });
   const payloads: unknown[] = [];
   renderWithCapabilities(MOCK_CAPABILITIES_LIVE_ENABLED, p => payloads.push(p));
-  const button = screen.getByRole("button", { name: "Advanced Scan" });
+  const button = screen.getByTestId("advanced-options-toggle");
   await waitFor(() => expect(button).toBeEnabled());
   const input = screen.getByLabelText(/Web address to inspect/i);
-  await user.type(input, "https://example.org/");
+  await user.type(input, "example.org/");
   await user.click(button);
+  expect(payloads).toHaveLength(0);
+  await user.click(screen.getByTestId("live-check-rdap"));
+  await user.click(screen.getByText("Run Advanced Scan"));
   await waitFor(() => expect(payloads).toHaveLength(1));
   expect(payloads[0]).toEqual({
     url: "https://example.org/",
-    live_checks: {dns:true, rdap:true, tls:false, redirect_analysis:false, live_page_inspection:false, threat_intelligence:false},
+    live_checks: {dns:false, rdap:true, tls:false, redirect_analysis:false, live_page_inspection:false, threat_intelligence:false},
     third_party_url_sharing_consent:false,
   });
   await waitFor(() => expect(button).toBeEnabled());
@@ -117,4 +101,21 @@ it("only requests domain checks for the explicit Advanced Scan submission", asyn
   await user.keyboard("{Enter}");
   await waitFor(() => expect(payloads).toHaveLength(2));
   expect(payloads[1]).toMatchObject({live_checks:{dns:false,rdap:false}});
+});
+
+it("requires fresh consent before sharing a URL", async () => {
+  const user = userEvent.setup({delay: null});
+  const sent: unknown[] = [];
+  renderWithCapabilities(MOCK_CAPABILITIES_LIVE_ENABLED, p => sent.push(p));
+  const input = screen.getByLabelText(/Web address to inspect/i);
+  await user.type(input, "example.org");
+  await user.click(screen.getByTestId("advanced-options-toggle"));
+  await user.click(screen.getByTestId("live-check-threat_intelligence"));
+  const run = screen.getByText("Run Advanced Scan");
+  expect(run).toBeDisabled();
+  await user.click(screen.getByTestId("third-party-consent-checkbox"));
+  expect(run).toBeEnabled();
+  await user.type(input, "/");
+  expect(run).toBeDisabled();
+  expect(sent).toHaveLength(0);
 });

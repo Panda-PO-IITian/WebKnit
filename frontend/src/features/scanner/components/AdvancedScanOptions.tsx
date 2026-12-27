@@ -20,17 +20,17 @@ const CHECK_DESCRIPTORS: readonly CheckDescriptor[] = [
   {
     key: "dns",
     label: "DNS analysis",
-    description: "Checks whether the domain has available public network records.",
+    description: "Sends the hostname to DNS resolvers to check public records.",
   },
   {
     key: "rdap",
     label: "Domain registration",
-    description: "Looks for available public registration metadata, such as domain age.",
+    description: "Shares the domain with a registration service to check domain age.",
   },
   {
     key: "tls",
     label: "TLS certificate",
-    description: "Checks whether the website's HTTPS certificate is valid for its address.",
+    description: "Connects to the host to check its HTTPS certificate.",
   },
   {
     key: "redirect_analysis",
@@ -39,13 +39,13 @@ const CHECK_DESCRIPTORS: readonly CheckDescriptor[] = [
   },
   {
     key: "live_page_inspection",
-    label: "Live page inspection",
+    label: "Static page inspection",
     description: "Contacts the website and inspects limited static HTML without running scripts.",
   },
   {
     key: "threat_intelligence",
-    label: "Threat-intelligence lookup",
-    description: "Checks configured external security feeds for known reported threats.",
+    label: "External threat intelligence",
+    description: "Shares the URL with enabled providers only after separate consent.",
   },
 ];
 
@@ -77,7 +77,7 @@ export function AdvancedScanOptions({
   );
 
   const selectedCount = Object.values(options).filter(Boolean).length;
-  const contactsTargetSite = options.redirect_analysis || options.live_page_inspection;
+  const contactsTargetSite = options.tls || options.redirect_analysis || options.live_page_inspection;
 
   const toggleCheck = (key: keyof LiveCheckOptions) => {
     const nextVal = !options[key];
@@ -91,11 +91,11 @@ export function AdvancedScanOptions({
   return (
     <div className={styles.advancedWrap}>
       <Accordion
-        title="Advanced security checks"
+        title="Advanced Scan"
         subtitle={
           selectedCount > 0
             ? `${selectedCount} optional check${selectedCount === 1 ? "" : "s"} selected`
-            : "All optional network and external checks are off by default"
+            : "Choose optional security checks for this scan"
         }
         icon={<SlidersHorizontal size={17} aria-hidden="true" color="#356DF3" />}
         badge={
@@ -109,11 +109,12 @@ export function AdvancedScanOptions({
         onToggle={onToggleOpen}
         triggerTestId="advanced-options-toggle"
       >
+        {!capabilities && <p role="status">Check availability could not be confirmed. Try again shortly.</p>}
         <div className={styles.checksGrid}>
           {CHECK_DESCRIPTORS.map((item) => {
             const checked = options[item.key];
             const serverCap = capByName.get(item.key);
-            const serverUnavailable = serverCap ? !serverCap.available : false;
+            const serverUnavailable = !serverCap?.available;
 
             return (
               <label
@@ -126,7 +127,7 @@ export function AdvancedScanOptions({
                   type="checkbox"
                   className={styles.checkboxInput}
                   checked={checked}
-                  disabled={disabled}
+                  disabled={disabled || serverUnavailable}
                   onChange={() => toggleCheck(item.key)}
                   data-testid={`live-check-${item.key}`}
                 />
@@ -158,9 +159,8 @@ export function AdvancedScanOptions({
           >
             <Info size={16} aria-hidden="true" style={{ flexShrink: 0, marginTop: "2px" }} />
             <span>
-              <strong>Active website contact notice:</strong> When permitted by server settings,
-              redirect and static page inspection will send an SSRF-filtered HTTP request to the
-              submitted website without executing JavaScript or loading external sub-resources.
+              <strong>Website contact:</strong> TLS connects to the host. Redirect and page checks
+              request the URL, including its path and query, and may follow redirects. Scripts do not run.
             </span>
           </div>
         )}

@@ -128,7 +128,7 @@ export function PcaClusteringSection({
     <SectionFrame
       id="pca-clustering"
       title="PCA & Unsupervised Clustering"
-      description="Block 4 dimensionality-reduction (PCA) and unsupervised grouping (K-Means & DBSCAN) studies—kept strictly separate from WebKnit's supervised phishing classifier."
+      description="Principal component analysis (PCA) compresses correlated URL features. K-Means and DBSCAN group similar URLs without using their labels. These experiments do not affect scan verdicts."
       isLoading={
         (pca.status === "loading" || pca.status === "idle") &&
         (clustering.status === "loading" || clustering.status === "idle")

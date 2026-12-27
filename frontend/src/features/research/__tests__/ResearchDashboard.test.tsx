@@ -5,6 +5,7 @@ import { MemoryRouter, Route, Routes } from "react-router-dom";
 import { AppProviders } from "../../../app/providers";
 import ResearchDashboardPage from "../pages/ResearchDashboardPage";
 import {
+  MOCK_RESEARCH_PCA, MOCK_RESEARCH_CLUSTERING,
   MOCK_BRANDS_LIST,
   MOCK_CURRENT_MODEL,
   MOCK_RESEARCH_DATASET,
@@ -34,6 +35,8 @@ function setupResearchFetchMock(overrides: Partial<Record<string, () => Response
       });
 
     switch (pathname) {
+      case "/api/v1/research/pca": return jsonResp(MOCK_RESEARCH_PCA);
+      case "/api/v1/research/clustering": return jsonResp(MOCK_RESEARCH_CLUSTERING);
       case "/api/v1/research/overview":
         return jsonResp(MOCK_RESEARCH_OVERVIEW);
       case "/api/v1/research/dataset":
@@ -71,7 +74,7 @@ function renderResearchRoute() {
 }
 
 describe("WebKnit Researcher Dashboard (/research)", () => {
-  it("displays exactly six navigation sections, hides PCA/Clustering/Regression completely, caches fetches, and links back to scanner", async () => {
+  it("displays seven navigation sections, hides regression, caches fetches, and links back to scanner", async () => {
     const user = userEvent.setup({ delay: null });
     const { counts } = setupResearchFetchMock();
 
@@ -80,22 +83,21 @@ describe("WebKnit Researcher Dashboard (/research)", () => {
     expect(screen.getByRole("heading", { name: "WebKnit Research" })).toBeInTheDocument();
     expect(screen.getByText(/Read-only research view/i)).toBeInTheDocument();
 
-    // Exactly 6 visible research sections in both desktop sidebar and mobile strip
+    // Exactly 7 visible research sections in both desktop sidebar and mobile strip
     const expectedTabs = [
       "overview",
       "datasets",
       "models",
       "features",
       "domain-intelligence",
+      "pca-clustering",
       "findings",
     ];
     for (const id of expectedTabs) {
       expect(screen.getByTestId(`research-tab-${id}`)).toBeInTheDocument();
       expect(screen.getByTestId(`mobile-research-tab-${id}`)).toBeInTheDocument();
     }
-    expect(screen.queryByTestId("research-tab-pca-clustering")).not.toBeInTheDocument();
     expect(screen.queryByTestId("research-tab-regression")).not.toBeInTheDocument();
-    expect(screen.queryByTestId("mobile-research-tab-pca-clustering")).not.toBeInTheDocument();
     expect(screen.queryByTestId("mobile-research-tab-regression")).not.toBeInTheDocument();
 
     // Overview KPIs rendered from real API response
@@ -107,7 +109,7 @@ describe("WebKnit Researcher Dashboard (/research)", () => {
     expect(screen.getByText(/How to read these numbers/i)).toBeInTheDocument();
 
     // Hidden experiment terms must not appear anywhere in rendered Overview DOM
-    expect(container.textContent).not.toMatch(/\bPCA\b|K-Means|DBSCAN|RT-IoT2022|Ridge|Lasso|\bOLS\b|4 Tracks/i);
+    expect(container.textContent).not.toMatch(/RT-IoT2022|Ridge|Lasso|\bOLS\b|4 Tracks/i);
 
     // Switch to Datasets, then back to Overview — must NOT re-fetch overview or dataset
     await user.click(screen.getByTestId("research-tab-datasets"));
@@ -123,6 +125,10 @@ describe("WebKnit Researcher Dashboard (/research)", () => {
     expect(counts["/api/v1/research/clustering"]).toBeUndefined();
     expect(counts["/api/v1/research/regression"]).toBeUndefined();
 
+    await user.click(screen.getByTestId("research-tab-pca-clustering"));
+    await waitFor(() => expect(counts["/api/v1/research/clustering"]).toBe(1));
+    expect(counts["/api/v1/research/pca"]).toBe(1);
+    expect(await screen.findByText("PCA & Unsupervised Clustering")).toBeInTheDocument();
     // Back link navigates cleanly to public scanner route
     await user.click(screen.getByRole("link", { name: /Back to URL Scanner/i }));
     expect(await screen.findByTestId("scanner-home-stub")).toBeInTheDocument();
@@ -207,7 +213,7 @@ describe("WebKnit Researcher Dashboard (/research)", () => {
     expect(findingsSection).not.toHaveTextContent(/30\.35%/i);
     expect(findingsSection).toHaveTextContent(/Domain structure matters/i);
     expect(container.textContent).not.toMatch(
-      /\bPCA\b|K-Means|DBSCAN|RT-IoT2022|Ridge|Lasso|\bOLS\b|regression_lab/i,
+      /RT-IoT2022|Ridge|Lasso|\bOLS\b|regression_lab/i,
     );
     expect(counts["/api/v1/research/pca"]).toBeUndefined();
     expect(counts["/api/v1/research/clustering"]).toBeUndefined();

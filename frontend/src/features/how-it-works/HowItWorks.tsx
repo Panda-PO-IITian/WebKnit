@@ -56,9 +56,9 @@ const CAPABILITIES = [
     icon: Globe,
   },
   {
-    title: "Optional domain checks",
+    title: "Optional security checks",
     description:
-      "Advanced Scan shares the hostname with DNS resolvers and the registered domain with a registration service. The path and query stay with WebKnit. Standard scans use no external lookups.",
+      "Standard and batch scans stay offline. Advanced Scan can query DNS and registration services, contact the website or share the URL with a threat provider after separate consent.",
     icon: Radar,
   },
   {

@@ -1,3 +1,6 @@
+import { AdvancedScanOptions } from "./AdvancedScanOptions";
+import { DEFAULT_LIVE_CHECK_OPTIONS, type LiveCheckOptions, type CapabilitiesResponse } from "../schemas/scanTypes";
+import { detectSensitiveUrlParameters } from "../utils/urlRedaction";
 import { useState, type FormEvent } from "react";
 import { AlertCircle, ClipboardPaste, Globe, Search, X } from "lucide-react";
 import { Button } from "../../../components/ui/Button";
@@ -7,8 +10,8 @@ import styles from "./scanner.module.css";
 export interface ScannerFormProps {
   url: string;
   onChangeUrl: (next: string) => void;
-  advancedAvailable?: boolean;
-  onSubmit: (url: string, advanced?: boolean) => void;
+  capabilities?: CapabilitiesResponse | null;
+  onSubmit: (url: string, checks?: LiveCheckOptions, consent?: boolean) => void;
   isScanning: boolean;
   maxUrlLength: number;
   onPasteNotice?: (msg: string) => void;
@@ -18,12 +21,27 @@ export function ScannerForm({
   url,
   onChangeUrl,
   onSubmit,
-  advancedAvailable = false,
+  capabilities = null,
   isScanning,
   maxUrlLength,
   onPasteNotice,
 }: ScannerFormProps) {
   const [validationError, setValidationError] = useState<string | null>(null);
+
+  const [open, setOpen] = useState(false);
+  const [checks, setChecks] = useState<LiveCheckOptions>(DEFAULT_LIVE_CHECK_OPTIONS);
+  const [consent, setConsent] = useState(false);
+  const selected = Object.keys(checks).filter(k => checks[k as keyof LiveCheckOptions]);
+  const ready = selected.length > 0 && selected.every(k =>
+    capabilities?.live_checks.some(c => c.check_name === k && c.available)
+  ) && (!checks.threat_intelligence || consent);
+  const assumeHttps = !/^https?:\/\//i.test(url.trim());
+  const advancedUrl = assumeHttps ? "https://" + url.trim().replace(/^\/\//, "") : url.trim();
+  const reset = () => {
+    setConsent(false);
+    setChecks(DEFAULT_LIVE_CHECK_OPTIONS);
+    setOpen(false);
+  };
 
   const handleSubmit = (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault();
@@ -37,13 +55,16 @@ export function ScannerForm({
     }
 
     setValidationError(null);
-    // Do NOT silently prepend https:// — pass exact trimmed URL so backend remains authority
     const button = (event.nativeEvent as SubmitEvent).submitter;
-    if (advancedAvailable && button?.getAttribute("value") === "advanced") {
-      onSubmit(trimmed, true);
+    if (button?.getAttribute("value") === "advanced") {
+      if (!open || !ready) return;
+      const issue = validateUrlClientSide(advancedUrl, maxUrlLength);
+      if (issue) return setValidationError(issue);
+      onSubmit(advancedUrl, checks, checks.threat_intelligence && consent);
     } else {
       onSubmit(trimmed);
     }
+    reset();
   };
 
   const handlePaste = async () => {
@@ -51,6 +72,7 @@ export function ScannerForm({
       if (navigator.clipboard && typeof navigator.clipboard.readText === "function") {
         const pasted = await navigator.clipboard.readText();
         if (pasted.trim()) {
+          setConsent(false);
           onChangeUrl(pasted.trim());
           setValidationError(null);
           onPasteNotice?.("Pasted web address from clipboard.");
@@ -64,6 +86,7 @@ export function ScannerForm({
   };
 
   const handleClear = () => {
+    setConsent(false);
     onChangeUrl("");
     setValidationError(null);
     document.getElementById("scanner-url-input")?.focus();
@@ -93,6 +116,7 @@ export function ScannerForm({
               className={styles.urlInput}
               value={url}
               onChange={(event) => {
+                setConsent(false);
                 onChangeUrl(event.target.value);
                 if (validationError) setValidationError(null);
               }}
@@ -139,18 +163,24 @@ export function ScannerForm({
           </Button>
         </div>
 
-        <div className={styles.domainOption}>
-          <div id="domain-notice">
-            <strong>{advancedAvailable ? "Add domain checks" : "Advanced Scan unavailable"}</strong>{" "}
-            {advancedAvailable
-              ? "Advanced Scan shares the hostname with DNS resolvers and the domain with a registration service. Allow a few seconds. Avoid private names."
-              : "You can still check URL patterns and domain identity offline."}
+        <AdvancedScanOptions
+          open={open} onToggleOpen={next => next ? setOpen(true) : reset()}
+          capabilities={capabilities} options={checks} onChangeOptions={setChecks}
+          thirdPartyConsent={consent} onChangeThirdPartyConsent={setConsent}
+          sensitiveParameters={detectSensitiveUrlParameters(advancedUrl)} disabled={isScanning}
+        />
+        {open && (
+          <div className={styles.domainOption}>
+            <div id="domain-notice">
+              {assumeHttps && <strong>Advanced Scan will use HTTPS when the scheme is missing. </strong>}
+              Only selected checks run. Use public links without private data.
+            </div>
+            <button type="submit" value="advanced" disabled={!ready || isScanning}
+              aria-describedby="domain-notice" className={styles.domainButton}>
+              Run Advanced Scan
+            </button>
           </div>
-          <button type="submit" value="advanced" disabled={!advancedAvailable || isScanning}
-            aria-describedby="domain-notice" className={styles.domainButton}>
-            Advanced Scan
-          </button>
-        </div>
+        )}
         <p id="scanner-url-hint" className="sr-only">
           Enter an HTTP or HTTPS web address and press Enter for a Standard Scan.
         </p>

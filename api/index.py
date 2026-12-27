@@ -16,7 +16,8 @@ app = create_app(Settings(
     allowed_hosts=sorted(hosts),
     cors_origins=[f"https://{domain}"],
     enable_domain_lookups=True,
-    enable_active_checks=False,
-    enable_html_inspection=False,
-    threat_intel_enabled=False,
+    enable_active_checks=True,
+    enable_html_inspection=True,
+    threat_intel_enabled=True,
+    phishtank_enabled=True,
 ))

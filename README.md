@@ -1,6 +1,6 @@
 # WebKnit
 
-WebKnit checks URLs for phishing indicators and explains which signals contributed to the result. It combines a Random Forest classifier with domain and brand verification. A research dashboard lets you compare six classifiers and inspect anonymised mistakes.
+WebKnit checks URLs for phishing indicators and explains which signals contributed to the result. It combines a Random Forest classifier with domain and brand verification. A research dashboard lets you compare six classifiers and inspect anonymised mistakes. The [PCA and clustering experiments](https://webknit.vercel.app/research#pca-clustering) explore feature compression, K-Means and DBSCAN separately from live predictions.
 
 [Live scanner](https://webknit.vercel.app/) · [Research dashboard](https://webknit.vercel.app/research) · [Deployment guide](docs/DEPLOYMENT.md)
 
@@ -13,12 +13,16 @@ WebKnit checks URLs for phishing indicators and explains which signals contribut
 | Mode | What it checks | Network behaviour |
 | --- | --- | --- |
 | Standard Scan | 36 URL features, domain structure and brand matches | The WebKnit API analyses the address offline |
-| Advanced Scan | Standard checks plus DNS records and registration information | DNS resolvers receive the hostname and a registration service receives the registrable domain |
+| Advanced Scan | Standard analysis plus your choice of six optional checks | Each selected check can make network requests |
 | Batch Scan | Multiple addresses in one submission | Uses offline analysis for every address |
 
-Press Enter for the standard scan. Advanced Scan is a separate choice for each submission. The two optional lookups run in parallel and can return partial results. A timeout means information is missing. Cancelling stops the browser from waiting but cannot recall a request already sent.
+Press Enter for a Standard Scan. Open **Advanced Scan** to choose individual checks, then press **Run Advanced Scan**. Advanced Scan assumes HTTPS for bare hostnames. Choices reset after submission.
 
-The API receives the submitted URL in every mode. Avoid private hostnames and addresses containing credentials, personal information or tokens. The supplied configuration keeps page visits, redirect following and third-party reputation submissions disabled.
+- DNS sends the hostname to a resolver. RDAP queries registration information for the registrable domain.
+- TLS contacts the host to examine its certificate. Redirect and static page checks request the address and may follow redirects. The page check reads limited HTML without executing scripts.
+- External threat intelligence requires separate consent to send the URL to PhishTank. Sensitive parameters can block sharing. Provider limits and timeouts can cause partial results.
+
+The API receives the submitted URL in every mode. Avoid private hostnames and addresses containing credentials, personal information or tokens. A missing result does not establish safety.
 
 ## Getting started
 
@@ -37,7 +41,7 @@ python -m pip install -r requirements.txt
 npm --prefix frontend ci
 ```
 
-For optional domain lookups, copy the root `.env.example` to `.env` before starting the API. If you already have a configuration, set `WEBKNIT_ENABLE_DOMAIN_LOOKUPS=true` and leave the active website, HTML and threat intelligence switches disabled. Without configuration, only offline scans are available.
+For local development with only domain lookups, copy the root `.env.example` to `.env` before starting the API. If you already have a configuration, set `WEBKNIT_ENABLE_DOMAIN_LOOKUPS=true` and leave the active website, HTML and threat intelligence switches disabled. Without configuration, the local API defaults to offline scans. For the six-check deployment configuration, use the ASGI entry point `api.index:app` on localhost.
 
 Start the API in the activated environment.
 

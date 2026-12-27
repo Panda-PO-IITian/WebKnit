@@ -34,6 +34,7 @@ export type ResearchSectionId =
   | "models"
   | "features"
   | "domain-intelligence"
+  | "pca-clustering"
   | "findings";
 
 export interface OverviewSectionProps {
@@ -68,6 +69,11 @@ const EXPLORE_CARDS: Array<{
     id: "domain-intelligence",
     title: "Domain Intelligence",
     summary: "Verified organisation registry coverage, categories, regions, and shared-hosting boundaries.",
+  },
+  {
+    id: "pca-clustering",
+    title: "PCA & Clustering",
+    summary: "Explore how PCA compresses URL features and compare groups found by K-Means and DBSCAN.",
   },
   {
     id: "findings",
