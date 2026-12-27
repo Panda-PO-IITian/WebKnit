@@ -1,0 +1,12 @@
+# WebKnit — Final Verdict Definitions (`risk_policy_v1`)
+
+Every WebKnit scan returns one of six canonical final verdict codes (`FinalVerdictCode`) paired with a plain-English display label (`verdict_label`), one natural-English explanation, and one safe recommended action.
+
+| Verdict Code | Public Display Label | Triggering Policy Rules | What It Means — and What It Does **Not** Mean |
+| --- | --- | --- | --- |
+| `likely_malicious` | *Strong signs of a malicious website* | `RULE_FUTURE_AUTHORITATIVE_THREAT_INTEL` *(reserved for Block 8)* | Reserved conservatively for future fresh, authoritative external threat-intelligence confirmation. **Unused in offline Block 7 mode:** never triggered by ML scores, fuzzy brand lookalikes, unusual TLDs, or shared hosting alone. |
+| `suspicious` | *This address has suspicious signs* | `RULE_B`, `RULE_C1`, `RULE_D`, `RULE_G1`, `RULE_H1` | Meaningful concerning signs were detected (corroborated impersonation/lookalike + ML flag, strong hostname impersonation despite legitimate ML, or ML phishing flag without reassuring official-domain conflict). Warrants avoiding credential/payment entry, without claiming confirmed fraud. |
+| `mixed_signals` | *Some signs are concerning, while others are reassuring* | `RULE_A`, `RULE_C2` | Independent checks disagreed (e.g., ML flagged URL patterns on a verified official login domain like `github.com/login` or `www.paypal.com/login`, or domain intelligence spotted a fuzzy lookalike/mixed-script label while ML predicted legitimate). Neither signal silently erases the other. |
+| `no_strong_indicators` | *No strong signs of a threat were found* | `RULE_E`, `RULE_F` | Both offline checks completed cleanly without strong warning signs. **Never** means "100% safe", "completely safe", "guaranteed legitimate", or "virus-free". Always carries explicit offline and page-safety (or unknown-domain) boundaries. |
+| `insufficient_information` | *Not enough information to assess this address* | `RULE_G2`, `RULE_H2`, `RULE_I` | One or both core offline checks were unavailable, errored, or discarded due to internal inconsistency, leaving too little evidence for a reassuring assessment (and no strong warning was present to justify `suspicious`). |
+| `invalid_input` | *Invalid or unsupported web address* | `RULE_INVALID_INPUT` | The submitted text was empty, malformed, oversized, or used an unsupported scheme (`javascript:`, `data:`, `file:`, `ftp:`, etc.). |

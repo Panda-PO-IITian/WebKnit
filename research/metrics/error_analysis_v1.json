@@ -1,0 +1,596 @@
+{
+  "schema_version": "1.0",
+  "generated_at_utc": "2026-11-19T20:04:19.008243+00:00",
+  "champion_model": "random_forest",
+  "champion_threshold": 0.4,
+  "validation_errors": {
+    "total_evaluated": 134831,
+    "total_false_positives": 1639,
+    "total_false_negatives": 6340,
+    "false_positive_rate_pct": 1.846,
+    "false_negative_rate_pct": 13.7688,
+    "fp_by_source": {
+      "mendeley_phishing_2024_combined": 880,
+      "uci_967_phiusiil": 759
+    },
+    "fn_by_source": {
+      "uci_967_phiusiil": 4127,
+      "mendeley_phishing_2024_phishing_only": 1107,
+      "mendeley_phishing_2024_combined": 1106
+    },
+    "fp_categories": {
+      "legitimate_login_or_account_page": {
+        "count": 30,
+        "share_of_fps_pct": 1.83
+      },
+      "deep_path_3plus_segments": {
+        "count": 262,
+        "share_of_fps_pct": 15.99
+      },
+      "search_or_query_url": {
+        "count": 144,
+        "share_of_fps_pct": 8.79
+      },
+      "http_legitimate_url": {
+        "count": 1,
+        "share_of_fps_pct": 0.06
+      },
+      "long_or_nested_subdomain": {
+        "count": 528,
+        "share_of_fps_pct": 32.21
+      },
+      "cloud_or_platform_hosted_legit": {
+        "count": 17,
+        "share_of_fps_pct": 1.04
+      },
+      "unusual_valid_structure": {
+        "count": 117,
+        "share_of_fps_pct": 7.14
+      }
+    },
+    "fn_categories": {
+      "https_phishing_url": {
+        "count": 1617,
+        "share_of_fns_pct": 25.5
+      },
+      "short_phishing_url_lt35": {
+        "count": 4365,
+        "share_of_fns_pct": 68.85
+      },
+      "keyword_bearing_phishing": {
+        "count": 1,
+        "share_of_fns_pct": 0.02
+      },
+      "reputable_platform_hosted_phish": {
+        "count": 320,
+        "share_of_fns_pct": 5.05
+      },
+      "deceptive_or_nested_subdomain": {
+        "count": 1551,
+        "share_of_fns_pct": 24.46
+      },
+      "encoded_or_hex_phishing": {
+        "count": 56,
+        "share_of_fns_pct": 0.88
+      },
+      "unusual_hostname_pattern": {
+        "count": 63,
+        "share_of_fns_pct": 0.99
+      }
+    },
+    "fp_top_domains": {
+      "site-03615.invalid": 32,
+      "site-03593.invalid": 27,
+      "site-03437.invalid": 26,
+      "site-03365.invalid": 21,
+      "site-03756.invalid": 20,
+      "site-03603.invalid": 18,
+      "site-03895.invalid": 18,
+      "site-03368.invalid": 17,
+      "site-03393.invalid": 17,
+      "site-03445.invalid": 15,
+      "site-03749.invalid": 15,
+      "site-03430.invalid": 14,
+      "site-03959.invalid": 14,
+      "site-03442.invalid": 13,
+      "site-03781.invalid": 13
+    },
+    "fn_top_domains": {
+      "site-04447.invalid": 949,
+      "site-04446.invalid": 310,
+      "site-04454.invalid": 46,
+      "site-04483.invalid": 27,
+      "site-04693.invalid": 17,
+      "site-04887.invalid": 16,
+      "site-05191.invalid": 15,
+      "site-04587.invalid": 15,
+      "site-04992.invalid": 12,
+      "site-05401.invalid": 10,
+      "site-05560.invalid": 9,
+      "site-04439.invalid": 9,
+      "site-05639.invalid": 9,
+      "site-05025.invalid": 8,
+      "site-04519.invalid": 8
+    },
+    "high_confidence_fp_samples": [
+      {
+        "dataset_id": "mendeley_phishing_2024_combined",
+        "registrable_domain": "site-03769.invalid",
+        "raw_score": 1.0,
+        "defanged_url": "hxxps://site-03769.invalid/redacted"
+      },
+      {
+        "dataset_id": "mendeley_phishing_2024_combined",
+        "registrable_domain": "site-03783.invalid",
+        "raw_score": 0.999987,
+        "defanged_url": "hxxps://site-03783.invalid/redacted"
+      },
+      {
+        "dataset_id": "mendeley_phishing_2024_combined",
+        "registrable_domain": "site-03801.invalid",
+        "raw_score": 0.999987,
+        "defanged_url": "hxxps://site-03801.invalid/redacted"
+      },
+      {
+        "dataset_id": "mendeley_phishing_2024_combined",
+        "registrable_domain": "site-03368.invalid",
+        "raw_score": 0.999977,
+        "defanged_url": "hxxps://site-03368.invalid/redacted"
+      },
+      {
+        "dataset_id": "mendeley_phishing_2024_combined",
+        "registrable_domain": "site-03805.invalid",
+        "raw_score": 0.999394,
+        "defanged_url": "hxxps://site-03805.invalid/redacted"
+      },
+      {
+        "dataset_id": "mendeley_phishing_2024_combined",
+        "registrable_domain": "site-03817.invalid",
+        "raw_score": 0.997204,
+        "defanged_url": "hxxps://site-03817.invalid/redacted"
+      },
+      {
+        "dataset_id": "mendeley_phishing_2024_combined",
+        "registrable_domain": "site-03792.invalid",
+        "raw_score": 0.997156,
+        "defanged_url": "hxxps://site-03792.invalid/redacted"
+      },
+      {
+        "dataset_id": "mendeley_phishing_2024_combined",
+        "registrable_domain": "site-03825.invalid",
+        "raw_score": 0.99495,
+        "defanged_url": "hxxps://site-03825.invalid/redacted"
+      },
+      {
+        "dataset_id": "mendeley_phishing_2024_combined",
+        "registrable_domain": "site-03788.invalid",
+        "raw_score": 0.992785,
+        "defanged_url": "hxxps://site-03788.invalid/redacted"
+      },
+      {
+        "dataset_id": "mendeley_phishing_2024_combined",
+        "registrable_domain": "site-03772.invalid",
+        "raw_score": 0.992638,
+        "defanged_url": "hxxps://site-03772.invalid/redacted"
+      },
+      {
+        "dataset_id": "mendeley_phishing_2024_combined",
+        "registrable_domain": "site-03820.invalid",
+        "raw_score": 0.991169,
+        "defanged_url": "hxxps://site-03820.invalid/redacted"
+      },
+      {
+        "dataset_id": "mendeley_phishing_2024_combined",
+        "registrable_domain": "site-03802.invalid",
+        "raw_score": 0.99112,
+        "defanged_url": "hxxps://site-03802.invalid/redacted"
+      },
+      {
+        "dataset_id": "mendeley_phishing_2024_combined",
+        "registrable_domain": "site-03772.invalid",
+        "raw_score": 0.990737,
+        "defanged_url": "hxxps://site-03772.invalid/redacted"
+      },
+      {
+        "dataset_id": "mendeley_phishing_2024_combined",
+        "registrable_domain": "site-03821.invalid",
+        "raw_score": 0.987865,
+        "defanged_url": "hxxps://site-03821.invalid/redacted"
+      },
+      {
+        "dataset_id": "mendeley_phishing_2024_combined",
+        "registrable_domain": "site-03806.invalid",
+        "raw_score": 0.985803,
+        "defanged_url": "hxxps://site-03806.invalid/redacted"
+      }
+    ],
+    "high_confidence_fn_samples": [
+      {
+        "dataset_id": "mendeley_phishing_2024_phishing_only",
+        "registrable_domain": "site-04447.invalid",
+        "raw_score": 0.003101,
+        "defanged_url": "hxxps://site-04447.invalid/redacted"
+      },
+      {
+        "dataset_id": "mendeley_phishing_2024_phishing_only",
+        "registrable_domain": "site-04447.invalid",
+        "raw_score": 0.003122,
+        "defanged_url": "hxxps://site-04447.invalid/redacted"
+      },
+      {
+        "dataset_id": "mendeley_phishing_2024_combined",
+        "registrable_domain": "site-06344.invalid",
+        "raw_score": 0.003692,
+        "defanged_url": "hxxps://site-06344.invalid/redacted"
+      },
+      {
+        "dataset_id": "mendeley_phishing_2024_combined",
+        "registrable_domain": "site-04538.invalid",
+        "raw_score": 0.004173,
+        "defanged_url": "hxxps://site-04538.invalid/redacted"
+      },
+      {
+        "dataset_id": "mendeley_phishing_2024_combined",
+        "registrable_domain": "site-05549.invalid",
+        "raw_score": 0.004801,
+        "defanged_url": "hxxps://site-05549.invalid/redacted"
+      },
+      {
+        "dataset_id": "mendeley_phishing_2024_combined",
+        "registrable_domain": "site-06345.invalid",
+        "raw_score": 0.005022,
+        "defanged_url": "hxxps://site-06345.invalid/redacted"
+      },
+      {
+        "dataset_id": "mendeley_phishing_2024_combined",
+        "registrable_domain": "site-06346.invalid",
+        "raw_score": 0.005026,
+        "defanged_url": "hxxps://site-06346.invalid/redacted"
+      },
+      {
+        "dataset_id": "mendeley_phishing_2024_phishing_only",
+        "registrable_domain": "site-04447.invalid",
+        "raw_score": 0.00569,
+        "defanged_url": "hxxps://site-04447.invalid/redacted"
+      },
+      {
+        "dataset_id": "mendeley_phishing_2024_combined",
+        "registrable_domain": "site-03593.invalid",
+        "raw_score": 0.005943,
+        "defanged_url": "hxxps://site-03593.invalid/redacted"
+      },
+      {
+        "dataset_id": "mendeley_phishing_2024_phishing_only",
+        "registrable_domain": "site-04447.invalid",
+        "raw_score": 0.006557,
+        "defanged_url": "hxxps://site-04447.invalid/redacted"
+      },
+      {
+        "dataset_id": "mendeley_phishing_2024_combined",
+        "registrable_domain": "site-05129.invalid",
+        "raw_score": 0.006732,
+        "defanged_url": "hxxps://site-05129.invalid/redacted"
+      },
+      {
+        "dataset_id": "uci_967_phiusiil",
+        "registrable_domain": "site-06347.invalid",
+        "raw_score": 0.009192,
+        "defanged_url": "hxxps://site-06347.invalid/redacted"
+      },
+      {
+        "dataset_id": "uci_967_phiusiil",
+        "registrable_domain": "site-06348.invalid",
+        "raw_score": 0.010514,
+        "defanged_url": "hxxps://site-06348.invalid/redacted"
+      },
+      {
+        "dataset_id": "uci_967_phiusiil",
+        "registrable_domain": "site-06349.invalid",
+        "raw_score": 0.010736,
+        "defanged_url": "hxxps://site-06349.invalid/redacted"
+      },
+      {
+        "dataset_id": "mendeley_phishing_2024_combined",
+        "registrable_domain": "site-06350.invalid",
+        "raw_score": 0.011215,
+        "defanged_url": "hxxps://site-06350.invalid/redacted"
+      }
+    ],
+    "exported_error_rows": 4139
+  },
+  "test_errors": {
+    "total_evaluated": 133478,
+    "total_false_positives": 2279,
+    "total_false_negatives": 4983,
+    "false_positive_rate_pct": 2.6057,
+    "false_negative_rate_pct": 10.8291,
+    "fp_by_source": {
+      "mendeley_phishing_2024_combined": 1485,
+      "uci_967_phiusiil": 794
+    },
+    "fn_by_source": {
+      "uci_967_phiusiil": 3607,
+      "mendeley_phishing_2024_combined": 1196,
+      "mendeley_phishing_2024_phishing_only": 180
+    },
+    "fp_categories": {
+      "legitimate_login_or_account_page": {
+        "count": 54,
+        "share_of_fps_pct": 2.37
+      },
+      "deep_path_3plus_segments": {
+        "count": 285,
+        "share_of_fps_pct": 12.51
+      },
+      "search_or_query_url": {
+        "count": 367,
+        "share_of_fps_pct": 16.1
+      },
+      "http_legitimate_url": {
+        "count": 1,
+        "share_of_fps_pct": 0.04
+      },
+      "long_or_nested_subdomain": {
+        "count": 1072,
+        "share_of_fps_pct": 47.04
+      },
+      "cloud_or_platform_hosted_legit": {
+        "count": 247,
+        "share_of_fps_pct": 10.84
+      },
+      "unusual_valid_structure": {
+        "count": 389,
+        "share_of_fps_pct": 17.07
+      }
+    },
+    "fn_categories": {
+      "https_phishing_url": {
+        "count": 400,
+        "share_of_fns_pct": 8.03
+      },
+      "short_phishing_url_lt35": {
+        "count": 4015,
+        "share_of_fns_pct": 80.57
+      },
+      "keyword_bearing_phishing": {
+        "count": 0,
+        "share_of_fns_pct": 0.0
+      },
+      "reputable_platform_hosted_phish": {
+        "count": 42,
+        "share_of_fns_pct": 0.84
+      },
+      "deceptive_or_nested_subdomain": {
+        "count": 225,
+        "share_of_fns_pct": 4.52
+      },
+      "encoded_or_hex_phishing": {
+        "count": 45,
+        "share_of_fns_pct": 0.9
+      },
+      "unusual_hostname_pattern": {
+        "count": 59,
+        "share_of_fns_pct": 1.18
+      }
+    },
+    "fp_top_domains": {
+      "site-00014.invalid": 246,
+      "site-00194.invalid": 157,
+      "site-00042.invalid": 116,
+      "site-00409.invalid": 93,
+      "site-00039.invalid": 63,
+      "site-00531.invalid": 36,
+      "site-00343.invalid": 27,
+      "site-00303.invalid": 23,
+      "site-00047.invalid": 22,
+      "site-00034.invalid": 17,
+      "site-00045.invalid": 17,
+      "site-00035.invalid": 16,
+      "site-00498.invalid": 16,
+      "site-00505.invalid": 16,
+      "site-00153.invalid": 15
+    },
+    "fn_top_domains": {
+      "site-01142.invalid": 38,
+      "site-01264.invalid": 22,
+      "site-01462.invalid": 15,
+      "site-01894.invalid": 13,
+      "site-01596.invalid": 10,
+      "site-01276.invalid": 10,
+      "site-01189.invalid": 10,
+      "site-01827.invalid": 9,
+      "site-01420.invalid": 9,
+      "site-02103.invalid": 9,
+      "site-01372.invalid": 8,
+      "site-01427.invalid": 7,
+      "site-01149.invalid": 7,
+      "site-02629.invalid": 7,
+      "site-01186.invalid": 7
+    },
+    "high_confidence_fp_samples": [
+      {
+        "dataset_id": "mendeley_phishing_2024_combined",
+        "registrable_domain": "site-00042.invalid",
+        "raw_score": 1.0,
+        "defanged_url": "hxxps://site-00042.invalid/redacted"
+      },
+      {
+        "dataset_id": "mendeley_phishing_2024_combined",
+        "registrable_domain": "site-00415.invalid",
+        "raw_score": 1.0,
+        "defanged_url": "hxxps://site-00415.invalid/redacted"
+      },
+      {
+        "dataset_id": "mendeley_phishing_2024_combined",
+        "registrable_domain": "site-00444.invalid",
+        "raw_score": 1.0,
+        "defanged_url": "hxxps://site-00444.invalid/redacted"
+      },
+      {
+        "dataset_id": "mendeley_phishing_2024_combined",
+        "registrable_domain": "site-00014.invalid",
+        "raw_score": 0.999993,
+        "defanged_url": "hxxps://site-00014.invalid/redacted"
+      },
+      {
+        "dataset_id": "mendeley_phishing_2024_combined",
+        "registrable_domain": "site-00436.invalid",
+        "raw_score": 0.999954,
+        "defanged_url": "hxxps://site-00436.invalid/redacted"
+      },
+      {
+        "dataset_id": "mendeley_phishing_2024_combined",
+        "registrable_domain": "site-00014.invalid",
+        "raw_score": 0.999898,
+        "defanged_url": "hxxps://site-00014.invalid/redacted"
+      },
+      {
+        "dataset_id": "mendeley_phishing_2024_combined",
+        "registrable_domain": "site-00042.invalid",
+        "raw_score": 0.999045,
+        "defanged_url": "hxxps://site-00042.invalid/redacted"
+      },
+      {
+        "dataset_id": "mendeley_phishing_2024_combined",
+        "registrable_domain": "site-00421.invalid",
+        "raw_score": 0.998346,
+        "defanged_url": "hxxps://site-00421.invalid/redacted"
+      },
+      {
+        "dataset_id": "mendeley_phishing_2024_combined",
+        "registrable_domain": "site-00439.invalid",
+        "raw_score": 0.998223,
+        "defanged_url": "hxxps://site-00439.invalid/redacted"
+      },
+      {
+        "dataset_id": "mendeley_phishing_2024_combined",
+        "registrable_domain": "site-00042.invalid",
+        "raw_score": 0.996835,
+        "defanged_url": "hxxps://site-00042.invalid/redacted"
+      },
+      {
+        "dataset_id": "mendeley_phishing_2024_combined",
+        "registrable_domain": "site-00042.invalid",
+        "raw_score": 0.996005,
+        "defanged_url": "hxxps://site-00042.invalid/redacted"
+      },
+      {
+        "dataset_id": "mendeley_phishing_2024_combined",
+        "registrable_domain": "site-00042.invalid",
+        "raw_score": 0.99578,
+        "defanged_url": "hxxps://site-00042.invalid/redacted"
+      },
+      {
+        "dataset_id": "mendeley_phishing_2024_combined",
+        "registrable_domain": "site-00042.invalid",
+        "raw_score": 0.995188,
+        "defanged_url": "hxxps://site-00042.invalid/redacted"
+      },
+      {
+        "dataset_id": "mendeley_phishing_2024_combined",
+        "registrable_domain": "site-00042.invalid",
+        "raw_score": 0.995116,
+        "defanged_url": "hxxps://site-00042.invalid/redacted"
+      },
+      {
+        "dataset_id": "mendeley_phishing_2024_combined",
+        "registrable_domain": "site-00042.invalid",
+        "raw_score": 0.994983,
+        "defanged_url": "hxxps://site-00042.invalid/redacted"
+      }
+    ],
+    "high_confidence_fn_samples": [
+      {
+        "dataset_id": "mendeley_phishing_2024_combined",
+        "registrable_domain": "site-02697.invalid",
+        "raw_score": 0.003499,
+        "defanged_url": "hxxps://site-02697.invalid/redacted"
+      },
+      {
+        "dataset_id": "mendeley_phishing_2024_combined",
+        "registrable_domain": "site-03275.invalid",
+        "raw_score": 0.005486,
+        "defanged_url": "hxxps://site-03275.invalid/redacted"
+      },
+      {
+        "dataset_id": "mendeley_phishing_2024_combined",
+        "registrable_domain": "site-01654.invalid",
+        "raw_score": 0.005696,
+        "defanged_url": "hxxps://site-01654.invalid/redacted"
+      },
+      {
+        "dataset_id": "mendeley_phishing_2024_combined",
+        "registrable_domain": "site-02625.invalid",
+        "raw_score": 0.00577,
+        "defanged_url": "hxxps://site-02625.invalid/redacted"
+      },
+      {
+        "dataset_id": "mendeley_phishing_2024_combined",
+        "registrable_domain": "site-02625.invalid",
+        "raw_score": 0.00577,
+        "defanged_url": "hxxps://site-02625.invalid/redacted"
+      },
+      {
+        "dataset_id": "mendeley_phishing_2024_combined",
+        "registrable_domain": "site-01452.invalid",
+        "raw_score": 0.006146,
+        "defanged_url": "hxxps://site-01452.invalid/redacted"
+      },
+      {
+        "dataset_id": "mendeley_phishing_2024_combined",
+        "registrable_domain": "site-01452.invalid",
+        "raw_score": 0.006714,
+        "defanged_url": "hxxps://site-01452.invalid/redacted"
+      },
+      {
+        "dataset_id": "mendeley_phishing_2024_combined",
+        "registrable_domain": "site-03024.invalid",
+        "raw_score": 0.006795,
+        "defanged_url": "hxxps://site-03024.invalid/redacted"
+      },
+      {
+        "dataset_id": "mendeley_phishing_2024_combined",
+        "registrable_domain": "site-06351.invalid",
+        "raw_score": 0.008143,
+        "defanged_url": "hxxps://site-06351.invalid/redacted"
+      },
+      {
+        "dataset_id": "mendeley_phishing_2024_combined",
+        "registrable_domain": "site-03074.invalid",
+        "raw_score": 0.009723,
+        "defanged_url": "hxxps://site-03074.invalid/redacted"
+      },
+      {
+        "dataset_id": "mendeley_phishing_2024_combined",
+        "registrable_domain": "site-01912.invalid",
+        "raw_score": 0.010611,
+        "defanged_url": "hxxps://site-01912.invalid/redacted"
+      },
+      {
+        "dataset_id": "mendeley_phishing_2024_combined",
+        "registrable_domain": "site-01783.invalid",
+        "raw_score": 0.010822,
+        "defanged_url": "hxxps://site-01783.invalid/redacted"
+      },
+      {
+        "dataset_id": "mendeley_phishing_2024_combined",
+        "registrable_domain": "site-01264.invalid",
+        "raw_score": 0.011085,
+        "defanged_url": "hxxps://site-01264.invalid/redacted"
+      },
+      {
+        "dataset_id": "mendeley_phishing_2024_combined",
+        "registrable_domain": "site-01264.invalid",
+        "raw_score": 0.011085,
+        "defanged_url": "hxxps://site-01264.invalid/redacted"
+      },
+      {
+        "dataset_id": "mendeley_phishing_2024_combined",
+        "registrable_domain": "site-01264.invalid",
+        "raw_score": 0.011085,
+        "defanged_url": "hxxps://site-01264.invalid/redacted"
+      }
+    ],
+    "exported_error_rows": 4779
+  }
+}

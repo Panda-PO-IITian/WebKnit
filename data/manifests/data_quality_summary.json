@@ -1,0 +1,5665 @@
+{
+  "schema_version": "1.0",
+  "generated_at_utc": "2026-11-19T18:51:35.659022+00:00",
+  "total_audit_runtime_seconds": 172.62,
+  "psl_domain_extraction_provenance": {
+    "library": "tldextract",
+    "library_version": "5.4.0",
+    "psl_source": "bundled tldextract .tld_set_snapshot (offline Public Suffix List snapshot)",
+    "psl_snapshot_file": ".tld_set_snapshot",
+    "psl_snapshot_size_bytes": 318581,
+    "psl_snapshot_sha256": "b69315c085d53972724b8f2df111ffc329b0c84fe0a47d62c8c91655cc774a38",
+    "include_psl_private_domains": false,
+    "live_network_fetch_disabled": true,
+    "live_dns_queries_disabled": true,
+    "ip_address_handling": "Detected via stdlib ipaddress; assigned host_type='ipv4' or 'ipv6', is_ip=True, empty suffix, and registrable_domain set to canonical IP string for deterministic domain-group splitting.",
+    "malformed_hostname_handling": "Flagged with is_valid_host=False, host_type='malformed' or 'empty', empty registrable_domain, and explicit error_reason.",
+    "unknown_suffix_handling": "Valid host syntax with no matching ICANN Public Suffix List entry is flagged with host_type='unknown_suffix', has_known_public_suffix=False, and registrable_domain left empty rather than guessing last two labels."
+  },
+  "per_dataset_audit": {
+    "uci_967_phiusiil": {
+      "dataset_id": "uci_967_phiusiil",
+      "display_name": "UCI PhiUSIIL Phishing URL Dataset",
+      "has_raw_urls": true,
+      "interim_parquet_path": "data/interim/uci_967_phiusiil.parquet",
+      "interim_parquet_size_bytes": 37273310,
+      "schema_audit": {
+        "file_path": "PhiUSIIL_Phishing_URL_Dataset.csv",
+        "file_format": "csv",
+        "encoding": "utf-8-sig",
+        "row_count": 235795,
+        "column_count": 56,
+        "columns": [
+          "FILENAME",
+          "URL",
+          "URLLength",
+          "Domain",
+          "DomainLength",
+          "IsDomainIP",
+          "TLD",
+          "URLSimilarityIndex",
+          "CharContinuationRate",
+          "TLDLegitimateProb",
+          "URLCharProb",
+          "TLDLength",
+          "NoOfSubDomain",
+          "HasObfuscation",
+          "NoOfObfuscatedChar",
+          "ObfuscationRatio",
+          "NoOfLettersInURL",
+          "LetterRatioInURL",
+          "NoOfDegitsInURL",
+          "DegitRatioInURL",
+          "NoOfEqualsInURL",
+          "NoOfQMarkInURL",
+          "NoOfAmpersandInURL",
+          "NoOfOtherSpecialCharsInURL",
+          "SpacialCharRatioInURL",
+          "IsHTTPS",
+          "LineOfCode",
+          "LargestLineLength",
+          "HasTitle",
+          "Title",
+          "DomainTitleMatchScore",
+          "URLTitleMatchScore",
+          "HasFavicon",
+          "Robots",
+          "IsResponsive",
+          "NoOfURLRedirect",
+          "NoOfSelfRedirect",
+          "HasDescription",
+          "NoOfPopup",
+          "NoOfiFrame",
+          "HasExternalFormSubmit",
+          "HasSocialNet",
+          "HasSubmitButton",
+          "HasHiddenFields",
+          "HasPasswordField",
+          "Bank",
+          "Pay",
+          "Crypto",
+          "HasCopyrightInfo",
+          "NoOfImage",
+          "NoOfCSS",
+          "NoOfJS",
+          "NoOfSelfRef",
+          "NoOfEmptyRef",
+          "NoOfExternalRef",
+          "label"
+        ],
+        "dtypes": {
+          "FILENAME": "str",
+          "URL": "str",
+          "URLLength": "int64",
+          "Domain": "str",
+          "DomainLength": "int64",
+          "IsDomainIP": "int64",
+          "TLD": "str",
+          "URLSimilarityIndex": "float64",
+          "CharContinuationRate": "float64",
+          "TLDLegitimateProb": "float64",
+          "URLCharProb": "float64",
+          "TLDLength": "int64",
+          "NoOfSubDomain": "int64",
+          "HasObfuscation": "int64",
+          "NoOfObfuscatedChar": "int64",
+          "ObfuscationRatio": "float64",
+          "NoOfLettersInURL": "int64",
+          "LetterRatioInURL": "float64",
+          "NoOfDegitsInURL": "int64",
+          "DegitRatioInURL": "float64",
+          "NoOfEqualsInURL": "int64",
+          "NoOfQMarkInURL": "int64",
+          "NoOfAmpersandInURL": "int64",
+          "NoOfOtherSpecialCharsInURL": "int64",
+          "SpacialCharRatioInURL": "float64",
+          "IsHTTPS": "int64",
+          "LineOfCode": "int64",
+          "LargestLineLength": "int64",
+          "HasTitle": "int64",
+          "Title": "str",
+          "DomainTitleMatchScore": "float64",
+          "URLTitleMatchScore": "float64",
+          "HasFavicon": "int64",
+          "Robots": "int64",
+          "IsResponsive": "int64",
+          "NoOfURLRedirect": "int64",
+          "NoOfSelfRedirect": "int64",
+          "HasDescription": "int64",
+          "NoOfPopup": "int64",
+          "NoOfiFrame": "int64",
+          "HasExternalFormSubmit": "int64",
+          "HasSocialNet": "int64",
+          "HasSubmitButton": "int64",
+          "HasHiddenFields": "int64",
+          "HasPasswordField": "int64",
+          "Bank": "int64",
+          "Pay": "int64",
+          "Crypto": "int64",
+          "HasCopyrightInfo": "int64",
+          "NoOfImage": "int64",
+          "NoOfCSS": "int64",
+          "NoOfJS": "int64",
+          "NoOfSelfRef": "int64",
+          "NoOfEmptyRef": "int64",
+          "NoOfExternalRef": "int64",
+          "label": "int64"
+        },
+        "missing_values_by_column": {},
+        "total_missing_cells": 0,
+        "empty_strings_by_column": {},
+        "total_empty_string_cells": 0,
+        "malformed_line_count": 0,
+        "exact_full_row_duplicates": 0,
+        "has_raw_url_column": true,
+        "raw_url_column": "URL",
+        "timestamp_columns_detected": [],
+        "target": {
+          "target_column": "label",
+          "distinct_values": [
+            "1",
+            "0"
+          ],
+          "value_counts": {
+            "1": 134850,
+            "0": 100945
+          },
+          "value_percentages": {
+            "1": 57.1895,
+            "0": 42.8105
+          },
+          "missing_target_count": 0
+        }
+      },
+      "label_mapping_summary": {
+        "dataset_id": "uci_967_phiusiil",
+        "label_column": "label",
+        "total_rows": 235795,
+        "mapped_legitimate_0": 134850,
+        "mapped_phishing_1": 100945,
+        "unmapped_or_missing_rows": 0,
+        "unmapped_value_counts": {}
+      },
+      "class_counts": {
+        "legitimate_0": 134850,
+        "phishing_1": 100945,
+        "unmapped_or_missing": 0
+      },
+      "within_dataset_duplicates": {
+        "total_rows": 235795,
+        "unique_exact_urls": 235370,
+        "exact_duplicate_rows": 425,
+        "exact_duplicate_rate_pct": 0.1802,
+        "unique_canonical_urls": 234898,
+        "canonical_duplicate_rows": 897,
+        "canonical_duplicate_rate_pct": 0.3804,
+        "within_dataset_conflict_urls": 1,
+        "within_dataset_conflict_rows": 2,
+        "unique_registrable_domains": 175509,
+        "domains_with_multiple_canonical_urls": 5839,
+        "domains_in_both_classes": 120
+      },
+      "url_and_bias_audit": {
+        "total_rows": 235795,
+        "labeled_rows": 235795,
+        "class_counts": {
+          "legitimate_0": 134850,
+          "phishing_1": 100945,
+          "unmapped_or_missing": 0
+        },
+        "class_percentages": {
+          "legitimate_0_pct": 57.1895,
+          "phishing_1_pct": 42.8105
+        },
+        "overall": {
+          "count": 235795,
+          "https_rate_pct": 78.0534,
+          "http_rate_pct": 21.9466,
+          "missing_scheme_rate_pct": 0.0,
+          "root_only_path_rate_pct": 88.356,
+          "nonroot_path_rate_pct": 11.644,
+          "has_query_rate_pct": 2.5781,
+          "has_fragment_rate_pct": 0.3528,
+          "is_ip_rate_pct": 0.2579,
+          "is_punycode_rate_pct": 0.064,
+          "has_explicit_port_rate_pct": 0.011,
+          "has_at_symbol_rate_pct": 0.6391,
+          "hyphen_in_host_rate_pct": 17.6255,
+          "valid_url_rate_pct": 100.0,
+          "url_length": {
+            "count": 235795,
+            "min": 14.0,
+            "p25": 24.0,
+            "median": 28.0,
+            "mean": 35.367,
+            "p75": 35.0,
+            "p95": 74.0,
+            "max": 6097.0
+          },
+          "hostname_length": {
+            "count": 235795,
+            "min": 4.0,
+            "p25": 16.0,
+            "median": 20.0,
+            "mean": 21.4689,
+            "p75": 24.0,
+            "p95": 38.0,
+            "max": 110.0
+          },
+          "subdomain_count": {
+            "count": 235795,
+            "min": 0.0,
+            "p25": 1.0,
+            "median": 1.0,
+            "mean": 1.0697,
+            "p75": 1.0,
+            "p95": 2.0,
+            "max": 10.0
+          },
+          "path_length": {
+            "count": 235795,
+            "min": 0.0,
+            "p25": 0.0,
+            "median": 0.0,
+            "mean": 3.7374,
+            "p75": 1.0,
+            "p95": 24.0,
+            "max": 4248.0
+          },
+          "path_depth": {
+            "count": 235795,
+            "min": 0.0,
+            "p25": 0.0,
+            "median": 0.0,
+            "mean": 0.252,
+            "p75": 0.0,
+            "p95": 2.0,
+            "max": 33.0
+          },
+          "query_param_count": {
+            "count": 235795,
+            "min": 0.0,
+            "p25": 0.0,
+            "median": 0.0,
+            "mean": 0.0819,
+            "p75": 0.0,
+            "p95": 0.0,
+            "max": 59.0
+          },
+          "digit_count": {
+            "count": 235795,
+            "min": 0.0,
+            "p25": 0.0,
+            "median": 0.0,
+            "mean": 1.8862,
+            "p75": 0.0,
+            "p95": 10.0,
+            "max": 2011.0
+          },
+          "special_char_count": {
+            "count": 235795,
+            "min": 0.0,
+            "p25": 0.0,
+            "median": 0.0,
+            "mean": 0.5481,
+            "p75": 0.0,
+            "p95": 2.0,
+            "max": 645.0
+          },
+          "scheme_counts": {
+            "https": 184046,
+            "http": 51749
+          },
+          "unique_hostnames": 220077,
+          "unique_registrable_domains": 175509,
+          "domain_diversity_ratio": 0.744329,
+          "urls_per_registrable_domain": {
+            "count": 175509,
+            "min": 1.0,
+            "p25": 1.0,
+            "median": 1.0,
+            "mean": 1.3435,
+            "p75": 1.0,
+            "p95": 1.0,
+            "max": 5754.0
+          },
+          "top1_domain_share_pct": 2.4403,
+          "top10_domains_share_pct": 10.6864,
+          "top50_domains_share_pct": 16.1602,
+          "top_registrable_domains": {
+            "web.app": 5754,
+            "firebaseapp.com": 5594,
+            "repl.co": 3754,
+            "weeblysite.com": 3097,
+            "ipfs.io": 1559,
+            "workers.dev": 1438,
+            "square.site": 1199,
+            "dweb.link": 975,
+            "xsph.ru": 928,
+            "pantheonsite.io": 900,
+            "google.com": 782,
+            "godaddysites.com": 781,
+            "duckdns.org": 643,
+            "webwave.dev": 567,
+            "weebly.com": 555
+          },
+          "top_tlds": {
+            "com": 112565,
+            "org": 18793,
+            "net": 7097,
+            "app": 6508,
+            "co": 5316,
+            "io": 4201,
+            "co.uk": 4084,
+            "de": 3996,
+            "ru": 3875,
+            "dev": 2345,
+            "top": 2329,
+            "com.au": 1907,
+            "edu": 1861,
+            "fr": 1828,
+            "it": 1792
+          }
+        },
+        "legitimate_0": {
+          "count": 134850,
+          "https_rate_pct": 100.0,
+          "http_rate_pct": 0.0,
+          "missing_scheme_rate_pct": 0.0,
+          "root_only_path_rate_pct": 100.0,
+          "nonroot_path_rate_pct": 0.0,
+          "has_query_rate_pct": 0.0,
+          "has_fragment_rate_pct": 0.0,
+          "is_ip_rate_pct": 0.0,
+          "is_punycode_rate_pct": 0.0,
+          "has_explicit_port_rate_pct": 0.0,
+          "has_at_symbol_rate_pct": 0.0,
+          "hyphen_in_host_rate_pct": 7.4631,
+          "valid_url_rate_pct": 100.0,
+          "url_length": {
+            "count": 134850,
+            "min": 16.0,
+            "p25": 24.0,
+            "median": 27.0,
+            "mean": 27.2286,
+            "p75": 30.0,
+            "p95": 36.0,
+            "max": 58.0
+          },
+          "hostname_length": {
+            "count": 134850,
+            "min": 8.0,
+            "p25": 16.0,
+            "median": 19.0,
+            "mean": 19.2286,
+            "p75": 22.0,
+            "p95": 28.0,
+            "max": 50.0
+          },
+          "subdomain_count": {
+            "count": 134850,
+            "min": 0.0,
+            "p25": 1.0,
+            "median": 1.0,
+            "mean": 1.0303,
+            "p75": 1.0,
+            "p95": 1.0,
+            "max": 4.0
+          },
+          "path_length": {
+            "count": 134850,
+            "min": 0.0,
+            "p25": 0.0,
+            "median": 0.0,
+            "mean": 0.0,
+            "p75": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          },
+          "path_depth": {
+            "count": 134850,
+            "min": 0.0,
+            "p25": 0.0,
+            "median": 0.0,
+            "mean": 0.0,
+            "p75": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          },
+          "query_param_count": {
+            "count": 134850,
+            "min": 0.0,
+            "p25": 0.0,
+            "median": 0.0,
+            "mean": 0.0,
+            "p75": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          },
+          "digit_count": {
+            "count": 134850,
+            "min": 0.0,
+            "p25": 0.0,
+            "median": 0.0,
+            "mean": 0.0506,
+            "p75": 0.0,
+            "p95": 0.0,
+            "max": 8.0
+          },
+          "special_char_count": {
+            "count": 134850,
+            "min": 0.0,
+            "p25": 0.0,
+            "median": 0.0,
+            "mean": 0.0832,
+            "p75": 0.0,
+            "p95": 1.0,
+            "max": 6.0
+          },
+          "scheme_counts": {
+            "https": 134850
+          },
+          "unique_hostnames": 134850,
+          "unique_registrable_domains": 132117,
+          "domain_diversity_ratio": 0.979733,
+          "urls_per_registrable_domain": {
+            "count": 132117,
+            "min": 1.0,
+            "p25": 1.0,
+            "median": 1.0,
+            "mean": 1.0207,
+            "p75": 1.0,
+            "p95": 1.0,
+            "max": 124.0
+          },
+          "top1_domain_share_pct": 0.092,
+          "top10_domains_share_pct": 0.4761,
+          "top50_domains_share_pct": 1.0426,
+          "top_registrable_domains": {
+            "af.mil": 124,
+            "ox.ac.uk": 78,
+            "senate.gov": 71,
+            "ca.gov": 67,
+            "nsw.gov.au": 66,
+            "cam.ac.uk": 53,
+            "uscourts.gov": 52,
+            "army.mil": 52,
+            "marines.mil": 41,
+            "noaa.gov": 38,
+            "ucsb.edu": 29,
+            "arizona.edu": 28,
+            "ucla.edu": 27,
+            "fraunhofer.de": 26,
+            "columbia.edu": 25
+          },
+          "top_tlds": {
+            "com": 68785,
+            "org": 16524,
+            "net": 3998,
+            "co.uk": 3807,
+            "de": 3310,
+            "edu": 1856,
+            "it": 1577,
+            "com.au": 1574,
+            "nl": 1536,
+            "ca": 1356,
+            "org.uk": 1343,
+            "fr": 1336,
+            "gov": 1276,
+            "com.br": 950,
+            "ru": 892
+          }
+        },
+        "phishing_1": {
+          "count": 100945,
+          "https_rate_pct": 48.7354,
+          "http_rate_pct": 51.2646,
+          "missing_scheme_rate_pct": 0.0,
+          "root_only_path_rate_pct": 72.801,
+          "nonroot_path_rate_pct": 27.199,
+          "has_query_rate_pct": 6.0221,
+          "has_fragment_rate_pct": 0.8242,
+          "is_ip_rate_pct": 0.6023,
+          "is_punycode_rate_pct": 0.1496,
+          "has_explicit_port_rate_pct": 0.0258,
+          "has_at_symbol_rate_pct": 1.4929,
+          "hyphen_in_host_rate_pct": 31.2011,
+          "valid_url_rate_pct": 100.0,
+          "url_length": {
+            "count": 100945,
+            "min": 14.0,
+            "p25": 26.0,
+            "median": 34.0,
+            "mean": 46.2388,
+            "p75": 48.0,
+            "p95": 99.0,
+            "max": 6097.0
+          },
+          "hostname_length": {
+            "count": 100945,
+            "min": 4.0,
+            "p25": 16.0,
+            "median": 22.0,
+            "mean": 24.4616,
+            "p75": 29.0,
+            "p95": 47.0,
+            "max": 110.0
+          },
+          "subdomain_count": {
+            "count": 100945,
+            "min": 0.0,
+            "p25": 1.0,
+            "median": 1.0,
+            "mean": 1.1224,
+            "p75": 1.0,
+            "p95": 2.0,
+            "max": 10.0
+          },
+          "path_length": {
+            "count": 100945,
+            "min": 0.0,
+            "p25": 0.0,
+            "median": 1.0,
+            "mean": 8.7301,
+            "p75": 6.0,
+            "p95": 52.0,
+            "max": 4248.0
+          },
+          "path_depth": {
+            "count": 100945,
+            "min": 0.0,
+            "p25": 0.0,
+            "median": 0.0,
+            "mean": 0.5885,
+            "p75": 1.0,
+            "p95": 3.0,
+            "max": 33.0
+          },
+          "query_param_count": {
+            "count": 100945,
+            "min": 0.0,
+            "p25": 0.0,
+            "median": 0.0,
+            "mean": 0.1914,
+            "p75": 0.0,
+            "p95": 1.0,
+            "max": 59.0
+          },
+          "digit_count": {
+            "count": 100945,
+            "min": 0.0,
+            "p25": 0.0,
+            "median": 0.0,
+            "mean": 4.3383,
+            "p75": 5.0,
+            "p95": 19.0,
+            "max": 2011.0
+          },
+          "special_char_count": {
+            "count": 100945,
+            "min": 0.0,
+            "p25": 0.0,
+            "median": 0.0,
+            "mean": 1.1691,
+            "p75": 1.0,
+            "p95": 4.0,
+            "max": 645.0
+          },
+          "scheme_counts": {
+            "http": 51749,
+            "https": 49196
+          },
+          "unique_hostnames": 85281,
+          "unique_registrable_domains": 43512,
+          "domain_diversity_ratio": 0.431047,
+          "urls_per_registrable_domain": {
+            "count": 43512,
+            "min": 1.0,
+            "p25": 1.0,
+            "median": 1.0,
+            "mean": 2.3199,
+            "p75": 1.0,
+            "p95": 3.0,
+            "max": 5754.0
+          },
+          "top1_domain_share_pct": 5.7001,
+          "top10_domains_share_pct": 24.9621,
+          "top50_domains_share_pct": 37.7463,
+          "top_registrable_domains": {
+            "web.app": 5754,
+            "firebaseapp.com": 5594,
+            "repl.co": 3754,
+            "weeblysite.com": 3097,
+            "ipfs.io": 1559,
+            "workers.dev": 1438,
+            "square.site": 1199,
+            "dweb.link": 975,
+            "xsph.ru": 928,
+            "pantheonsite.io": 900,
+            "google.com": 782,
+            "godaddysites.com": 781,
+            "duckdns.org": 642,
+            "webwave.dev": 567,
+            "weebly.com": 555
+          },
+          "top_tlds": {
+            "com": 43780,
+            "app": 6368,
+            "co": 4918,
+            "io": 3769,
+            "net": 3099,
+            "ru": 2983,
+            "top": 2327,
+            "dev": 2312,
+            "org": 2269,
+            "site": 1477,
+            "link": 1455,
+            "xyz": 1448,
+            "cf": 1203,
+            "ga": 1107,
+            "ml": 994
+          }
+        },
+        "bias_diagnostics": {
+          "both_classes_present": true,
+          "domains_in_both_classes_count": 120,
+          "sample_domains_in_both_classes": [
+            "1x.com",
+            "acm.org",
+            "adgf.am",
+            "adobe.com",
+            "agilecrm.com",
+            "airlinemeals.net",
+            "alphauniforms.ae",
+            "altervista.org",
+            "amna.gr",
+            "art.pl",
+            "bestdoctors.com",
+            "biz.ua",
+            "bnpb.go.id",
+            "bookmark.com",
+            "cargillsceylon.com",
+            "cbass.com",
+            "che-fare.com",
+            "chippc.com",
+            "cleverreach.com",
+            "clickfunnels.com"
+          ],
+          "https_rate_gap_legit_minus_phish_pp": 51.2646,
+          "root_only_rate_gap_legit_minus_phish_pp": 27.199,
+          "has_query_rate_gap_phish_minus_legit_pp": 6.0221,
+          "missing_scheme_abs_gap_pp": 0.0,
+          "tld_total_variation_distance": 0.4104,
+          "shortcut_associations": {
+            "is_https": {
+              "cramers_v": 0.6129,
+              "nmi_with_label": 0.3363
+            },
+            "has_nonroot_path": {
+              "cramers_v": 0.4196,
+              "nmi_with_label": 0.16
+            },
+            "has_query": {
+              "cramers_v": 0.188,
+              "nmi_with_label": 0.0327
+            },
+            "has_explicit_scheme": {
+              "cramers_v": 0.0,
+              "nmi_with_label": 0.0
+            },
+            "is_ip": {
+              "cramers_v": 0.0588,
+              "nmi_with_label": 0.0032
+            },
+            "tld_top20": {
+              "cramers_v": 0.4314,
+              "nmi_with_label": 0.16
+            }
+          },
+          "bias_warning_flags": [
+            "SEVERE_HTTPS_SHORTCUT_SKEW (legit-phish gap = +51.3 pp)",
+            "SEVERE_ROOT_PATH_SKEW (legit-phish root-only gap = +27.2 pp)"
+          ]
+        }
+      },
+      "preliminary_split_feasibility": {
+        "feasible": true,
+        "verdict": "feasible",
+        "eligible_rows": 234897,
+        "eligible_registrable_domains": 175508,
+        "ungroupable_rows_missing_registrable_domain": 0,
+        "overall_phishing_rate_pct": 42.5923,
+        "largest_single_domain": "web.app",
+        "largest_single_domain_rows": 5701,
+        "largest_single_domain_share_pct": 2.427,
+        "max_split_row_deviation_pp": 0.2443,
+        "max_split_class_deviation_pp": 0.7302,
+        "zero_leakage_verified": true,
+        "domain_overlaps": {
+          "train_val": 0,
+          "train_test": 0,
+          "val_test": 0
+        },
+        "canonical_url_overlaps": {
+          "train_val": 0,
+          "train_test": 0,
+          "val_test": 0
+        },
+        "splits": {
+          "train": {
+            "rows": 163854,
+            "row_share_pct": 69.7557,
+            "target_row_share_pct": 70.0,
+            "registrable_domains": 137687,
+            "domain_share_pct": 78.4506,
+            "legitimate_0": 94583,
+            "phishing_1": 69271,
+            "phishing_rate_pct": 42.2761
+          },
+          "val": {
+            "rows": 35522,
+            "row_share_pct": 15.1224,
+            "target_row_share_pct": 15.0,
+            "registrable_domains": 18911,
+            "domain_share_pct": 10.775,
+            "legitimate_0": 20133,
+            "phishing_1": 15389,
+            "phishing_rate_pct": 43.3224
+          },
+          "test": {
+            "rows": 35521,
+            "row_share_pct": 15.1219,
+            "target_row_share_pct": 15.0,
+            "registrable_domains": 18910,
+            "domain_share_pct": 10.7744,
+            "legitimate_0": 20133,
+            "phishing_1": 15388,
+            "phishing_rate_pct": 43.3209
+          }
+        }
+      },
+      "audit_runtime_seconds": 37.79
+    },
+    "mendeley_legitphish": {
+      "dataset_id": "mendeley_legitphish",
+      "display_name": "LegitPhish Dataset",
+      "has_raw_urls": true,
+      "interim_parquet_path": "data/interim/mendeley_legitphish.parquet",
+      "interim_parquet_size_bytes": 13099647,
+      "schema_audit": {
+        "file_path": "url_features_extracted1.csv",
+        "file_format": "csv",
+        "encoding": "utf-8-sig",
+        "row_count": 101219,
+        "column_count": 18,
+        "columns": [
+          "URL",
+          "url_length",
+          "has_ip_address",
+          "dot_count",
+          "https_flag",
+          "url_entropy",
+          "token_count",
+          "subdomain_count",
+          "query_param_count",
+          "tld_length",
+          "path_length",
+          "has_hyphen_in_domain",
+          "number_of_digits",
+          "tld_popularity",
+          "suspicious_file_extension",
+          "domain_name_length",
+          "percentage_numeric_chars",
+          "ClassLabel"
+        ],
+        "dtypes": {
+          "URL": "str",
+          "url_length": "int64",
+          "has_ip_address": "int64",
+          "dot_count": "int64",
+          "https_flag": "int64",
+          "url_entropy": "float64",
+          "token_count": "int64",
+          "subdomain_count": "int64",
+          "query_param_count": "int64",
+          "tld_length": "int64",
+          "path_length": "int64",
+          "has_hyphen_in_domain": "int64",
+          "number_of_digits": "int64",
+          "tld_popularity": "int64",
+          "suspicious_file_extension": "int64",
+          "domain_name_length": "int64",
+          "percentage_numeric_chars": "float64",
+          "ClassLabel": "float64"
+        },
+        "missing_values_by_column": {
+          "ClassLabel": 1
+        },
+        "total_missing_cells": 1,
+        "empty_strings_by_column": {},
+        "total_empty_string_cells": 0,
+        "malformed_line_count": 0,
+        "exact_full_row_duplicates": 346,
+        "has_raw_url_column": true,
+        "raw_url_column": "URL",
+        "timestamp_columns_detected": [],
+        "target": {
+          "target_column": "ClassLabel",
+          "distinct_values": [
+            "0.0",
+            "1.0"
+          ],
+          "value_counts": {
+            "0.0": 63678,
+            "1.0": 37540
+          },
+          "value_percentages": {
+            "0.0": 62.9111,
+            "1.0": 37.0879
+          },
+          "missing_target_count": 1
+        }
+      },
+      "label_mapping_summary": {
+        "dataset_id": "mendeley_legitphish",
+        "label_column": "ClassLabel",
+        "total_rows": 101219,
+        "mapped_legitimate_0": 37540,
+        "mapped_phishing_1": 63678,
+        "unmapped_or_missing_rows": 1,
+        "unmapped_value_counts": {
+          "<NA>": 1
+        }
+      },
+      "class_counts": {
+        "legitimate_0": 37540,
+        "phishing_1": 63678,
+        "unmapped_or_missing": 1
+      },
+      "within_dataset_duplicates": {
+        "total_rows": 101219,
+        "unique_exact_urls": 100873,
+        "exact_duplicate_rows": 346,
+        "exact_duplicate_rate_pct": 0.3418,
+        "unique_canonical_urls": 100869,
+        "canonical_duplicate_rows": 350,
+        "canonical_duplicate_rate_pct": 0.3458,
+        "within_dataset_conflict_urls": 0,
+        "within_dataset_conflict_rows": 0,
+        "unique_registrable_domains": 62769,
+        "domains_with_multiple_canonical_urls": 12736,
+        "domains_in_both_classes": 7
+      },
+      "url_and_bias_audit": {
+        "total_rows": 101219,
+        "labeled_rows": 101218,
+        "class_counts": {
+          "legitimate_0": 37540,
+          "phishing_1": 63678,
+          "unmapped_or_missing": 1
+        },
+        "class_percentages": {
+          "legitimate_0_pct": 37.0879,
+          "phishing_1_pct": 62.9111
+        },
+        "overall": {
+          "count": 101219,
+          "https_rate_pct": 40.5645,
+          "http_rate_pct": 58.1501,
+          "missing_scheme_rate_pct": 1.2843,
+          "root_only_path_rate_pct": 36.9555,
+          "nonroot_path_rate_pct": 63.0445,
+          "has_query_rate_pct": 0.7904,
+          "has_fragment_rate_pct": 0.8408,
+          "is_ip_rate_pct": 48.4662,
+          "is_punycode_rate_pct": 0.0148,
+          "has_explicit_port_rate_pct": 40.5912,
+          "has_at_symbol_rate_pct": 0.0049,
+          "hyphen_in_host_rate_pct": 4.5268,
+          "valid_url_rate_pct": 99.9338,
+          "url_length": {
+            "count": 101219,
+            "min": 7.0,
+            "p25": 27.0,
+            "median": 31.0,
+            "mean": 35.061,
+            "p75": 35.0,
+            "p95": 63.0,
+            "max": 474.0
+          },
+          "hostname_length": {
+            "count": 101219,
+            "min": 4.0,
+            "p25": 13.0,
+            "median": 15.0,
+            "mean": 16.6484,
+            "p75": 20.0,
+            "p95": 27.0,
+            "max": 234.0
+          },
+          "subdomain_count": {
+            "count": 101219,
+            "min": 0.0,
+            "p25": 0.0,
+            "median": 0.0,
+            "mean": 0.5116,
+            "p75": 1.0,
+            "p95": 1.0,
+            "max": 18.0
+          },
+          "path_length": {
+            "count": 101219,
+            "min": 0.0,
+            "p25": 0.0,
+            "median": 2.0,
+            "mean": 8.1653,
+            "p75": 7.0,
+            "p95": 33.0,
+            "max": 258.0
+          },
+          "path_depth": {
+            "count": 101219,
+            "min": 0.0,
+            "p25": 0.0,
+            "median": 1.0,
+            "mean": 0.8467,
+            "p75": 1.0,
+            "p95": 2.0,
+            "max": 17.0
+          },
+          "query_param_count": {
+            "count": 101219,
+            "min": 0.0,
+            "p25": 0.0,
+            "median": 0.0,
+            "mean": 0.0188,
+            "p75": 0.0,
+            "p95": 0.0,
+            "max": 23.0
+          },
+          "digit_count": {
+            "count": 101219,
+            "min": 0.0,
+            "p25": 0.0,
+            "median": 10.0,
+            "mean": 8.5087,
+            "p75": 15.0,
+            "p95": 17.0,
+            "max": 164.0
+          },
+          "special_char_count": {
+            "count": 101219,
+            "min": 0.0,
+            "p25": 0.0,
+            "median": 0.0,
+            "mean": 0.2835,
+            "p75": 0.0,
+            "p95": 1.0,
+            "max": 83.0
+          },
+          "scheme_counts": {
+            "http": 58859,
+            "https": 41059,
+            "missing": 1300,
+            "ttp": 1
+          },
+          "unique_hostnames": 64002,
+          "unique_registrable_domains": 62770,
+          "domain_diversity_ratio": 0.62014,
+          "urls_per_registrable_domain": {
+            "count": 62770,
+            "min": 1.0,
+            "p25": 1.0,
+            "median": 1.0,
+            "mean": 1.6113,
+            "p75": 1.0,
+            "p95": 2.0,
+            "max": 965.0
+          },
+          "top1_domain_share_pct": 0.9534,
+          "top10_domains_share_pct": 7.5717,
+          "top50_domains_share_pct": 12.3386,
+          "top_registrable_domains": {
+            "cumpar-auto-orice-tip.ro": 965,
+            "healthnlife.pk": 924,
+            "powerforxes.shop": 770,
+            "uniformeslaamistad.com": 768,
+            "mugutu.com": 766,
+            "veritas.org.ng": 718,
+            "esalesin.com": 692,
+            "johnmccrea.com": 689,
+            "amwebsolution.com": 687,
+            "iestpchincha.edu.pe": 685,
+            "amazonscouts.com": 683,
+            "147.45.44.104": 668,
+            "bitbucket.org": 577,
+            "141.98.11.136": 197,
+            "discordapp.com": 169
+          },
+          "top_tlds": {
+            "com": 26212,
+            "org": 5508,
+            "net": 1414,
+            "co.uk": 1146,
+            "ro": 1093,
+            "de": 991,
+            "pk": 932,
+            "shop": 821,
+            "org.ng": 718,
+            "edu.pe": 691,
+            "edu": 503,
+            "ru": 483,
+            "com.au": 473,
+            "it": 461,
+            "nl": 456
+          }
+        },
+        "legitimate_0": {
+          "count": 37540,
+          "https_rate_pct": 99.9867,
+          "http_rate_pct": 0.0133,
+          "missing_scheme_rate_pct": 0.0,
+          "root_only_path_rate_pct": 98.5828,
+          "nonroot_path_rate_pct": 1.4172,
+          "has_query_rate_pct": 0.1359,
+          "has_fragment_rate_pct": 0.0,
+          "is_ip_rate_pct": 0.0,
+          "is_punycode_rate_pct": 0.0,
+          "has_explicit_port_rate_pct": 0.0,
+          "has_at_symbol_rate_pct": 0.0027,
+          "hyphen_in_host_rate_pct": 7.4081,
+          "valid_url_rate_pct": 100.0,
+          "url_length": {
+            "count": 37540,
+            "min": 15.0,
+            "p25": 24.0,
+            "median": 27.0,
+            "mean": 27.6809,
+            "p75": 30.0,
+            "p95": 37.0,
+            "max": 178.0
+          },
+          "hostname_length": {
+            "count": 37540,
+            "min": 5.0,
+            "p25": 16.0,
+            "median": 19.0,
+            "mean": 19.1721,
+            "p75": 22.0,
+            "p95": 28.0,
+            "max": 44.0
+          },
+          "subdomain_count": {
+            "count": 37540,
+            "min": 0.0,
+            "p25": 1.0,
+            "median": 1.0,
+            "mean": 1.0252,
+            "p75": 1.0,
+            "p95": 1.0,
+            "max": 4.0
+          },
+          "path_length": {
+            "count": 37540,
+            "min": 0.0,
+            "p25": 0.0,
+            "median": 0.0,
+            "mean": 0.4868,
+            "p75": 0.0,
+            "p95": 0.0,
+            "max": 137.0
+          },
+          "path_depth": {
+            "count": 37540,
+            "min": 0.0,
+            "p25": 0.0,
+            "median": 0.0,
+            "mean": 0.0321,
+            "p75": 0.0,
+            "p95": 0.0,
+            "max": 6.0
+          },
+          "query_param_count": {
+            "count": 37540,
+            "min": 0.0,
+            "p25": 0.0,
+            "median": 0.0,
+            "mean": 0.0014,
+            "p75": 0.0,
+            "p95": 0.0,
+            "max": 2.0
+          },
+          "digit_count": {
+            "count": 37540,
+            "min": 0.0,
+            "p25": 0.0,
+            "median": 0.0,
+            "mean": 0.0808,
+            "p75": 0.0,
+            "p95": 0.0,
+            "max": 20.0
+          },
+          "special_char_count": {
+            "count": 37540,
+            "min": 0.0,
+            "p25": 0.0,
+            "median": 0.0,
+            "mean": 0.1267,
+            "p75": 0.0,
+            "p95": 1.0,
+            "max": 23.0
+          },
+          "scheme_counts": {
+            "https": 37535,
+            "http": 5
+          },
+          "unique_hostnames": 37114,
+          "unique_registrable_domains": 36556,
+          "domain_diversity_ratio": 0.973788,
+          "urls_per_registrable_domain": {
+            "count": 36556,
+            "min": 1.0,
+            "p25": 1.0,
+            "median": 1.0,
+            "mean": 1.0269,
+            "p75": 1.0,
+            "p95": 1.0,
+            "max": 104.0
+          },
+          "top1_domain_share_pct": 0.277,
+          "top10_domains_share_pct": 1.0522,
+          "top50_domains_share_pct": 1.8167,
+          "top_registrable_domains": {
+            "wikipedia.org": 104,
+            "stackoverflow.com": 100,
+            "youtube.com": 52,
+            "af.mil": 33,
+            "senate.gov": 21,
+            "nsw.gov.au": 21,
+            "cam.ac.uk": 19,
+            "ox.ac.uk": 18,
+            "nih.gov": 14,
+            "noaa.gov": 13,
+            "ca.gov": 13,
+            "army.mil": 13,
+            "uscourts.gov": 13,
+            "google.com": 11,
+            "marines.mil": 11
+          },
+          "top_tlds": {
+            "com": 19235,
+            "org": 4662,
+            "net": 1142,
+            "co.uk": 1040,
+            "de": 926,
+            "edu": 503,
+            "com.au": 459,
+            "nl": 444,
+            "it": 442,
+            "gov": 390,
+            "fr": 357,
+            "ca": 349,
+            "org.uk": 340,
+            "com.br": 266,
+            "ru": 253
+          }
+        },
+        "phishing_1": {
+          "count": 63678,
+          "https_rate_pct": 5.5325,
+          "http_rate_pct": 92.4244,
+          "missing_scheme_rate_pct": 2.0415,
+          "root_only_path_rate_pct": 0.6234,
+          "nonroot_path_rate_pct": 99.3766,
+          "has_query_rate_pct": 1.1762,
+          "has_fragment_rate_pct": 1.3364,
+          "is_ip_rate_pct": 77.0392,
+          "is_punycode_rate_pct": 0.0236,
+          "has_explicit_port_rate_pct": 64.5215,
+          "has_at_symbol_rate_pct": 0.0063,
+          "hyphen_in_host_rate_pct": 2.8283,
+          "valid_url_rate_pct": 99.8948,
+          "url_length": {
+            "count": 63678,
+            "min": 7.0,
+            "p25": 30.0,
+            "median": 34.0,
+            "mean": 39.4119,
+            "p75": 41.0,
+            "p95": 67.0,
+            "max": 474.0
+          },
+          "hostname_length": {
+            "count": 63678,
+            "min": 4.0,
+            "p25": 13.0,
+            "median": 14.0,
+            "mean": 15.1605,
+            "p75": 15.0,
+            "p95": 24.0,
+            "max": 234.0
+          },
+          "subdomain_count": {
+            "count": 63678,
+            "min": 0.0,
+            "p25": 0.0,
+            "median": 0.0,
+            "mean": 0.2088,
+            "p75": 0.0,
+            "p95": 1.0,
+            "max": 18.0
+          },
+          "path_length": {
+            "count": 63678,
+            "min": 0.0,
+            "p25": 5.0,
+            "median": 7.0,
+            "mean": 12.6922,
+            "p75": 16.0,
+            "p95": 36.0,
+            "max": 258.0
+          },
+          "path_depth": {
+            "count": 63678,
+            "min": 0.0,
+            "p25": 1.0,
+            "median": 1.0,
+            "mean": 1.327,
+            "p75": 2.0,
+            "p95": 2.0,
+            "max": 17.0
+          },
+          "query_param_count": {
+            "count": 63678,
+            "min": 0.0,
+            "p25": 0.0,
+            "median": 0.0,
+            "mean": 0.029,
+            "p75": 0.0,
+            "p95": 0.0,
+            "max": 23.0
+          },
+          "digit_count": {
+            "count": 63678,
+            "min": 0.0,
+            "p25": 11.0,
+            "median": 15.0,
+            "mean": 13.4773,
+            "p75": 16.0,
+            "p95": 17.0,
+            "max": 164.0
+          },
+          "special_char_count": {
+            "count": 63678,
+            "min": 0.0,
+            "p25": 0.0,
+            "median": 0.0,
+            "mean": 0.376,
+            "p75": 0.0,
+            "p95": 2.0,
+            "max": 83.0
+          },
+          "scheme_counts": {
+            "http": 58854,
+            "https": 3523,
+            "missing": 1300,
+            "ttp": 1
+          },
+          "unique_hostnames": 26888,
+          "unique_registrable_domains": 26220,
+          "domain_diversity_ratio": 0.411759,
+          "urls_per_registrable_domain": {
+            "count": 26220,
+            "min": 1.0,
+            "p25": 1.0,
+            "median": 1.0,
+            "mean": 2.4256,
+            "p75": 2.0,
+            "p95": 3.0,
+            "max": 965.0
+          },
+          "top1_domain_share_pct": 1.5154,
+          "top10_domains_share_pct": 12.0356,
+          "top50_domains_share_pct": 19.4306,
+          "top_registrable_domains": {
+            "cumpar-auto-orice-tip.ro": 965,
+            "healthnlife.pk": 924,
+            "powerforxes.shop": 770,
+            "uniformeslaamistad.com": 768,
+            "mugutu.com": 766,
+            "veritas.org.ng": 718,
+            "esalesin.com": 692,
+            "johnmccrea.com": 689,
+            "amwebsolution.com": 687,
+            "iestpchincha.edu.pe": 685,
+            "amazonscouts.com": 683,
+            "147.45.44.104": 668,
+            "bitbucket.org": 577,
+            "141.98.11.136": 197,
+            "discordapp.com": 169
+          },
+          "top_tlds": {
+            "com": 6976,
+            "ro": 979,
+            "pk": 924,
+            "org": 846,
+            "shop": 818,
+            "org.ng": 718,
+            "edu.pe": 685,
+            "net": 272,
+            "ru": 230,
+            "xyz": 171,
+            "com.br": 136,
+            "dev": 130,
+            "io": 130,
+            "co.uk": 106,
+            "me": 104
+          }
+        },
+        "bias_diagnostics": {
+          "both_classes_present": true,
+          "domains_in_both_classes_count": 7,
+          "sample_domains_in_both_classes": [
+            "altervista.org",
+            "archive.org",
+            "duckdns.org",
+            "github.com",
+            "google.com",
+            "spb.ru",
+            "weebly.com"
+          ],
+          "https_rate_gap_legit_minus_phish_pp": 94.4542,
+          "root_only_rate_gap_legit_minus_phish_pp": 97.9594,
+          "has_query_rate_gap_phish_minus_legit_pp": 1.0403,
+          "missing_scheme_abs_gap_pp": 2.0415,
+          "tld_total_variation_distance": 0.8449,
+          "shortcut_associations": {
+            "is_https": {
+              "cramers_v": 0.9292,
+              "nmi_with_label": 0.8192
+            },
+            "has_nonroot_path": {
+              "cramers_v": 0.9803,
+              "nmi_with_label": 0.921
+            },
+            "has_query": {
+              "cramers_v": 0.0568,
+              "nmi_with_label": 0.0031
+            },
+            "has_explicit_scheme": {
+              "cramers_v": 0.0876,
+              "nmi_with_label": 0.0091
+            },
+            "is_ip": {
+              "cramers_v": 0.7446,
+              "nmi_with_label": 0.5364
+            },
+            "tld_top20": {
+              "cramers_v": 0.8135,
+              "nmi_with_label": 0.6326
+            }
+          },
+          "bias_warning_flags": [
+            "SEVERE_HTTPS_SHORTCUT_SKEW (legit-phish gap = +94.5 pp)",
+            "SEVERE_ROOT_PATH_SKEW (legit-phish root-only gap = +98.0 pp)",
+            "HIGH_TLD_DISTRIBUTION_DIVERGENCE (TVD = 0.845)"
+          ]
+        }
+      },
+      "preliminary_split_feasibility": {
+        "feasible": true,
+        "verdict": "feasible",
+        "eligible_rows": 100788,
+        "eligible_registrable_domains": 62769,
+        "ungroupable_rows_missing_registrable_domain": 80,
+        "overall_phishing_rate_pct": 62.9162,
+        "largest_single_domain": "cumpar-auto-orice-tip.ro",
+        "largest_single_domain_rows": 965,
+        "largest_single_domain_share_pct": 0.9575,
+        "max_split_row_deviation_pp": 0.7547,
+        "max_split_class_deviation_pp": 1.2492,
+        "zero_leakage_verified": true,
+        "domain_overlaps": {
+          "train_val": 0,
+          "train_test": 0,
+          "val_test": 0
+        },
+        "canonical_url_overlaps": {
+          "train_val": 0,
+          "train_test": 0,
+          "val_test": 0
+        },
+        "splits": {
+          "train": {
+            "rows": 69791,
+            "row_share_pct": 69.2453,
+            "target_row_share_pct": 70.0,
+            "registrable_domains": 51331,
+            "domain_share_pct": 81.7776,
+            "legitimate_0": 26268,
+            "phishing_1": 43523,
+            "phishing_rate_pct": 62.3619
+          },
+          "val": {
+            "rows": 15498,
+            "row_share_pct": 15.3768,
+            "target_row_share_pct": 15.0,
+            "registrable_domains": 5720,
+            "domain_share_pct": 9.1128,
+            "legitimate_0": 5554,
+            "phishing_1": 9944,
+            "phishing_rate_pct": 64.1631
+          },
+          "test": {
+            "rows": 15499,
+            "row_share_pct": 15.3778,
+            "target_row_share_pct": 15.0,
+            "registrable_domains": 5718,
+            "domain_share_pct": 9.1096,
+            "legitimate_0": 5554,
+            "phishing_1": 9945,
+            "phishing_rate_pct": 64.1654
+          }
+        }
+      },
+      "audit_runtime_seconds": 15.13
+    },
+    "mendeley_url_phish_v2": {
+      "dataset_id": "mendeley_url_phish_v2",
+      "display_name": "URL-Phish V2",
+      "has_raw_urls": true,
+      "interim_parquet_path": "data/interim/mendeley_url_phish_v2.parquet",
+      "interim_parquet_size_bytes": 16292294,
+      "schema_audit": {
+        "file_path": "Dataset.csv",
+        "file_format": "csv",
+        "encoding": "utf-8-sig",
+        "row_count": 116600,
+        "column_count": 26,
+        "columns": [
+          "url",
+          "url_len",
+          "dom",
+          "dom_len",
+          "is_ip",
+          "tld",
+          "tld_len",
+          "subdom_cnt",
+          "letter_cnt",
+          "digit_cnt",
+          "special_cnt",
+          "eq_cnt",
+          "qm_cnt",
+          "amp_cnt",
+          "dot_cnt",
+          "dash_cnt",
+          "under_cnt",
+          "letter_ratio",
+          "digit_ratio",
+          "spec_ratio",
+          "is_https",
+          "slash_cnt",
+          "entropy",
+          "path_len",
+          "query_len",
+          "label"
+        ],
+        "dtypes": {
+          "url": "hxxps://site-00001.invalid/redacted",
+          "url_len": "int64",
+          "dom": "str",
+          "dom_len": "int64",
+          "is_ip": "int64",
+          "tld": "str",
+          "tld_len": "int64",
+          "subdom_cnt": "int64",
+          "letter_cnt": "int64",
+          "digit_cnt": "int64",
+          "special_cnt": "int64",
+          "eq_cnt": "int64",
+          "qm_cnt": "int64",
+          "amp_cnt": "int64",
+          "dot_cnt": "int64",
+          "dash_cnt": "int64",
+          "under_cnt": "int64",
+          "letter_ratio": "float64",
+          "digit_ratio": "float64",
+          "spec_ratio": "float64",
+          "is_https": "int64",
+          "slash_cnt": "int64",
+          "entropy": "float64",
+          "path_len": "int64",
+          "query_len": "int64",
+          "label": "int64"
+        },
+        "missing_values_by_column": {
+          "tld": 14
+        },
+        "total_missing_cells": 14,
+        "empty_strings_by_column": {},
+        "total_empty_string_cells": 0,
+        "malformed_line_count": 0,
+        "exact_full_row_duplicates": 1369,
+        "has_raw_url_column": true,
+        "raw_url_column": "url",
+        "timestamp_columns_detected": [],
+        "target": {
+          "target_column": "label",
+          "distinct_values": [
+            "0",
+            "1"
+          ],
+          "value_counts": {
+            "0": 100000,
+            "1": 16600
+          },
+          "value_percentages": {
+            "0": 85.7633,
+            "1": 14.2367
+          },
+          "missing_target_count": 0
+        }
+      },
+      "label_mapping_summary": {
+        "dataset_id": "mendeley_url_phish_v2",
+        "label_column": "label",
+        "total_rows": 116600,
+        "mapped_legitimate_0": 100000,
+        "mapped_phishing_1": 16600,
+        "unmapped_or_missing_rows": 0,
+        "unmapped_value_counts": {}
+      },
+      "class_counts": {
+        "legitimate_0": 100000,
+        "phishing_1": 16600,
+        "unmapped_or_missing": 0
+      },
+      "within_dataset_duplicates": {
+        "total_rows": 116600,
+        "unique_exact_urls": 115231,
+        "exact_duplicate_rows": 1369,
+        "exact_duplicate_rate_pct": 1.1741,
+        "unique_canonical_urls": 115088,
+        "canonical_duplicate_rows": 1512,
+        "canonical_duplicate_rate_pct": 1.2967,
+        "within_dataset_conflict_urls": 0,
+        "within_dataset_conflict_rows": 0,
+        "unique_registrable_domains": 90853,
+        "domains_with_multiple_canonical_urls": 4577,
+        "domains_in_both_classes": 24
+      },
+      "url_and_bias_audit": {
+        "total_rows": 116600,
+        "labeled_rows": 116600,
+        "class_counts": {
+          "legitimate_0": 100000,
+          "phishing_1": 16600,
+          "unmapped_or_missing": 0
+        },
+        "class_percentages": {
+          "legitimate_0_pct": 85.7633,
+          "phishing_1_pct": 14.2367
+        },
+        "overall": {
+          "count": 116600,
+          "https_rate_pct": 43.1141,
+          "http_rate_pct": 56.8859,
+          "missing_scheme_rate_pct": 0.0,
+          "root_only_path_rate_pct": 72.0172,
+          "nonroot_path_rate_pct": 27.9828,
+          "has_query_rate_pct": 3.7882,
+          "has_fragment_rate_pct": 0.3139,
+          "is_ip_rate_pct": 0.0111,
+          "is_punycode_rate_pct": 0.0729,
+          "has_explicit_port_rate_pct": 0.0369,
+          "has_at_symbol_rate_pct": 0.1578,
+          "hyphen_in_host_rate_pct": 14.1184,
+          "valid_url_rate_pct": 99.9949,
+          "url_length": {
+            "count": 116600,
+            "min": 12.0,
+            "p25": 22.0,
+            "median": 27.0,
+            "mean": 32.9525,
+            "p75": 34.0,
+            "p95": 64.0,
+            "max": 1202.0
+          },
+          "hostname_length": {
+            "count": 116600,
+            "min": 4.0,
+            "p25": 13.0,
+            "median": 16.0,
+            "mean": 17.4057,
+            "p75": 21.0,
+            "p95": 29.0,
+            "max": 97.0
+          },
+          "subdomain_count": {
+            "count": 116600,
+            "min": 0.0,
+            "p25": 1.0,
+            "median": 1.0,
+            "mean": 0.8456,
+            "p75": 1.0,
+            "p95": 1.0,
+            "max": 7.0
+          },
+          "path_length": {
+            "count": 116600,
+            "min": 0.0,
+            "p25": 1.0,
+            "median": 1.0,
+            "mean": 6.4051,
+            "p75": 4.0,
+            "p95": 31.0,
+            "max": 670.0
+          },
+          "path_depth": {
+            "count": 116600,
+            "min": 0.0,
+            "p25": 0.0,
+            "median": 0.0,
+            "mean": 0.5021,
+            "p75": 1.0,
+            "p95": 3.0,
+            "max": 17.0
+          },
+          "query_param_count": {
+            "count": 116600,
+            "min": 0.0,
+            "p25": 0.0,
+            "median": 0.0,
+            "mean": 0.0969,
+            "p75": 0.0,
+            "p95": 0.0,
+            "max": 55.0
+          },
+          "digit_count": {
+            "count": 116600,
+            "min": 0.0,
+            "p25": 0.0,
+            "median": 0.0,
+            "mean": 0.944,
+            "p75": 0.0,
+            "p95": 5.0,
+            "max": 321.0
+          },
+          "special_char_count": {
+            "count": 116600,
+            "min": 0.0,
+            "p25": 0.0,
+            "median": 0.0,
+            "mean": 0.6062,
+            "p75": 0.0,
+            "p95": 3.0,
+            "max": 223.0
+          },
+          "scheme_counts": {
+            "http": 66329,
+            "https": 50271
+          },
+          "unique_hostnames": 103005,
+          "unique_registrable_domains": 90853,
+          "domain_diversity_ratio": 0.779185,
+          "urls_per_registrable_domain": {
+            "count": 90853,
+            "min": 1.0,
+            "p25": 1.0,
+            "median": 1.0,
+            "mean": 1.2833,
+            "p75": 1.0,
+            "p95": 2.0,
+            "max": 2465.0
+          },
+          "top1_domain_share_pct": 2.1141,
+          "top10_domains_share_pct": 6.2599,
+          "top50_domains_share_pct": 9.5738,
+          "top_registrable_domains": {
+            "weebly.com": 2465,
+            "google.com": 1450,
+            "pages.dev": 1050,
+            "bit.ly": 763,
+            "hsforms.com": 358,
+            "qrco.de": 329,
+            "r2.dev": 240,
+            "va.gov": 222,
+            "q-r.to": 212,
+            "ead.me": 210,
+            "campaign-archive.com": 204,
+            "t.co": 200,
+            "jotform.com": 198,
+            "webflow.io": 164,
+            "wixsite.com": 160
+          },
+          "top_tlds": {
+            "com": 33826,
+            "org": 17488,
+            "edu": 3860,
+            "de": 3778,
+            "fr": 2252,
+            "cz": 2194,
+            "ru": 1959,
+            "gov": 1685,
+            "net": 1402,
+            "dev": 1334,
+            "ca": 1312,
+            "no": 1233,
+            "it": 1177,
+            "org.uk": 1135,
+            "ac.jp": 1105
+          }
+        },
+        "legitimate_0": {
+          "count": 100000,
+          "https_rate_pct": 35.093,
+          "http_rate_pct": 64.907,
+          "missing_scheme_rate_pct": 0.0,
+          "root_only_path_rate_pct": 76.64,
+          "nonroot_path_rate_pct": 23.36,
+          "has_query_rate_pct": 2.002,
+          "has_fragment_rate_pct": 0.186,
+          "is_ip_rate_pct": 0.006,
+          "is_punycode_rate_pct": 0.038,
+          "has_explicit_port_rate_pct": 0.027,
+          "has_at_symbol_rate_pct": 0.008,
+          "hyphen_in_host_rate_pct": 10.516,
+          "valid_url_rate_pct": 100.0,
+          "url_length": {
+            "count": 100000,
+            "min": 12.0,
+            "p25": 22.0,
+            "median": 26.0,
+            "mean": 29.0761,
+            "p75": 32.0,
+            "p95": 51.0,
+            "max": 582.0
+          },
+          "hostname_length": {
+            "count": 100000,
+            "min": 4.0,
+            "p25": 13.0,
+            "median": 16.0,
+            "mean": 16.7559,
+            "p75": 20.0,
+            "p95": 27.0,
+            "max": 73.0
+          },
+          "subdomain_count": {
+            "count": 100000,
+            "min": 0.0,
+            "p25": 1.0,
+            "median": 1.0,
+            "mean": 0.8657,
+            "p75": 1.0,
+            "p95": 1.0,
+            "max": 7.0
+          },
+          "path_length": {
+            "count": 100000,
+            "min": 0.0,
+            "p25": 1.0,
+            "median": 1.0,
+            "mean": 4.6067,
+            "p75": 1.0,
+            "p95": 23.0,
+            "max": 456.0
+          },
+          "path_depth": {
+            "count": 100000,
+            "min": 0.0,
+            "p25": 0.0,
+            "median": 0.0,
+            "mean": 0.3946,
+            "p75": 0.0,
+            "p95": 2.0,
+            "max": 13.0
+          },
+          "query_param_count": {
+            "count": 100000,
+            "min": 0.0,
+            "p25": 0.0,
+            "median": 0.0,
+            "mean": 0.0269,
+            "p75": 0.0,
+            "p95": 0.0,
+            "max": 8.0
+          },
+          "digit_count": {
+            "count": 100000,
+            "min": 0.0,
+            "p25": 0.0,
+            "median": 0.0,
+            "mean": 0.1456,
+            "p75": 0.0,
+            "p95": 0.0,
+            "max": 61.0
+          },
+          "special_char_count": {
+            "count": 100000,
+            "min": 0.0,
+            "p25": 0.0,
+            "median": 0.0,
+            "mean": 0.3329,
+            "p75": 0.0,
+            "p95": 2.0,
+            "max": 51.0
+          },
+          "scheme_counts": {
+            "http": 64907,
+            "https": 35093
+          },
+          "unique_hostnames": 92462,
+          "unique_registrable_domains": 86532,
+          "domain_diversity_ratio": 0.86532,
+          "urls_per_registrable_domain": {
+            "count": 86532,
+            "min": 1.0,
+            "p25": 1.0,
+            "median": 1.0,
+            "mean": 1.1556,
+            "p75": 1.0,
+            "p95": 1.0,
+            "max": 222.0
+          },
+          "top1_domain_share_pct": 0.222,
+          "top10_domains_share_pct": 1.114,
+          "top50_domains_share_pct": 2.671,
+          "top_registrable_domains": {
+            "va.gov": 222,
+            "cas.cn": 148,
+            "www.nhs.uk": 111,
+            "cnr.it": 107,
+            "usda.gov": 106,
+            "cnrs.fr": 99,
+            "energy.gov": 88,
+            "csic.es": 85,
+            "mpg.de": 76,
+            "usgs.gov": 72,
+            "noaa.gov": 67,
+            "nsw.gov.au": 60,
+            "europa.eu": 57,
+            "drdo.gov.in": 56,
+            "www.gov.uk": 55
+          },
+          "top_tlds": {
+            "com": 25749,
+            "org": 17366,
+            "edu": 3860,
+            "de": 3398,
+            "cz": 2194,
+            "fr": 2163,
+            "ru": 1830,
+            "gov": 1685,
+            "ca": 1303,
+            "net": 1245,
+            "no": 1233,
+            "it": 1145,
+            "org.uk": 1134,
+            "ac.jp": 1105,
+            "co.uk": 1079
+          }
+        },
+        "phishing_1": {
+          "count": 16600,
+          "https_rate_pct": 91.4337,
+          "http_rate_pct": 8.5663,
+          "missing_scheme_rate_pct": 0.0,
+          "root_only_path_rate_pct": 44.1687,
+          "nonroot_path_rate_pct": 55.8313,
+          "has_query_rate_pct": 14.5482,
+          "has_fragment_rate_pct": 1.0843,
+          "is_ip_rate_pct": 0.0422,
+          "is_punycode_rate_pct": 0.2831,
+          "has_explicit_port_rate_pct": 0.0964,
+          "has_at_symbol_rate_pct": 1.0602,
+          "hyphen_in_host_rate_pct": 35.8193,
+          "valid_url_rate_pct": 99.9639,
+          "url_length": {
+            "count": 16600,
+            "min": 15.0,
+            "p25": 29.0,
+            "median": 38.0,
+            "mean": 56.3047,
+            "p75": 55.0,
+            "p95": 175.0,
+            "max": 1202.0
+          },
+          "hostname_length": {
+            "count": 16600,
+            "min": 4.0,
+            "p25": 14.0,
+            "median": 20.0,
+            "mean": 21.3205,
+            "p75": 28.0,
+            "p95": 43.0,
+            "max": 97.0
+          },
+          "subdomain_count": {
+            "count": 16600,
+            "min": 0.0,
+            "p25": 0.0,
+            "median": 1.0,
+            "mean": 0.7249,
+            "p75": 1.0,
+            "p95": 1.0,
+            "max": 5.0
+          },
+          "path_length": {
+            "count": 16600,
+            "min": 0.0,
+            "p25": 1.0,
+            "median": 6.0,
+            "mean": 17.2385,
+            "p75": 16.0,
+            "p95": 108.0,
+            "max": 670.0
+          },
+          "path_depth": {
+            "count": 16600,
+            "min": 0.0,
+            "p25": 0.0,
+            "median": 1.0,
+            "mean": 1.1502,
+            "p75": 1.0,
+            "p95": 5.0,
+            "max": 17.0
+          },
+          "query_param_count": {
+            "count": 16600,
+            "min": 0.0,
+            "p25": 0.0,
+            "median": 0.0,
+            "mean": 0.5184,
+            "p75": 0.0,
+            "p95": 5.0,
+            "max": 55.0
+          },
+          "digit_count": {
+            "count": 16600,
+            "min": 0.0,
+            "p25": 0.0,
+            "median": 1.0,
+            "mean": 5.7534,
+            "p75": 6.0,
+            "p95": 22.0,
+            "max": 321.0
+          },
+          "special_char_count": {
+            "count": 16600,
+            "min": 0.0,
+            "p25": 0.0,
+            "median": 1.0,
+            "mean": 2.2528,
+            "p75": 2.0,
+            "p95": 10.0,
+            "max": 223.0
+          },
+          "scheme_counts": {
+            "https": 15178,
+            "http": 1422
+          },
+          "unique_hostnames": 10546,
+          "unique_registrable_domains": 4345,
+          "domain_diversity_ratio": 0.261747,
+          "urls_per_registrable_domain": {
+            "count": 4345,
+            "min": 1.0,
+            "p25": 1.0,
+            "median": 1.0,
+            "mean": 3.8191,
+            "p75": 2.0,
+            "p95": 3.0,
+            "max": 2454.0
+          },
+          "top1_domain_share_pct": 14.7831,
+          "top10_domains_share_pct": 43.7289,
+          "top50_domains_share_pct": 61.4337,
+          "top_registrable_domains": {
+            "weebly.com": 2454,
+            "google.com": 1439,
+            "pages.dev": 1050,
+            "bit.ly": 763,
+            "hsforms.com": 358,
+            "qrco.de": 329,
+            "r2.dev": 240,
+            "q-r.to": 212,
+            "ead.me": 210,
+            "campaign-archive.com": 204,
+            "t.co": 200,
+            "jotform.com": 198,
+            "webflow.io": 164,
+            "web.app": 157,
+            "wixsite.com": 150
+          },
+          "top_tlds": {
+            "com": 8077,
+            "dev": 1333,
+            "ly": 823,
+            "app": 438,
+            "me": 382,
+            "de": 380,
+            "io": 365,
+            "shop": 350,
+            "co": 345,
+            "cn": 320,
+            "icu": 253,
+            "cfd": 221,
+            "to": 215,
+            "cc": 193,
+            "top": 182
+          }
+        },
+        "bias_diagnostics": {
+          "both_classes_present": true,
+          "domains_in_both_classes_count": 24,
+          "sample_domains_in_both_classes": [
+            "5mp.eu",
+            "adobe.com",
+            "amazonaws.com",
+            "archive.org",
+            "azurewebsites.net",
+            "blogspot.com",
+            "box.com",
+            "criteo.com",
+            "dropbox.com",
+            "gitlab.io",
+            "google.com",
+            "home.pl",
+            "jimdofree.com",
+            "kemkes.go.id",
+            "matsuniversity.ac.in",
+            "mufg.jp",
+            "myftpupload.com",
+            "myshopify.com",
+            "squarespace.com",
+            "uk.com"
+          ],
+          "https_rate_gap_legit_minus_phish_pp": -56.3407,
+          "root_only_rate_gap_legit_minus_phish_pp": 32.4713,
+          "has_query_rate_gap_phish_minus_legit_pp": 12.5462,
+          "missing_scheme_abs_gap_pp": 0.0,
+          "tld_total_variation_distance": 0.645,
+          "shortcut_associations": {
+            "is_https": {
+              "cramers_v": 0.3975,
+              "nmi_with_label": 0.2107
+            },
+            "has_nonroot_path": {
+              "cramers_v": 0.2528,
+              "nmi_with_label": 0.0706
+            },
+            "has_query": {
+              "cramers_v": 0.2296,
+              "nmi_with_label": 0.0439
+            },
+            "has_explicit_scheme": {
+              "cramers_v": 0.0,
+              "nmi_with_label": 0.0
+            },
+            "is_ip": {
+              "cramers_v": 0.012,
+              "nmi_with_label": 0.0001
+            },
+            "tld_top20": {
+              "cramers_v": 0.3789,
+              "nmi_with_label": 0.1831
+            }
+          },
+          "bias_warning_flags": [
+            "SEVERE_HTTPS_SHORTCUT_SKEW (legit-phish gap = -56.3 pp)",
+            "SEVERE_ROOT_PATH_SKEW (legit-phish root-only gap = +32.5 pp)",
+            "HIGH_PHISH_DOMAIN_CONCENTRATION (top-10 phish domains = 43.7%)",
+            "HIGH_TLD_DISTRIBUTION_DIVERGENCE (TVD = 0.645)"
+          ]
+        }
+      },
+      "preliminary_split_feasibility": {
+        "feasible": true,
+        "verdict": "feasible",
+        "eligible_rows": 115079,
+        "eligible_registrable_domains": 90853,
+        "ungroupable_rows_missing_registrable_domain": 9,
+        "overall_phishing_rate_pct": 14.371,
+        "largest_single_domain": "weebly.com",
+        "largest_single_domain_rows": 2454,
+        "largest_single_domain_share_pct": 2.1324,
+        "max_split_row_deviation_pp": 0.0072,
+        "max_split_class_deviation_pp": 0.0388,
+        "zero_leakage_verified": true,
+        "domain_overlaps": {
+          "train_val": 0,
+          "train_test": 0,
+          "val_test": 0
+        },
+        "canonical_url_overlaps": {
+          "train_val": 0,
+          "train_test": 0,
+          "val_test": 0
+        },
+        "splits": {
+          "train": {
+            "rows": 80547,
+            "row_share_pct": 69.9928,
+            "target_row_share_pct": 70.0,
+            "registrable_domains": 73293,
+            "domain_share_pct": 80.6721,
+            "legitimate_0": 68985,
+            "phishing_1": 11562,
+            "phishing_rate_pct": 14.3544
+          },
+          "val": {
+            "rows": 17266,
+            "row_share_pct": 15.0036,
+            "target_row_share_pct": 15.0,
+            "registrable_domains": 8782,
+            "domain_share_pct": 9.6662,
+            "legitimate_0": 14778,
+            "phishing_1": 2488,
+            "phishing_rate_pct": 14.4098
+          },
+          "test": {
+            "rows": 17266,
+            "row_share_pct": 15.0036,
+            "target_row_share_pct": 15.0,
+            "registrable_domains": 8778,
+            "domain_share_pct": 9.6618,
+            "legitimate_0": 14778,
+            "phishing_1": 2488,
+            "phishing_rate_pct": 14.4098
+          }
+        }
+      },
+      "audit_runtime_seconds": 16.99
+    },
+    "mendeley_philegit_100k": {
+      "dataset_id": "mendeley_philegit_100k",
+      "display_name": "PhiLegit-100K",
+      "has_raw_urls": true,
+      "interim_parquet_path": "data/interim/mendeley_philegit_100k.parquet",
+      "interim_parquet_size_bytes": 16135112,
+      "schema_audit": {
+        "file_path": "PhiLegit-100K.csv",
+        "file_format": "csv",
+        "encoding": "utf-8-sig",
+        "row_count": 100000,
+        "column_count": 4,
+        "columns": [
+          "URL",
+          "label_legit_1_phish_0",
+          "source_dataset",
+          "features_json"
+        ],
+        "dtypes": {
+          "URL": "str",
+          "label_legit_1_phish_0": "int64",
+          "source_dataset": "str",
+          "features_json": "str"
+        },
+        "missing_values_by_column": {},
+        "total_missing_cells": 0,
+        "empty_strings_by_column": {},
+        "total_empty_string_cells": 0,
+        "malformed_line_count": 0,
+        "exact_full_row_duplicates": 0,
+        "has_raw_url_column": true,
+        "raw_url_column": "URL",
+        "timestamp_columns_detected": [],
+        "target": {
+          "target_column": "label_legit_1_phish_0",
+          "distinct_values": [
+            "0",
+            "1"
+          ],
+          "value_counts": {
+            "0": 50000,
+            "1": 50000
+          },
+          "value_percentages": {
+            "0": 50.0,
+            "1": 50.0
+          },
+          "missing_target_count": 0
+        }
+      },
+      "label_mapping_summary": {
+        "dataset_id": "mendeley_philegit_100k",
+        "label_column": "label_legit_1_phish_0",
+        "total_rows": 100000,
+        "mapped_legitimate_0": 50000,
+        "mapped_phishing_1": 50000,
+        "unmapped_or_missing_rows": 0,
+        "unmapped_value_counts": {}
+      },
+      "class_counts": {
+        "legitimate_0": 50000,
+        "phishing_1": 50000,
+        "unmapped_or_missing": 0
+      },
+      "within_dataset_duplicates": {
+        "total_rows": 100000,
+        "unique_exact_urls": 100000,
+        "exact_duplicate_rows": 0,
+        "exact_duplicate_rate_pct": 0.0,
+        "unique_canonical_urls": 99948,
+        "canonical_duplicate_rows": 52,
+        "canonical_duplicate_rate_pct": 0.052,
+        "within_dataset_conflict_urls": 0,
+        "within_dataset_conflict_rows": 0,
+        "unique_registrable_domains": 75381,
+        "domains_with_multiple_canonical_urls": 3716,
+        "domains_in_both_classes": 28
+      },
+      "url_and_bias_audit": {
+        "total_rows": 100000,
+        "labeled_rows": 100000,
+        "class_counts": {
+          "legitimate_0": 50000,
+          "phishing_1": 50000,
+          "unmapped_or_missing": 0
+        },
+        "class_percentages": {
+          "legitimate_0_pct": 50.0,
+          "phishing_1_pct": 50.0
+        },
+        "overall": {
+          "count": 100000,
+          "https_rate_pct": 65.868,
+          "http_rate_pct": 33.745,
+          "missing_scheme_rate_pct": 0.387,
+          "root_only_path_rate_pct": 72.171,
+          "nonroot_path_rate_pct": 27.829,
+          "has_query_rate_pct": 2.115,
+          "has_fragment_rate_pct": 0.506,
+          "is_ip_rate_pct": 15.199,
+          "is_punycode_rate_pct": 0.05,
+          "has_explicit_port_rate_pct": 12.546,
+          "has_at_symbol_rate_pct": 0.471,
+          "hyphen_in_host_rate_pct": 13.994,
+          "valid_url_rate_pct": 99.974,
+          "url_length": {
+            "count": 100000,
+            "min": 10.0,
+            "p25": 25.0,
+            "median": 29.0,
+            "mean": 35.4572,
+            "p75": 35.0,
+            "p95": 67.0,
+            "max": 4247.0
+          },
+          "hostname_length": {
+            "count": 100000,
+            "min": 4.0,
+            "p25": 14.0,
+            "median": 18.0,
+            "mean": 20.0084,
+            "p75": 23.0,
+            "p95": 35.0,
+            "max": 231.0
+          },
+          "subdomain_count": {
+            "count": 100000,
+            "min": 0.0,
+            "p25": 1.0,
+            "median": 1.0,
+            "mean": 0.8985,
+            "p75": 1.0,
+            "p95": 2.0,
+            "max": 16.0
+          },
+          "path_length": {
+            "count": 100000,
+            "min": 0.0,
+            "p25": 0.0,
+            "median": 0.0,
+            "mean": 5.166,
+            "p75": 2.0,
+            "p95": 31.0,
+            "max": 4211.0
+          },
+          "path_depth": {
+            "count": 100000,
+            "min": 0.0,
+            "p25": 0.0,
+            "median": 0.0,
+            "mean": 0.441,
+            "p75": 1.0,
+            "p95": 2.0,
+            "max": 29.0
+          },
+          "query_param_count": {
+            "count": 100000,
+            "min": 0.0,
+            "p25": 0.0,
+            "median": 0.0,
+            "mean": 0.0672,
+            "p75": 0.0,
+            "p95": 0.0,
+            "max": 59.0
+          },
+          "digit_count": {
+            "count": 100000,
+            "min": 0.0,
+            "p25": 0.0,
+            "median": 0.0,
+            "mean": 3.9788,
+            "p75": 6.0,
+            "p95": 16.0,
+            "max": 2011.0
+          },
+          "special_char_count": {
+            "count": 100000,
+            "min": 0.0,
+            "p25": 0.0,
+            "median": 0.0,
+            "mean": 0.4817,
+            "p75": 0.0,
+            "p95": 2.0,
+            "max": 640.0
+          },
+          "scheme_counts": {
+            "https": 65868,
+            "http": 33745,
+            "missing": 387
+          },
+          "unique_hostnames": 88715,
+          "unique_registrable_domains": 75381,
+          "domain_diversity_ratio": 0.75381,
+          "urls_per_registrable_domain": {
+            "count": 75381,
+            "min": 1.0,
+            "p25": 1.0,
+            "median": 1.0,
+            "mean": 1.3262,
+            "p75": 1.0,
+            "p95": 1.0,
+            "max": 1724.0
+          },
+          "top1_domain_share_pct": 1.724,
+          "top10_domains_share_pct": 7.582,
+          "top50_domains_share_pct": 13.904,
+          "top_registrable_domains": {
+            "web.app": 1724,
+            "firebaseapp.com": 1643,
+            "repl.co": 1131,
+            "weeblysite.com": 913,
+            "ipfs.io": 460,
+            "workers.dev": 426,
+            "square.site": 376,
+            "cumpar-auto-orice-tip.ro": 310,
+            "pantheonsite.io": 301,
+            "healthnlife.pk": 298,
+            "xsph.ru": 280,
+            "google.com": 273,
+            "dweb.link": 270,
+            "godaddysites.com": 261,
+            "duckdns.org": 239
+          },
+          "top_tlds": {
+            "com": 40808,
+            "org": 7125,
+            "net": 2447,
+            "app": 1976,
+            "co": 1645,
+            "co.uk": 1547,
+            "de": 1500,
+            "io": 1366,
+            "ru": 1346,
+            "dev": 729,
+            "top": 705,
+            "edu": 681,
+            "fr": 672,
+            "it": 672,
+            "com.au": 670
+          }
+        },
+        "legitimate_0": {
+          "count": 50000,
+          "https_rate_pct": 100.0,
+          "http_rate_pct": 0.0,
+          "missing_scheme_rate_pct": 0.0,
+          "root_only_path_rate_pct": 99.712,
+          "nonroot_path_rate_pct": 0.288,
+          "has_query_rate_pct": 0.032,
+          "has_fragment_rate_pct": 0.0,
+          "is_ip_rate_pct": 0.0,
+          "is_punycode_rate_pct": 0.0,
+          "has_explicit_port_rate_pct": 0.0,
+          "has_at_symbol_rate_pct": 0.0,
+          "hyphen_in_host_rate_pct": 7.646,
+          "valid_url_rate_pct": 100.0,
+          "url_length": {
+            "count": 50000,
+            "min": 15.0,
+            "p25": 24.0,
+            "median": 27.0,
+            "mean": 27.3152,
+            "p75": 30.0,
+            "p95": 36.0,
+            "max": 125.0
+          },
+          "hostname_length": {
+            "count": 50000,
+            "min": 7.0,
+            "p25": 16.0,
+            "median": 19.0,
+            "mean": 19.2131,
+            "p75": 22.0,
+            "p95": 28.0,
+            "max": 44.0
+          },
+          "subdomain_count": {
+            "count": 50000,
+            "min": 0.0,
+            "p25": 1.0,
+            "median": 1.0,
+            "mean": 1.0291,
+            "p75": 1.0,
+            "p95": 1.0,
+            "max": 4.0
+          },
+          "path_length": {
+            "count": 50000,
+            "min": 0.0,
+            "p25": 0.0,
+            "median": 0.0,
+            "mean": 0.0977,
+            "p75": 0.0,
+            "p95": 0.0,
+            "max": 100.0
+          },
+          "path_depth": {
+            "count": 50000,
+            "min": 0.0,
+            "p25": 0.0,
+            "median": 0.0,
+            "mean": 0.0066,
+            "p75": 0.0,
+            "p95": 0.0,
+            "max": 6.0
+          },
+          "query_param_count": {
+            "count": 50000,
+            "min": 0.0,
+            "p25": 0.0,
+            "median": 0.0,
+            "mean": 0.0003,
+            "p75": 0.0,
+            "p95": 0.0,
+            "max": 1.0
+          },
+          "digit_count": {
+            "count": 50000,
+            "min": 0.0,
+            "p25": 0.0,
+            "median": 0.0,
+            "mean": 0.0564,
+            "p75": 0.0,
+            "p95": 0.0,
+            "max": 19.0
+          },
+          "special_char_count": {
+            "count": 50000,
+            "min": 0.0,
+            "p25": 0.0,
+            "median": 0.0,
+            "mean": 0.0937,
+            "p75": 0.0,
+            "p95": 1.0,
+            "max": 15.0
+          },
+          "scheme_counts": {
+            "https": 50000
+          },
+          "unique_hostnames": 49902,
+          "unique_registrable_domains": 49123,
+          "domain_diversity_ratio": 0.98246,
+          "urls_per_registrable_domain": {
+            "count": 49123,
+            "min": 1.0,
+            "p25": 1.0,
+            "median": 1.0,
+            "mean": 1.0179,
+            "p75": 1.0,
+            "p95": 1.0,
+            "max": 44.0
+          },
+          "top1_domain_share_pct": 0.088,
+          "top10_domains_share_pct": 0.59,
+          "top50_domains_share_pct": 1.234,
+          "top_registrable_domains": {
+            "af.mil": 44,
+            "wikipedia.org": 42,
+            "stackoverflow.com": 37,
+            "ca.gov": 35,
+            "senate.gov": 29,
+            "ox.ac.uk": 27,
+            "nsw.gov.au": 24,
+            "cam.ac.uk": 23,
+            "fraunhofer.de": 18,
+            "youtube.com": 16,
+            "ucla.edu": 16,
+            "noaa.gov": 15,
+            "marines.mil": 14,
+            "army.mil": 14,
+            "uscourts.gov": 12
+          },
+          "top_tlds": {
+            "com": 25564,
+            "org": 6126,
+            "net": 1459,
+            "co.uk": 1421,
+            "de": 1248,
+            "edu": 680,
+            "it": 597,
+            "com.au": 572,
+            "nl": 539,
+            "org.uk": 514,
+            "fr": 512,
+            "gov": 493,
+            "ca": 484,
+            "com.br": 357,
+            "ru": 343
+          }
+        },
+        "phishing_1": {
+          "count": 50000,
+          "https_rate_pct": 31.736,
+          "http_rate_pct": 67.49,
+          "missing_scheme_rate_pct": 0.774,
+          "root_only_path_rate_pct": 44.63,
+          "nonroot_path_rate_pct": 55.37,
+          "has_query_rate_pct": 4.198,
+          "has_fragment_rate_pct": 1.012,
+          "is_ip_rate_pct": 30.398,
+          "is_punycode_rate_pct": 0.1,
+          "has_explicit_port_rate_pct": 25.092,
+          "has_at_symbol_rate_pct": 0.942,
+          "hyphen_in_host_rate_pct": 20.342,
+          "valid_url_rate_pct": 99.948,
+          "url_length": {
+            "count": 50000,
+            "min": 10.0,
+            "p25": 28.0,
+            "median": 34.0,
+            "mean": 43.5991,
+            "p75": 46.0,
+            "p95": 89.0,
+            "max": 4247.0
+          },
+          "hostname_length": {
+            "count": 50000,
+            "min": 4.0,
+            "p25": 14.0,
+            "median": 17.0,
+            "mean": 20.8036,
+            "p75": 25.0,
+            "p95": 41.0,
+            "max": 231.0
+          },
+          "subdomain_count": {
+            "count": 50000,
+            "min": 0.0,
+            "p25": 0.0,
+            "median": 1.0,
+            "mean": 0.7678,
+            "p75": 1.0,
+            "p95": 2.0,
+            "max": 16.0
+          },
+          "path_length": {
+            "count": 50000,
+            "min": 0.0,
+            "p25": 1.0,
+            "median": 2.0,
+            "mean": 10.2344,
+            "p75": 11.0,
+            "p95": 43.0,
+            "max": 4211.0
+          },
+          "path_depth": {
+            "count": 50000,
+            "min": 0.0,
+            "p25": 0.0,
+            "median": 1.0,
+            "mean": 0.8754,
+            "p75": 1.0,
+            "p95": 3.0,
+            "max": 29.0
+          },
+          "query_param_count": {
+            "count": 50000,
+            "min": 0.0,
+            "p25": 0.0,
+            "median": 0.0,
+            "mean": 0.134,
+            "p75": 0.0,
+            "p95": 0.0,
+            "max": 59.0
+          },
+          "digit_count": {
+            "count": 50000,
+            "min": 0.0,
+            "p25": 0.0,
+            "median": 6.0,
+            "mean": 7.9012,
+            "p75": 14.0,
+            "p95": 17.0,
+            "max": 2011.0
+          },
+          "special_char_count": {
+            "count": 50000,
+            "min": 0.0,
+            "p25": 0.0,
+            "median": 0.0,
+            "mean": 0.8696,
+            "p75": 1.0,
+            "p95": 4.0,
+            "max": 640.0
+          },
+          "scheme_counts": {
+            "http": 33745,
+            "https": 15868,
+            "missing": 387
+          },
+          "unique_hostnames": 38819,
+          "unique_registrable_domains": 26286,
+          "domain_diversity_ratio": 0.52572,
+          "urls_per_registrable_domain": {
+            "count": 26286,
+            "min": 1.0,
+            "p25": 1.0,
+            "median": 1.0,
+            "mean": 1.901,
+            "p75": 1.0,
+            "p95": 2.0,
+            "max": 1724.0
+          },
+          "top1_domain_share_pct": 3.448,
+          "top10_domains_share_pct": 15.164,
+          "top50_domains_share_pct": 27.8,
+          "top_registrable_domains": {
+            "web.app": 1724,
+            "firebaseapp.com": 1643,
+            "repl.co": 1131,
+            "weeblysite.com": 913,
+            "ipfs.io": 460,
+            "workers.dev": 426,
+            "square.site": 376,
+            "cumpar-auto-orice-tip.ro": 310,
+            "pantheonsite.io": 301,
+            "healthnlife.pk": 298,
+            "xsph.ru": 280,
+            "google.com": 270,
+            "dweb.link": 270,
+            "godaddysites.com": 261,
+            "duckdns.org": 239
+          },
+          "top_tlds": {
+            "com": 15244,
+            "app": 1922,
+            "co": 1503,
+            "io": 1210,
+            "ru": 1003,
+            "org": 999,
+            "net": 988,
+            "dev": 716,
+            "top": 704,
+            "xyz": 486,
+            "site": 480,
+            "link": 431,
+            "cf": 385,
+            "shop": 370,
+            "ro": 360
+          }
+        },
+        "bias_diagnostics": {
+          "both_classes_present": true,
+          "domains_in_both_classes_count": 28,
+          "sample_domains_in_both_classes": [
+            "3blmedia.com",
+            "adobe.com",
+            "art.pl",
+            "bnpb.go.id",
+            "bookmark.com",
+            "coinmarketcap.com",
+            "conectcar.com",
+            "cutt.ly",
+            "dailynk.com",
+            "dewa.gov.ae",
+            "eu.org",
+            "getmonero.org",
+            "google.com",
+            "jatimprov.go.id",
+            "mailblaze.com",
+            "nycgo.com",
+            "org.ru",
+            "rs.ba",
+            "sender.net",
+            "spb.ru"
+          ],
+          "https_rate_gap_legit_minus_phish_pp": 68.264,
+          "root_only_rate_gap_legit_minus_phish_pp": 55.082,
+          "has_query_rate_gap_phish_minus_legit_pp": 4.166,
+          "missing_scheme_abs_gap_pp": 0.774,
+          "tld_total_variation_distance": 0.5695,
+          "shortcut_associations": {
+            "is_https": {
+              "cramers_v": 0.7199,
+              "nmi_with_label": 0.4753
+            },
+            "has_nonroot_path": {
+              "cramers_v": 0.6145,
+              "nmi_with_label": 0.3431
+            },
+            "has_query": {
+              "cramers_v": 0.1448,
+              "nmi_with_label": 0.0201
+            },
+            "has_explicit_scheme": {
+              "cramers_v": 0.0623,
+              "nmi_with_label": 0.0039
+            },
+            "is_ip": {
+              "cramers_v": 0.4234,
+              "nmi_with_label": 0.1717
+            },
+            "tld_top20": {
+              "cramers_v": 0.5583,
+              "nmi_with_label": 0.2847
+            }
+          },
+          "bias_warning_flags": [
+            "SEVERE_HTTPS_SHORTCUT_SKEW (legit-phish gap = +68.3 pp)",
+            "SEVERE_ROOT_PATH_SKEW (legit-phish root-only gap = +55.1 pp)",
+            "HIGH_TLD_DISTRIBUTION_DIVERGENCE (TVD = 0.570)"
+          ]
+        }
+      },
+      "preliminary_split_feasibility": {
+        "feasible": true,
+        "verdict": "feasible",
+        "eligible_rows": 99918,
+        "eligible_registrable_domains": 75381,
+        "ungroupable_rows_missing_registrable_domain": 30,
+        "overall_phishing_rate_pct": 49.961,
+        "largest_single_domain": "web.app",
+        "largest_single_domain_rows": 1722,
+        "largest_single_domain_share_pct": 1.7234,
+        "max_split_row_deviation_pp": 0.0226,
+        "max_split_class_deviation_pp": 0.0557,
+        "zero_leakage_verified": true,
+        "domain_overlaps": {
+          "train_val": 0,
+          "train_test": 0,
+          "val_test": 0
+        },
+        "canonical_url_overlaps": {
+          "train_val": 0,
+          "train_test": 0,
+          "val_test": 0
+        },
+        "splits": {
+          "train": {
+            "rows": 69920,
+            "row_share_pct": 69.9774,
+            "target_row_share_pct": 70.0,
+            "registrable_domains": 60985,
+            "domain_share_pct": 80.9023,
+            "legitimate_0": 35004,
+            "phishing_1": 34916,
+            "phishing_rate_pct": 49.9371
+          },
+          "val": {
+            "rows": 14999,
+            "row_share_pct": 15.0113,
+            "target_row_share_pct": 15.0,
+            "registrable_domains": 7198,
+            "domain_share_pct": 9.5488,
+            "legitimate_0": 7497,
+            "phishing_1": 7502,
+            "phishing_rate_pct": 50.0167
+          },
+          "test": {
+            "rows": 14999,
+            "row_share_pct": 15.0113,
+            "target_row_share_pct": 15.0,
+            "registrable_domains": 7198,
+            "domain_share_pct": 9.5488,
+            "legitimate_0": 7497,
+            "phishing_1": 7502,
+            "phishing_rate_pct": 50.0167
+          }
+        }
+      },
+      "audit_runtime_seconds": 14.23
+    },
+    "mendeley_phishing_2024_combined": {
+      "dataset_id": "mendeley_phishing_2024_combined",
+      "display_name": "Mendeley Phishing URL Dataset (2024) — Combined File",
+      "has_raw_urls": true,
+      "interim_parquet_path": "data/interim/mendeley_phishing_2024_combined.parquet",
+      "interim_parquet_size_bytes": 65236740,
+      "schema_audit": {
+        "file_path": "URL dataset.csv",
+        "file_format": "csv",
+        "encoding": "utf-8-sig",
+        "row_count": 450176,
+        "column_count": 2,
+        "columns": [
+          "url",
+          "type"
+        ],
+        "dtypes": {
+          "url": "hxxps://site-00001.invalid/redacted",
+          "type": "str"
+        },
+        "missing_values_by_column": {},
+        "total_missing_cells": 0,
+        "empty_strings_by_column": {},
+        "total_empty_string_cells": 0,
+        "malformed_line_count": 0,
+        "exact_full_row_duplicates": 0,
+        "has_raw_url_column": true,
+        "raw_url_column": "url",
+        "timestamp_columns_detected": [],
+        "target": {
+          "target_column": "type",
+          "distinct_values": [
+            "legitimate",
+            "phishing"
+          ],
+          "value_counts": {
+            "legitimate": 345738,
+            "phishing": 104438
+          },
+          "value_percentages": {
+            "legitimate": 76.8006,
+            "phishing": 23.1994
+          },
+          "missing_target_count": 0
+        }
+      },
+      "label_mapping_summary": {
+        "dataset_id": "mendeley_phishing_2024_combined",
+        "label_column": "type",
+        "total_rows": 450176,
+        "mapped_legitimate_0": 345738,
+        "mapped_phishing_1": 104438,
+        "unmapped_or_missing_rows": 0,
+        "unmapped_value_counts": {}
+      },
+      "class_counts": {
+        "legitimate_0": 345738,
+        "phishing_1": 104438,
+        "unmapped_or_missing": 0
+      },
+      "within_dataset_duplicates": {
+        "total_rows": 450176,
+        "unique_exact_urls": 450176,
+        "exact_duplicate_rows": 0,
+        "exact_duplicate_rate_pct": 0.0,
+        "unique_canonical_urls": 449897,
+        "canonical_duplicate_rows": 279,
+        "canonical_duplicate_rate_pct": 0.062,
+        "within_dataset_conflict_urls": 0,
+        "within_dataset_conflict_rows": 0,
+        "unique_registrable_domains": 133561,
+        "domains_with_multiple_canonical_urls": 38333,
+        "domains_in_both_classes": 332
+      },
+      "url_and_bias_audit": {
+        "total_rows": 450176,
+        "labeled_rows": 450176,
+        "class_counts": {
+          "legitimate_0": 345738,
+          "phishing_1": 104438,
+          "unmapped_or_missing": 0
+        },
+        "class_percentages": {
+          "legitimate_0_pct": 76.8006,
+          "phishing_1_pct": 23.1994
+        },
+        "overall": {
+          "count": 450176,
+          "https_rate_pct": 78.2327,
+          "http_rate_pct": 21.7577,
+          "missing_scheme_rate_pct": 0.0,
+          "root_only_path_rate_pct": 13.4419,
+          "nonroot_path_rate_pct": 86.5581,
+          "has_query_rate_pct": 14.559,
+          "has_fragment_rate_pct": 0.08,
+          "is_ip_rate_pct": 0.8788,
+          "is_punycode_rate_pct": 0.0251,
+          "has_explicit_port_rate_pct": 0.3567,
+          "has_at_symbol_rate_pct": 0.6564,
+          "hyphen_in_host_rate_pct": 6.4788,
+          "valid_url_rate_pct": 99.9682,
+          "url_length": {
+            "count": 450176,
+            "min": 8.0,
+            "p25": 40.0,
+            "median": 52.0,
+            "mean": 60.2378,
+            "p75": 71.0,
+            "p95": 114.0,
+            "max": 2314.0
+          },
+          "hostname_length": {
+            "count": 450176,
+            "min": 0.0,
+            "p25": 15.0,
+            "median": 18.0,
+            "mean": 19.2757,
+            "p75": 22.0,
+            "p95": 31.0,
+            "max": 240.0
+          },
+          "subdomain_count": {
+            "count": 450176,
+            "min": 0.0,
+            "p25": 1.0,
+            "median": 1.0,
+            "mean": 1.056,
+            "p75": 1.0,
+            "p95": 2.0,
+            "max": 19.0
+          },
+          "path_length": {
+            "count": 450176,
+            "min": 0.0,
+            "p25": 11.0,
+            "median": 22.0,
+            "mean": 27.4454,
+            "p75": 38.0,
+            "p95": 73.0,
+            "max": 1897.0
+          },
+          "path_depth": {
+            "count": 450176,
+            "min": 0.0,
+            "p25": 1.0,
+            "median": 2.0,
+            "mean": 2.1275,
+            "p75": 3.0,
+            "p95": 5.0,
+            "max": 25.0
+          },
+          "query_param_count": {
+            "count": 450176,
+            "min": 0.0,
+            "p25": 0.0,
+            "median": 0.0,
+            "mean": 0.3096,
+            "p75": 0.0,
+            "p95": 1.0,
+            "max": 53.0
+          },
+          "digit_count": {
+            "count": 450176,
+            "min": 0.0,
+            "p25": 0.0,
+            "median": 1.0,
+            "mean": 4.1941,
+            "p75": 6.0,
+            "p95": 16.0,
+            "max": 631.0
+          },
+          "special_char_count": {
+            "count": 450176,
+            "min": 0.0,
+            "p25": 0.0,
+            "median": 1.0,
+            "mean": 2.3793,
+            "p75": 3.0,
+            "p95": 9.0,
+            "max": 205.0
+          },
+          "scheme_counts": {
+            "https": 352185,
+            "http": 97948,
+            "httpss": 35,
+            "ftp": 8
+          },
+          "unique_hostnames": 166986,
+          "unique_registrable_domains": 133561,
+          "domain_diversity_ratio": 0.296686,
+          "urls_per_registrable_domain": {
+            "count": 133561,
+            "min": 1.0,
+            "p25": 1.0,
+            "median": 1.0,
+            "mean": 3.3675,
+            "p75": 2.0,
+            "p95": 6.0,
+            "max": 12895.0
+          },
+          "top1_domain_share_pct": 2.8644,
+          "top10_domains_share_pct": 13.3659,
+          "top50_domains_share_pct": 23.2414,
+          "top_registrable_domains": {
+            "wikipedia.org": 12895,
+            "youtube.com": 8627,
+            "facebook.com": 8280,
+            "blogspot.com": 7180,
+            "linkedin.com": 5018,
+            "amazon.com": 4723,
+            "yahoo.com": 4232,
+            "imdb.com": 3471,
+            "myspace.com": 2922,
+            "mylife.com": 2822,
+            "answers.com": 2476,
+            "ancestry.com": 2433,
+            "manta.com": 2075,
+            "wn.com": 2022,
+            "google.com": 1975
+          },
+          "top_tlds": {
+            "com": 316432,
+            "org": 38391,
+            "net": 16590,
+            "ca": 8825,
+            "edu": 6976,
+            "co.uk": 5214,
+            "ru": 3740,
+            "com.br": 3389,
+            "info": 2986,
+            "com.au": 2764,
+            "gov": 2604,
+            "pl": 1404,
+            "de": 1356,
+            "it": 1351,
+            "in": 1300
+          }
+        },
+        "legitimate_0": {
+          "count": 345738,
+          "https_rate_pct": 99.9896,
+          "http_rate_pct": 0.0,
+          "missing_scheme_rate_pct": 0.0,
+          "root_only_path_rate_pct": 14.9587,
+          "nonroot_path_rate_pct": 85.0413,
+          "has_query_rate_pct": 13.2942,
+          "has_fragment_rate_pct": 0.0012,
+          "is_ip_rate_pct": 0.0,
+          "is_punycode_rate_pct": 0.0029,
+          "has_explicit_port_rate_pct": 0.0309,
+          "has_at_symbol_rate_pct": 0.0581,
+          "hyphen_in_host_rate_pct": 4.9381,
+          "valid_url_rate_pct": 99.9997,
+          "url_length": {
+            "count": 345738,
+            "min": 15.0,
+            "p25": 42.0,
+            "median": 53.0,
+            "mean": 58.4814,
+            "p75": 70.0,
+            "p95": 106.0,
+            "max": 651.0
+          },
+          "hostname_length": {
+            "count": 345738,
+            "min": 5.0,
+            "p25": 15.0,
+            "median": 19.0,
+            "mean": 19.6163,
+            "p75": 23.0,
+            "p95": 31.0,
+            "max": 75.0
+          },
+          "subdomain_count": {
+            "count": 345738,
+            "min": 0.0,
+            "p25": 1.0,
+            "median": 1.0,
+            "mean": 1.2568,
+            "p75": 1.0,
+            "p95": 2.0,
+            "max": 8.0
+          },
+          "path_length": {
+            "count": 345738,
+            "min": 0.0,
+            "p25": 12.0,
+            "median": 23.0,
+            "mean": 27.579,
+            "p75": 38.0,
+            "p95": 73.0,
+            "max": 412.0
+          },
+          "path_depth": {
+            "count": 345738,
+            "min": 0.0,
+            "p25": 1.0,
+            "median": 2.0,
+            "mean": 2.0095,
+            "p75": 3.0,
+            "p95": 5.0,
+            "max": 19.0
+          },
+          "query_param_count": {
+            "count": 345738,
+            "min": 0.0,
+            "p25": 0.0,
+            "median": 0.0,
+            "mean": 0.2124,
+            "p75": 0.0,
+            "p95": 1.0,
+            "max": 38.0
+          },
+          "digit_count": {
+            "count": 345738,
+            "min": 0.0,
+            "p25": 0.0,
+            "median": 0.0,
+            "mean": 3.2758,
+            "p75": 6.0,
+            "p95": 12.0,
+            "max": 165.0
+          },
+          "special_char_count": {
+            "count": 345738,
+            "min": 0.0,
+            "p25": 0.0,
+            "median": 1.0,
+            "mean": 2.5137,
+            "p75": 3.0,
+            "p95": 9.0,
+            "max": 136.0
+          },
+          "scheme_counts": {
+            "https": 345702,
+            "httpss": 35,
+            "ftp": 1
+          },
+          "unique_hostnames": 111310,
+          "unique_registrable_domains": 89391,
+          "domain_diversity_ratio": 0.258551,
+          "urls_per_registrable_domain": {
+            "count": 89391,
+            "min": 1.0,
+            "p25": 1.0,
+            "median": 1.0,
+            "mean": 3.8677,
+            "p75": 2.0,
+            "p95": 6.0,
+            "max": 12895.0
+          },
+          "top1_domain_share_pct": 3.7297,
+          "top10_domains_share_pct": 17.3588,
+          "top50_domains_share_pct": 29.6016,
+          "top_registrable_domains": {
+            "wikipedia.org": 12895,
+            "youtube.com": 8627,
+            "facebook.com": 8275,
+            "blogspot.com": 7036,
+            "linkedin.com": 5016,
+            "amazon.com": 4723,
+            "yahoo.com": 4229,
+            "imdb.com": 3471,
+            "myspace.com": 2922,
+            "mylife.com": 2822,
+            "answers.com": 2476,
+            "ancestry.com": 2431,
+            "manta.com": 2075,
+            "wn.com": 2022,
+            "absoluteastronomy.com": 1867
+          },
+          "top_tlds": {
+            "com": 265321,
+            "org": 34853,
+            "net": 11348,
+            "ca": 8162,
+            "edu": 6953,
+            "co.uk": 3918,
+            "gov": 2602,
+            "info": 1158,
+            "com.au": 942,
+            "fm": 743,
+            "us": 694,
+            "qc.ca": 615,
+            "gc.ca": 435,
+            "org.uk": 371,
+            "de": 367
+          }
+        },
+        "phishing_1": {
+          "count": 104438,
+          "https_rate_pct": 6.2075,
+          "http_rate_pct": 93.7858,
+          "missing_scheme_rate_pct": 0.0,
+          "root_only_path_rate_pct": 8.4203,
+          "nonroot_path_rate_pct": 91.5797,
+          "has_query_rate_pct": 18.7461,
+          "has_fragment_rate_pct": 0.3409,
+          "is_ip_rate_pct": 3.7879,
+          "is_punycode_rate_pct": 0.0986,
+          "has_explicit_port_rate_pct": 1.4353,
+          "has_at_symbol_rate_pct": 2.637,
+          "hyphen_in_host_rate_pct": 11.5791,
+          "valid_url_rate_pct": 99.864,
+          "url_length": {
+            "count": 104438,
+            "min": 8.0,
+            "p25": 35.0,
+            "median": 50.0,
+            "mean": 66.0524,
+            "p75": 73.0,
+            "p95": 165.0,
+            "max": 2314.0
+          },
+          "hostname_length": {
+            "count": 104438,
+            "min": 0.0,
+            "p25": 13.0,
+            "median": 17.0,
+            "mean": 18.1481,
+            "p75": 21.0,
+            "p95": 31.0,
+            "max": 240.0
+          },
+          "subdomain_count": {
+            "count": 104438,
+            "min": 0.0,
+            "p25": 0.0,
+            "median": 0.0,
+            "mean": 0.3912,
+            "p75": 1.0,
+            "p95": 1.0,
+            "max": 19.0
+          },
+          "path_length": {
+            "count": 104438,
+            "min": 0.0,
+            "p25": 9.0,
+            "median": 20.0,
+            "mean": 27.0033,
+            "p75": 37.0,
+            "p95": 73.0,
+            "max": 1897.0
+          },
+          "path_depth": {
+            "count": 104438,
+            "min": 0.0,
+            "p25": 1.0,
+            "median": 2.0,
+            "mean": 2.5181,
+            "p75": 3.0,
+            "p95": 6.0,
+            "max": 25.0
+          },
+          "query_param_count": {
+            "count": 104438,
+            "min": 0.0,
+            "p25": 0.0,
+            "median": 0.0,
+            "mean": 0.6314,
+            "p75": 0.0,
+            "p95": 3.0,
+            "max": 53.0
+          },
+          "digit_count": {
+            "count": 104438,
+            "min": 0.0,
+            "p25": 0.0,
+            "median": 1.0,
+            "mean": 7.2342,
+            "p75": 7.0,
+            "p95": 32.0,
+            "max": 631.0
+          },
+          "special_char_count": {
+            "count": 104438,
+            "min": 0.0,
+            "p25": 0.0,
+            "median": 0.0,
+            "mean": 1.9345,
+            "p75": 2.0,
+            "p95": 9.0,
+            "max": 205.0
+          },
+          "scheme_counts": {
+            "http": 97948,
+            "https": 6483,
+            "ftp": 7
+          },
+          "unique_hostnames": 55728,
+          "unique_registrable_domains": 44502,
+          "domain_diversity_ratio": 0.426109,
+          "urls_per_registrable_domain": {
+            "count": 44502,
+            "min": 1.0,
+            "p25": 1.0,
+            "median": 1.0,
+            "mean": 2.3378,
+            "p75": 2.0,
+            "p95": 6.0,
+            "max": 1315.0
+          },
+          "top1_domain_share_pct": 1.2591,
+          "top10_domains_share_pct": 4.0579,
+          "top50_domains_share_pct": 7.8257,
+          "top_registrable_domains": {
+            "google.com": 1315,
+            "000webhostapp.com": 978,
+            "mhcable.com": 381,
+            "kf25zx.com": 265,
+            "adnxs.com": 255,
+            "wixsite.com": 251,
+            "sharepoint.com": 225,
+            "twitter.com": 217,
+            "fc2.com": 176,
+            "bit.ly": 175,
+            "usa.cc": 172,
+            "cndoubleegret.com": 164,
+            "esy.es": 154,
+            "80port.net": 152,
+            "blogspot.com": 144
+          },
+          "top_tlds": {
+            "com": 51111,
+            "net": 5242,
+            "org": 3538,
+            "ru": 3527,
+            "com.br": 3319,
+            "info": 1828,
+            "com.au": 1822,
+            "pl": 1320,
+            "co.uk": 1296,
+            "it": 1162,
+            "in": 1141,
+            "de": 989,
+            "biz": 964,
+            "ro": 940,
+            "ca": 663
+          }
+        },
+        "bias_diagnostics": {
+          "both_classes_present": true,
+          "domains_in_both_classes_count": 332,
+          "sample_domains_in_both_classes": [
+            "0catch.com",
+            "0fees.net",
+            "110mb.com",
+            "1fichier.com",
+            "3x.ro",
+            "4shared.com",
+            "50webs.com",
+            "aaa.com",
+            "academia.edu",
+            "actuaries.ca",
+            "addr.com",
+            "adf.ly",
+            "aegis.com",
+            "aimoo.com",
+            "allstate.com",
+            "altervista.org",
+            "amazonaws.com",
+            "americanas.com.br",
+            "amw.com",
+            "ancestry.com"
+          ],
+          "https_rate_gap_legit_minus_phish_pp": 93.7821,
+          "root_only_rate_gap_legit_minus_phish_pp": 6.5384,
+          "has_query_rate_gap_phish_minus_legit_pp": 5.4519,
+          "missing_scheme_abs_gap_pp": 0.0,
+          "tld_total_variation_distance": 0.3998,
+          "shortcut_associations": {
+            "is_https": {
+              "cramers_v": 0.9593,
+              "nmi_with_label": 0.8661
+            },
+            "has_nonroot_path": {
+              "cramers_v": 0.0809,
+              "nmi_with_label": 0.0066
+            },
+            "has_query": {
+              "cramers_v": 0.0652,
+              "nmi_with_label": 0.0037
+            },
+            "has_explicit_scheme": {
+              "cramers_v": 0.0,
+              "nmi_with_label": 0.0
+            },
+            "is_ip": {
+              "cramers_v": 0.1713,
+              "nmi_with_label": 0.0239
+            },
+            "tld_top20": {
+              "cramers_v": 0.5022,
+              "nmi_with_label": 0.2061
+            }
+          },
+          "bias_warning_flags": [
+            "SEVERE_HTTPS_SHORTCUT_SKEW (legit-phish gap = +93.8 pp)"
+          ]
+        }
+      },
+      "preliminary_split_feasibility": {
+        "feasible": true,
+        "verdict": "feasible",
+        "eligible_rows": 449494,
+        "eligible_registrable_domains": 133561,
+        "ungroupable_rows_missing_registrable_domain": 403,
+        "overall_phishing_rate_pct": 23.1093,
+        "largest_single_domain": "wikipedia.org",
+        "largest_single_domain_rows": 12895,
+        "largest_single_domain_share_pct": 2.8688,
+        "max_split_row_deviation_pp": 0.0,
+        "max_split_class_deviation_pp": 0.0003,
+        "zero_leakage_verified": true,
+        "domain_overlaps": {
+          "train_val": 0,
+          "train_test": 0,
+          "val_test": 0
+        },
+        "canonical_url_overlaps": {
+          "train_val": 0,
+          "train_test": 0,
+          "val_test": 0
+        },
+        "splits": {
+          "train": {
+            "rows": 314646,
+            "row_share_pct": 70.0,
+            "target_row_share_pct": 70.0,
+            "registrable_domains": 122156,
+            "domain_share_pct": 91.4608,
+            "legitimate_0": 241933,
+            "phishing_1": 72713,
+            "phishing_rate_pct": 23.1095
+          },
+          "val": {
+            "rows": 67424,
+            "row_share_pct": 15.0,
+            "target_row_share_pct": 15.0,
+            "registrable_domains": 5700,
+            "domain_share_pct": 4.2677,
+            "legitimate_0": 51843,
+            "phishing_1": 15581,
+            "phishing_rate_pct": 23.109
+          },
+          "test": {
+            "rows": 67424,
+            "row_share_pct": 15.0,
+            "target_row_share_pct": 15.0,
+            "registrable_domains": 5705,
+            "domain_share_pct": 4.2715,
+            "legitimate_0": 51843,
+            "phishing_1": 15581,
+            "phishing_rate_pct": 23.109
+          }
+        }
+      },
+      "audit_runtime_seconds": 42.96
+    },
+    "mendeley_phishing_2024_phishing_only": {
+      "dataset_id": "mendeley_phishing_2024_phishing_only",
+      "display_name": "Mendeley Phishing URL Dataset (2024) — Phishing-Only File",
+      "has_raw_urls": true,
+      "interim_parquet_path": "data/interim/mendeley_phishing_2024_phishing_only.parquet",
+      "interim_parquet_size_bytes": 9425847,
+      "schema_audit": {
+        "file_path": "Phishing URLs.csv",
+        "file_format": "csv",
+        "encoding": "utf-8-sig",
+        "row_count": 54807,
+        "column_count": 2,
+        "columns": [
+          "url",
+          "Type"
+        ],
+        "dtypes": {
+          "url": "hxxps://site-00001.invalid/redacted",
+          "Type": "str"
+        },
+        "missing_values_by_column": {},
+        "total_missing_cells": 0,
+        "empty_strings_by_column": {},
+        "total_empty_string_cells": 0,
+        "malformed_line_count": 0,
+        "exact_full_row_duplicates": 2,
+        "has_raw_url_column": true,
+        "raw_url_column": "url",
+        "timestamp_columns_detected": [],
+        "target": {
+          "target_column": "Type",
+          "distinct_values": [
+            "Phishing"
+          ],
+          "value_counts": {
+            "Phishing": 54807
+          },
+          "value_percentages": {
+            "Phishing": 100.0
+          },
+          "missing_target_count": 0
+        }
+      },
+      "label_mapping_summary": {
+        "dataset_id": "mendeley_phishing_2024_phishing_only",
+        "label_column": "Type",
+        "total_rows": 54807,
+        "mapped_legitimate_0": 0,
+        "mapped_phishing_1": 54807,
+        "unmapped_or_missing_rows": 0,
+        "unmapped_value_counts": {}
+      },
+      "class_counts": {
+        "legitimate_0": 0,
+        "phishing_1": 54807,
+        "unmapped_or_missing": 0
+      },
+      "within_dataset_duplicates": {
+        "total_rows": 54807,
+        "unique_exact_urls": 54805,
+        "exact_duplicate_rows": 2,
+        "exact_duplicate_rate_pct": 0.0036,
+        "unique_canonical_urls": 53606,
+        "canonical_duplicate_rows": 1201,
+        "canonical_duplicate_rate_pct": 2.1913,
+        "within_dataset_conflict_urls": 0,
+        "within_dataset_conflict_rows": 0,
+        "unique_registrable_domains": 8932,
+        "domains_with_multiple_canonical_urls": 1719,
+        "domains_in_both_classes": 0
+      },
+      "url_and_bias_audit": {
+        "total_rows": 54807,
+        "labeled_rows": 54807,
+        "class_counts": {
+          "legitimate_0": 0,
+          "phishing_1": 54807,
+          "unmapped_or_missing": 0
+        },
+        "class_percentages": {
+          "legitimate_0_pct": 0.0,
+          "phishing_1_pct": 100.0
+        },
+        "overall": {
+          "count": 54807,
+          "https_rate_pct": 89.5141,
+          "http_rate_pct": 10.4859,
+          "missing_scheme_rate_pct": 0.0,
+          "root_only_path_rate_pct": 47.1582,
+          "nonroot_path_rate_pct": 52.8418,
+          "has_query_rate_pct": 11.7157,
+          "has_fragment_rate_pct": 1.1258,
+          "is_ip_rate_pct": 0.8338,
+          "is_punycode_rate_pct": 0.0858,
+          "has_explicit_port_rate_pct": 0.0566,
+          "has_at_symbol_rate_pct": 1.2717,
+          "hyphen_in_host_rate_pct": 40.6809,
+          "valid_url_rate_pct": 99.9672,
+          "url_length": {
+            "count": 54807,
+            "min": 14.0,
+            "p25": 33.0,
+            "median": 45.0,
+            "mean": 66.5565,
+            "p75": 84.0,
+            "p95": 175.0,
+            "max": 25523.0
+          },
+          "hostname_length": {
+            "count": 54807,
+            "min": 4.0,
+            "p25": 15.0,
+            "median": 21.0,
+            "mean": 26.0646,
+            "p75": 30.0,
+            "p95": 76.0,
+            "max": 102.0
+          },
+          "subdomain_count": {
+            "count": 54807,
+            "min": 0.0,
+            "p25": 0.0,
+            "median": 1.0,
+            "mean": 0.9341,
+            "p75": 1.0,
+            "p95": 2.0,
+            "max": 10.0
+          },
+          "path_length": {
+            "count": 54807,
+            "min": 0.0,
+            "p25": 1.0,
+            "median": 6.0,
+            "mean": 22.828,
+            "p75": 31.0,
+            "p95": 108.0,
+            "max": 3212.0
+          },
+          "path_depth": {
+            "count": 54807,
+            "min": 0.0,
+            "p25": 0.0,
+            "median": 1.0,
+            "mean": 1.1758,
+            "p75": 2.0,
+            "p95": 5.0,
+            "max": 40.0
+          },
+          "query_param_count": {
+            "count": 54807,
+            "min": 0.0,
+            "p25": 0.0,
+            "median": 0.0,
+            "mean": 0.4863,
+            "p75": 0.0,
+            "p95": 5.0,
+            "max": 51.0
+          },
+          "digit_count": {
+            "count": 54807,
+            "min": 0.0,
+            "p25": 0.0,
+            "median": 4.0,
+            "mean": 7.2061,
+            "p75": 10.0,
+            "p95": 22.0,
+            "max": 3413.0
+          },
+          "special_char_count": {
+            "count": 54807,
+            "min": 0.0,
+            "p25": 0.0,
+            "median": 1.0,
+            "mean": 1.8097,
+            "p75": 1.0,
+            "p95": 9.0,
+            "max": 377.0
+          },
+          "scheme_counts": {
+            "https": 49060,
+            "http": 5747
+          },
+          "unique_hostnames": 32936,
+          "unique_registrable_domains": 8932,
+          "domain_diversity_ratio": 0.162972,
+          "urls_per_registrable_domain": {
+            "count": 8932,
+            "min": 1.0,
+            "p25": 1.0,
+            "median": 1.0,
+            "mean": 6.134,
+            "p75": 1.0,
+            "p95": 4.0,
+            "max": 4353.0
+          },
+          "top1_domain_share_pct": 7.9424,
+          "top10_domains_share_pct": 51.5555,
+          "top50_domains_share_pct": 72.5181,
+          "top_registrable_domains": {
+            "cf-ipfs.com": 4353,
+            "google.com": 4026,
+            "weeblysite.com": 3360,
+            "cloudflare-ipfs.com": 3224,
+            "pages.dev": 2551,
+            "r2.dev": 2398,
+            "aragon.network": 2180,
+            "web.app": 2137,
+            "firebaseapp.com": 2098,
+            "workers.dev": 1929,
+            "weebly.com": 1144,
+            "adobe.com": 975,
+            "ipfs.io": 916,
+            "wixsite.com": 684,
+            "tinyurl.com": 655
+          },
+          "top_tlds": {
+            "com": 28446,
+            "dev": 7362,
+            "app": 2513,
+            "network": 2186,
+            "io": 1825,
+            "top": 1733,
+            "me": 751,
+            "link": 739,
+            "org": 670,
+            "cn": 627,
+            "net": 451,
+            "site": 411,
+            "co": 359,
+            "ly": 357,
+            "xyz": 305
+          }
+        },
+        "legitimate_0": {
+          "count": 0
+        },
+        "phishing_1": {
+          "count": 54807,
+          "https_rate_pct": 89.5141,
+          "http_rate_pct": 10.4859,
+          "missing_scheme_rate_pct": 0.0,
+          "root_only_path_rate_pct": 47.1582,
+          "nonroot_path_rate_pct": 52.8418,
+          "has_query_rate_pct": 11.7157,
+          "has_fragment_rate_pct": 1.1258,
+          "is_ip_rate_pct": 0.8338,
+          "is_punycode_rate_pct": 0.0858,
+          "has_explicit_port_rate_pct": 0.0566,
+          "has_at_symbol_rate_pct": 1.2717,
+          "hyphen_in_host_rate_pct": 40.6809,
+          "valid_url_rate_pct": 99.9672,
+          "url_length": {
+            "count": 54807,
+            "min": 14.0,
+            "p25": 33.0,
+            "median": 45.0,
+            "mean": 66.5565,
+            "p75": 84.0,
+            "p95": 175.0,
+            "max": 25523.0
+          },
+          "hostname_length": {
+            "count": 54807,
+            "min": 4.0,
+            "p25": 15.0,
+            "median": 21.0,
+            "mean": 26.0646,
+            "p75": 30.0,
+            "p95": 76.0,
+            "max": 102.0
+          },
+          "subdomain_count": {
+            "count": 54807,
+            "min": 0.0,
+            "p25": 0.0,
+            "median": 1.0,
+            "mean": 0.9341,
+            "p75": 1.0,
+            "p95": 2.0,
+            "max": 10.0
+          },
+          "path_length": {
+            "count": 54807,
+            "min": 0.0,
+            "p25": 1.0,
+            "median": 6.0,
+            "mean": 22.828,
+            "p75": 31.0,
+            "p95": 108.0,
+            "max": 3212.0
+          },
+          "path_depth": {
+            "count": 54807,
+            "min": 0.0,
+            "p25": 0.0,
+            "median": 1.0,
+            "mean": 1.1758,
+            "p75": 2.0,
+            "p95": 5.0,
+            "max": 40.0
+          },
+          "query_param_count": {
+            "count": 54807,
+            "min": 0.0,
+            "p25": 0.0,
+            "median": 0.0,
+            "mean": 0.4863,
+            "p75": 0.0,
+            "p95": 5.0,
+            "max": 51.0
+          },
+          "digit_count": {
+            "count": 54807,
+            "min": 0.0,
+            "p25": 0.0,
+            "median": 4.0,
+            "mean": 7.2061,
+            "p75": 10.0,
+            "p95": 22.0,
+            "max": 3413.0
+          },
+          "special_char_count": {
+            "count": 54807,
+            "min": 0.0,
+            "p25": 0.0,
+            "median": 1.0,
+            "mean": 1.8097,
+            "p75": 1.0,
+            "p95": 9.0,
+            "max": 377.0
+          },
+          "scheme_counts": {
+            "https": 49060,
+            "http": 5747
+          },
+          "unique_hostnames": 32936,
+          "unique_registrable_domains": 8932,
+          "domain_diversity_ratio": 0.162972,
+          "urls_per_registrable_domain": {
+            "count": 8932,
+            "min": 1.0,
+            "p25": 1.0,
+            "median": 1.0,
+            "mean": 6.134,
+            "p75": 1.0,
+            "p95": 4.0,
+            "max": 4353.0
+          },
+          "top1_domain_share_pct": 7.9424,
+          "top10_domains_share_pct": 51.5555,
+          "top50_domains_share_pct": 72.5181,
+          "top_registrable_domains": {
+            "cf-ipfs.com": 4353,
+            "google.com": 4026,
+            "weeblysite.com": 3360,
+            "cloudflare-ipfs.com": 3224,
+            "pages.dev": 2551,
+            "r2.dev": 2398,
+            "aragon.network": 2180,
+            "web.app": 2137,
+            "firebaseapp.com": 2098,
+            "workers.dev": 1929,
+            "weebly.com": 1144,
+            "adobe.com": 975,
+            "ipfs.io": 916,
+            "wixsite.com": 684,
+            "tinyurl.com": 655
+          },
+          "top_tlds": {
+            "com": 28446,
+            "dev": 7362,
+            "app": 2513,
+            "network": 2186,
+            "io": 1825,
+            "top": 1733,
+            "me": 751,
+            "link": 739,
+            "org": 670,
+            "cn": 627,
+            "net": 451,
+            "site": 411,
+            "co": 359,
+            "ly": 357,
+            "xyz": 305
+          }
+        },
+        "bias_diagnostics": {
+          "both_classes_present": false,
+          "domains_in_both_classes_count": 0,
+          "sample_domains_in_both_classes": []
+        }
+      },
+      "preliminary_split_feasibility": {
+        "feasible": false,
+        "verdict": "not_applicable_single_class_or_empty",
+        "eligible_rows": 53588,
+        "ungroupable_rows_missing_registrable_domain": 18
+      },
+      "audit_runtime_seconds": 5.94
+    },
+    "mendeley_phishing_2026": {
+      "dataset_id": "mendeley_phishing_2026",
+      "display_name": "Mendeley Phishing URL Dataset (January 2026)",
+      "has_raw_urls": true,
+      "interim_parquet_path": "data/interim/mendeley_phishing_2026.parquet",
+      "interim_parquet_size_bytes": 28921007,
+      "schema_audit": {
+        "file_path": "dataset2.csv",
+        "file_format": "csv",
+        "encoding": "utf-8-sig",
+        "row_count": 149726,
+        "column_count": 2,
+        "columns": [
+          "URL",
+          "Label"
+        ],
+        "dtypes": {
+          "URL": "str",
+          "Label": "int64"
+        },
+        "missing_values_by_column": {},
+        "total_missing_cells": 0,
+        "empty_strings_by_column": {},
+        "total_empty_string_cells": 0,
+        "malformed_line_count": 0,
+        "exact_full_row_duplicates": 19949,
+        "has_raw_url_column": true,
+        "raw_url_column": "URL",
+        "timestamp_columns_detected": [],
+        "target": {
+          "target_column": "Label",
+          "distinct_values": [
+            "0",
+            "1"
+          ],
+          "value_counts": {
+            "0": 94919,
+            "1": 54807
+          },
+          "value_percentages": {
+            "0": 63.3951,
+            "1": 36.6049
+          },
+          "missing_target_count": 0
+        }
+      },
+      "label_mapping_summary": {
+        "dataset_id": "mendeley_phishing_2026",
+        "label_column": "Label",
+        "total_rows": 149726,
+        "mapped_legitimate_0": 94919,
+        "mapped_phishing_1": 54807,
+        "unmapped_or_missing_rows": 0,
+        "unmapped_value_counts": {}
+      },
+      "class_counts": {
+        "legitimate_0": 94919,
+        "phishing_1": 54807,
+        "unmapped_or_missing": 0
+      },
+      "within_dataset_duplicates": {
+        "total_rows": 149726,
+        "unique_exact_urls": 129777,
+        "exact_duplicate_rows": 19949,
+        "exact_duplicate_rate_pct": 13.3237,
+        "unique_canonical_urls": 128082,
+        "canonical_duplicate_rows": 21644,
+        "canonical_duplicate_rate_pct": 14.4557,
+        "within_dataset_conflict_urls": 0,
+        "within_dataset_conflict_rows": 0,
+        "unique_registrable_domains": 9415,
+        "domains_with_multiple_canonical_urls": 2205,
+        "domains_in_both_classes": 62
+      },
+      "url_and_bias_audit": {
+        "total_rows": 149726,
+        "labeled_rows": 149726,
+        "class_counts": {
+          "legitimate_0": 94919,
+          "phishing_1": 54807,
+          "unmapped_or_missing": 0
+        },
+        "class_percentages": {
+          "legitimate_0_pct": 63.3951,
+          "phishing_1_pct": 36.6049
+        },
+        "overall": {
+          "count": 149726,
+          "https_rate_pct": 86.4953,
+          "http_rate_pct": 13.5047,
+          "missing_scheme_rate_pct": 0.0,
+          "root_only_path_rate_pct": 27.1723,
+          "nonroot_path_rate_pct": 72.8277,
+          "has_query_rate_pct": 18.3829,
+          "has_fragment_rate_pct": 0.4909,
+          "is_ip_rate_pct": 0.3052,
+          "is_punycode_rate_pct": 0.0314,
+          "has_explicit_port_rate_pct": 0.8516,
+          "has_at_symbol_rate_pct": 1.0412,
+          "hyphen_in_host_rate_pct": 20.4233,
+          "valid_url_rate_pct": 99.9806,
+          "url_length": {
+            "count": 149726,
+            "min": 11.0,
+            "p25": 34.0,
+            "median": 50.0,
+            "mean": 72.0221,
+            "p75": 83.0,
+            "p95": 175.0,
+            "max": 25523.0
+          },
+          "hostname_length": {
+            "count": 149726,
+            "min": 0.0,
+            "p25": 13.0,
+            "median": 16.0,
+            "mean": 19.9411,
+            "p75": 23.0,
+            "p95": 43.0,
+            "max": 102.0
+          },
+          "subdomain_count": {
+            "count": 149726,
+            "min": 0.0,
+            "p25": 1.0,
+            "median": 1.0,
+            "mean": 0.903,
+            "p75": 1.0,
+            "p95": 2.0,
+            "max": 10.0
+          },
+          "path_length": {
+            "count": 149726,
+            "min": 0.0,
+            "p25": 1.0,
+            "median": 13.0,
+            "mean": 26.016,
+            "p75": 37.0,
+            "p95": 92.0,
+            "max": 3212.0
+          },
+          "path_depth": {
+            "count": 149726,
+            "min": 0.0,
+            "p25": 0.0,
+            "median": 1.0,
+            "mean": 1.7531,
+            "p75": 3.0,
+            "p95": 5.0,
+            "max": 40.0
+          },
+          "query_param_count": {
+            "count": 149726,
+            "min": 0.0,
+            "p25": 0.0,
+            "median": 0.0,
+            "mean": 0.5766,
+            "p75": 0.0,
+            "p95": 4.0,
+            "max": 87.0
+          },
+          "digit_count": {
+            "count": 149726,
+            "min": 0.0,
+            "p25": 0.0,
+            "median": 2.0,
+            "mean": 8.3081,
+            "p75": 9.0,
+            "p95": 28.0,
+            "max": 3413.0
+          },
+          "special_char_count": {
+            "count": 149726,
+            "min": 0.0,
+            "p25": 0.0,
+            "median": 1.0,
+            "mean": 3.7786,
+            "p75": 4.0,
+            "p95": 15.0,
+            "max": 377.0
+          },
+          "scheme_counts": {
+            "https": 129506,
+            "http": 20220
+          },
+          "unique_hostnames": 37352,
+          "unique_registrable_domains": 9415,
+          "domain_diversity_ratio": 0.062882,
+          "urls_per_registrable_domain": {
+            "count": 9415,
+            "min": 1.0,
+            "p25": 1.0,
+            "median": 1.0,
+            "mean": 15.8993,
+            "p75": 1.0,
+            "p95": 80.0,
+            "max": 4353.0
+          },
+          "top1_domain_share_pct": 2.9073,
+          "top10_domains_share_pct": 19.2779,
+          "top50_domains_share_pct": 31.3185,
+          "top_registrable_domains": {
+            "cf-ipfs.com": 4353,
+            "google.com": 4327,
+            "weeblysite.com": 3360,
+            "cloudflare-ipfs.com": 3224,
+            "pages.dev": 2558,
+            "r2.dev": 2398,
+            "workers.dev": 2229,
+            "aragon.network": 2180,
+            "web.app": 2137,
+            "firebaseapp.com": 2098,
+            "weebly.com": 1444,
+            "adobe.com": 1275,
+            "wixsite.com": 984,
+            "tinyurl.com": 955,
+            "ipfs.io": 916
+          },
+          "top_tlds": {
+            "com": 88655,
+            "net": 9794,
+            "dev": 7701,
+            "org": 6354,
+            "ru": 5941,
+            "io": 2855,
+            "app": 2613,
+            "network": 2186,
+            "top": 1733,
+            "me": 1551,
+            "gov": 1400,
+            "co.uk": 1360,
+            "edu": 1300,
+            "de": 1023,
+            "co": 799
+          }
+        },
+        "legitimate_0": {
+          "count": 94919,
+          "https_rate_pct": 84.7523,
+          "http_rate_pct": 15.2477,
+          "missing_scheme_rate_pct": 0.0,
+          "root_only_path_rate_pct": 15.6323,
+          "nonroot_path_rate_pct": 84.3677,
+          "has_query_rate_pct": 22.2326,
+          "has_fragment_rate_pct": 0.1243,
+          "is_ip_rate_pct": 0.0,
+          "is_punycode_rate_pct": 0.0,
+          "has_explicit_port_rate_pct": 1.3106,
+          "has_at_symbol_rate_pct": 0.9081,
+          "hyphen_in_host_rate_pct": 8.7264,
+          "valid_url_rate_pct": 99.9884,
+          "url_length": {
+            "count": 94919,
+            "min": 11.0,
+            "p25": 34.0,
+            "median": 51.0,
+            "mean": 75.1793,
+            "p75": 81.0,
+            "p95": 182.0,
+            "max": 2031.0
+          },
+          "hostname_length": {
+            "count": 94919,
+            "min": 0.0,
+            "p25": 11.0,
+            "median": 15.0,
+            "mean": 16.4055,
+            "p75": 18.0,
+            "p95": 32.0,
+            "max": 84.0
+          },
+          "subdomain_count": {
+            "count": 94919,
+            "min": 0.0,
+            "p25": 1.0,
+            "median": 1.0,
+            "mean": 0.8851,
+            "p75": 1.0,
+            "p95": 2.0,
+            "max": 7.0
+          },
+          "path_length": {
+            "count": 94919,
+            "min": 0.0,
+            "p25": 11.0,
+            "median": 17.0,
+            "mean": 27.857,
+            "p75": 37.0,
+            "p95": 86.0,
+            "max": 837.0
+          },
+          "path_depth": {
+            "count": 94919,
+            "min": 0.0,
+            "p25": 1.0,
+            "median": 2.0,
+            "mean": 2.0865,
+            "p75": 3.0,
+            "p95": 5.0,
+            "max": 15.0
+          },
+          "query_param_count": {
+            "count": 94919,
+            "min": 0.0,
+            "p25": 0.0,
+            "median": 0.0,
+            "mean": 0.6288,
+            "p75": 0.0,
+            "p95": 4.0,
+            "max": 87.0
+          },
+          "digit_count": {
+            "count": 94919,
+            "min": 0.0,
+            "p25": 0.0,
+            "median": 1.0,
+            "mean": 8.9442,
+            "p75": 8.0,
+            "p95": 34.0,
+            "max": 1800.0
+          },
+          "special_char_count": {
+            "count": 94919,
+            "min": 0.0,
+            "p25": 0.0,
+            "median": 1.0,
+            "mean": 4.9155,
+            "p75": 5.0,
+            "p95": 20.0,
+            "max": 375.0
+          },
+          "scheme_counts": {
+            "https": 80446,
+            "http": 14473
+          },
+          "unique_hostnames": 4441,
+          "unique_registrable_domains": 545,
+          "domain_diversity_ratio": 0.005742,
+          "urls_per_registrable_domain": {
+            "count": 545,
+            "min": 1.0,
+            "p25": 100.0,
+            "median": 100.0,
+            "mean": 174.1339,
+            "p75": 300.0,
+            "p95": 300.0,
+            "max": 301.0
+          },
+          "top1_domain_share_pct": 0.3171,
+          "top10_domains_share_pct": 3.1616,
+          "top50_domains_share_pct": 15.804,
+          "top_registrable_domains": {
+            "google.com": 301,
+            "wikipedia.org": 300,
+            "aol.com": 300,
+            "weather.com": 300,
+            "google.de": 300,
+            "android.com": 300,
+            "foxnews.com": 300,
+            "ea.com": 300,
+            "tinyurl.com": 300,
+            "ui.com": 300,
+            "userapi.com": 300,
+            "springer.com": 300,
+            "macromedia.com": 300,
+            "office365.com": 300,
+            "ozon.ru": 300
+          },
+          "top_tlds": {
+            "com": 60209,
+            "net": 9343,
+            "ru": 5720,
+            "org": 5684,
+            "gov": 1400,
+            "edu": 1300,
+            "co.uk": 1300,
+            "io": 1030,
+            "de": 800,
+            "me": 800,
+            "co": 440,
+            "co.jp": 400,
+            "to": 400,
+            "com.br": 400,
+            "tv": 380
+          }
+        },
+        "phishing_1": {
+          "count": 54807,
+          "https_rate_pct": 89.5141,
+          "http_rate_pct": 10.4859,
+          "missing_scheme_rate_pct": 0.0,
+          "root_only_path_rate_pct": 47.1582,
+          "nonroot_path_rate_pct": 52.8418,
+          "has_query_rate_pct": 11.7157,
+          "has_fragment_rate_pct": 1.1258,
+          "is_ip_rate_pct": 0.8338,
+          "is_punycode_rate_pct": 0.0858,
+          "has_explicit_port_rate_pct": 0.0566,
+          "has_at_symbol_rate_pct": 1.2717,
+          "hyphen_in_host_rate_pct": 40.6809,
+          "valid_url_rate_pct": 99.9672,
+          "url_length": {
+            "count": 54807,
+            "min": 14.0,
+            "p25": 33.0,
+            "median": 45.0,
+            "mean": 66.5542,
+            "p75": 84.0,
+            "p95": 175.0,
+            "max": 25523.0
+          },
+          "hostname_length": {
+            "count": 54807,
+            "min": 4.0,
+            "p25": 15.0,
+            "median": 21.0,
+            "mean": 26.0644,
+            "p75": 30.0,
+            "p95": 76.0,
+            "max": 102.0
+          },
+          "subdomain_count": {
+            "count": 54807,
+            "min": 0.0,
+            "p25": 0.0,
+            "median": 1.0,
+            "mean": 0.9341,
+            "p75": 1.0,
+            "p95": 2.0,
+            "max": 10.0
+          },
+          "path_length": {
+            "count": 54807,
+            "min": 0.0,
+            "p25": 1.0,
+            "median": 6.0,
+            "mean": 22.8275,
+            "p75": 31.0,
+            "p95": 108.0,
+            "max": 3212.0
+          },
+          "path_depth": {
+            "count": 54807,
+            "min": 0.0,
+            "p25": 0.0,
+            "median": 1.0,
+            "mean": 1.1758,
+            "p75": 2.0,
+            "p95": 5.0,
+            "max": 40.0
+          },
+          "query_param_count": {
+            "count": 54807,
+            "min": 0.0,
+            "p25": 0.0,
+            "median": 0.0,
+            "mean": 0.4863,
+            "p75": 0.0,
+            "p95": 5.0,
+            "max": 51.0
+          },
+          "digit_count": {
+            "count": 54807,
+            "min": 0.0,
+            "p25": 0.0,
+            "median": 4.0,
+            "mean": 7.2064,
+            "p75": 10.0,
+            "p95": 22.0,
+            "max": 3413.0
+          },
+          "special_char_count": {
+            "count": 54807,
+            "min": 0.0,
+            "p25": 0.0,
+            "median": 1.0,
+            "mean": 1.8097,
+            "p75": 1.0,
+            "p95": 9.0,
+            "max": 377.0
+          },
+          "scheme_counts": {
+            "https": 49060,
+            "http": 5747
+          },
+          "unique_hostnames": 32936,
+          "unique_registrable_domains": 8932,
+          "domain_diversity_ratio": 0.162972,
+          "urls_per_registrable_domain": {
+            "count": 8932,
+            "min": 1.0,
+            "p25": 1.0,
+            "median": 1.0,
+            "mean": 6.134,
+            "p75": 1.0,
+            "p95": 4.0,
+            "max": 4353.0
+          },
+          "top1_domain_share_pct": 7.9424,
+          "top10_domains_share_pct": 51.5555,
+          "top50_domains_share_pct": 72.5181,
+          "top_registrable_domains": {
+            "cf-ipfs.com": 4353,
+            "google.com": 4026,
+            "weeblysite.com": 3360,
+            "cloudflare-ipfs.com": 3224,
+            "pages.dev": 2551,
+            "r2.dev": 2398,
+            "aragon.network": 2180,
+            "web.app": 2137,
+            "firebaseapp.com": 2098,
+            "workers.dev": 1929,
+            "weebly.com": 1144,
+            "adobe.com": 975,
+            "ipfs.io": 916,
+            "wixsite.com": 684,
+            "tinyurl.com": 655
+          },
+          "top_tlds": {
+            "com": 28446,
+            "dev": 7362,
+            "app": 2513,
+            "network": 2186,
+            "io": 1825,
+            "top": 1733,
+            "me": 751,
+            "link": 739,
+            "org": 670,
+            "cn": 627,
+            "net": 451,
+            "site": 411,
+            "co": 359,
+            "ly": 357,
+            "xyz": 305
+          }
+        },
+        "bias_diagnostics": {
+          "both_classes_present": true,
+          "domains_in_both_classes_count": 62,
+          "sample_domains_in_both_classes": [
+            "163.com",
+            "adnxs.com",
+            "adobe.com",
+            "amazonaws.com",
+            "archive.org",
+            "azureedge.net",
+            "azurewebsites.net",
+            "baidu.com",
+            "bing.com",
+            "bit.ly",
+            "blogspot.com",
+            "cloud.microsoft",
+            "cloudfront.net",
+            "doubleclick.net",
+            "dropbox.com",
+            "duckdns.org",
+            "forms.gle",
+            "free.fr",
+            "github.io",
+            "godaddy.com"
+          ],
+          "https_rate_gap_legit_minus_phish_pp": -4.7618,
+          "root_only_rate_gap_legit_minus_phish_pp": -31.5259,
+          "has_query_rate_gap_phish_minus_legit_pp": -10.5169,
+          "missing_scheme_abs_gap_pp": 0.0,
+          "tld_total_variation_distance": 0.4065,
+          "shortcut_associations": {
+            "is_https": {
+              "cramers_v": 0.0671,
+              "nmi_with_label": 0.0035
+            },
+            "has_nonroot_path": {
+              "cramers_v": 0.3414,
+              "nmi_with_label": 0.0868
+            },
+            "has_query": {
+              "cramers_v": 0.1308,
+              "nmi_with_label": 0.0138
+            },
+            "has_explicit_scheme": {
+              "cramers_v": 0.0,
+              "nmi_with_label": 0.0
+            },
+            "is_ip": {
+              "cramers_v": 0.0728,
+              "nmi_with_label": 0.0047
+            },
+            "tld_top20": {
+              "cramers_v": 0.513,
+              "nmi_with_label": 0.2334
+            }
+          },
+          "bias_warning_flags": [
+            "SEVERE_ROOT_PATH_SKEW (legit-phish root-only gap = -31.5 pp)",
+            "HIGH_PHISH_DOMAIN_CONCENTRATION (top-10 phish domains = 51.6%)"
+          ]
+        }
+      },
+      "preliminary_split_feasibility": {
+        "feasible": false,
+        "verdict": "high_concentration_risk",
+        "eligible_rows": 128050,
+        "eligible_registrable_domains": 9415,
+        "ungroupable_rows_missing_registrable_domain": 32,
+        "overall_phishing_rate_pct": 41.8493,
+        "largest_single_domain": "google.com",
+        "largest_single_domain_rows": 4068,
+        "largest_single_domain_share_pct": 3.1769,
+        "max_split_row_deviation_pp": 2.3694,
+        "max_split_class_deviation_pp": 7.9378,
+        "zero_leakage_verified": true,
+        "domain_overlaps": {
+          "train_val": 0,
+          "train_test": 0,
+          "val_test": 0
+        },
+        "canonical_url_overlaps": {
+          "train_val": 0,
+          "train_test": 0,
+          "val_test": 0
+        },
+        "splits": {
+          "train": {
+            "rows": 86601,
+            "row_share_pct": 67.6306,
+            "target_row_share_pct": 70.0,
+            "registrable_domains": 9277,
+            "domain_share_pct": 98.5343,
+            "legitimate_0": 53359,
+            "phishing_1": 33242,
+            "phishing_rate_pct": 38.3852
+          },
+          "val": {
+            "rows": 20552,
+            "row_share_pct": 16.05,
+            "target_row_share_pct": 15.0,
+            "registrable_domains": 69,
+            "domain_share_pct": 0.7329,
+            "legitimate_0": 10610,
+            "phishing_1": 9942,
+            "phishing_rate_pct": 48.3749
+          },
+          "test": {
+            "rows": 20897,
+            "row_share_pct": 16.3194,
+            "target_row_share_pct": 15.0,
+            "registrable_domains": 69,
+            "domain_share_pct": 0.7329,
+            "legitimate_0": 10493,
+            "phishing_1": 10404,
+            "phishing_rate_pct": 49.7871
+          }
+        }
+      },
+      "audit_runtime_seconds": 11.77
+    },
+    "uci_327_historical": {
+      "dataset_id": "uci_327_historical",
+      "display_name": "UCI Phishing Websites Dataset (Historical)",
+      "has_raw_urls": false,
+      "schema_audit": {
+        "file_path": "Training Dataset.arff",
+        "file_format": "arff",
+        "encoding": "utf-8-sig",
+        "row_count": 11055,
+        "column_count": 31,
+        "columns": [
+          "having_IP_Address",
+          "URL_Length",
+          "Shortining_Service",
+          "having_At_Symbol",
+          "double_slash_redirecting",
+          "Prefix_Suffix",
+          "having_Sub_Domain",
+          "SSLfinal_State",
+          "Domain_registeration_length",
+          "Favicon",
+          "port",
+          "HTTPS_token",
+          "Request_URL",
+          "URL_of_Anchor",
+          "Links_in_tags",
+          "SFH",
+          "Submitting_to_email",
+          "Abnormal_URL",
+          "Redirect",
+          "on_mouseover",
+          "RightClick",
+          "popUpWidnow",
+          "Iframe",
+          "age_of_domain",
+          "DNSRecord",
+          "web_traffic",
+          "Page_Rank",
+          "Google_Index",
+          "Links_pointing_to_page",
+          "Statistical_report",
+          "Result"
+        ],
+        "dtypes": {
+          "having_IP_Address": "int64",
+          "URL_Length": "int64",
+          "Shortining_Service": "int64",
+          "having_At_Symbol": "int64",
+          "double_slash_redirecting": "int64",
+          "Prefix_Suffix": "int64",
+          "having_Sub_Domain": "int64",
+          "SSLfinal_State": "int64",
+          "Domain_registeration_length": "int64",
+          "Favicon": "int64",
+          "port": "int64",
+          "HTTPS_token": "int64",
+          "Request_URL": "int64",
+          "URL_of_Anchor": "int64",
+          "Links_in_tags": "int64",
+          "SFH": "int64",
+          "Submitting_to_email": "int64",
+          "Abnormal_URL": "int64",
+          "Redirect": "int64",
+          "on_mouseover": "int64",
+          "RightClick": "int64",
+          "popUpWidnow": "int64",
+          "Iframe": "int64",
+          "age_of_domain": "int64",
+          "DNSRecord": "int64",
+          "web_traffic": "int64",
+          "Page_Rank": "int64",
+          "Google_Index": "int64",
+          "Links_pointing_to_page": "int64",
+          "Statistical_report": "int64",
+          "Result": "int64"
+        },
+        "missing_values_by_column": {},
+        "total_missing_cells": 0,
+        "empty_strings_by_column": {},
+        "total_empty_string_cells": 0,
+        "malformed_line_count": 0,
+        "exact_full_row_duplicates": 5206,
+        "has_raw_url_column": false,
+        "raw_url_column": null,
+        "timestamp_columns_detected": [],
+        "target": {
+          "target_column": "Result",
+          "distinct_values": [
+            "1",
+            "-1"
+          ],
+          "value_counts": {
+            "1": 6157,
+            "-1": 4898
+          },
+          "value_percentages": {
+            "1": 55.6943,
+            "-1": 44.3057
+          },
+          "missing_target_count": 0
+        }
+      },
+      "class_counts": {
+        "legitimate_0": 6157,
+        "phishing_1": 4898,
+        "unmapped_or_missing": 0
+      },
+      "audit_runtime_seconds": 0.82
+    }
+  },
+  "cross_dataset_overlap": {
+    "datasets": [
+      "uci_967_phiusiil",
+      "mendeley_legitphish",
+      "mendeley_url_phish_v2",
+      "mendeley_philegit_100k",
+      "mendeley_phishing_2024_combined",
+      "mendeley_phishing_2024_phishing_only",
+      "mendeley_phishing_2026"
+    ],
+    "dataset_unique_counts": {
+      "uci_967_phiusiil": {
+        "unique_exact_urls": 235370,
+        "unique_canonical_urls": 234898,
+        "unique_registrable_domains": 175509
+      },
+      "mendeley_legitphish": {
+        "unique_exact_urls": 100873,
+        "unique_canonical_urls": 100869,
+        "unique_registrable_domains": 62770
+      },
+      "mendeley_url_phish_v2": {
+        "unique_exact_urls": 115231,
+        "unique_canonical_urls": 115088,
+        "unique_registrable_domains": 90853
+      },
+      "mendeley_philegit_100k": {
+        "unique_exact_urls": 100000,
+        "unique_canonical_urls": 99948,
+        "unique_registrable_domains": 75381
+      },
+      "mendeley_phishing_2024_combined": {
+        "unique_exact_urls": 450176,
+        "unique_canonical_urls": 449897,
+        "unique_registrable_domains": 133561
+      },
+      "mendeley_phishing_2024_phishing_only": {
+        "unique_exact_urls": 54805,
+        "unique_canonical_urls": 53606,
+        "unique_registrable_domains": 8932
+      },
+      "mendeley_phishing_2026": {
+        "unique_exact_urls": 129777,
+        "unique_canonical_urls": 128082,
+        "unique_registrable_domains": 9415
+      }
+    },
+    "pairwise": {
+      "uci_967_phiusiil": {
+        "uci_967_phiusiil": {
+          "exact_url_overlap": 235370,
+          "canonical_url_overlap": 234898,
+          "registrable_domain_overlap": 175509,
+          "canonical_pct_of_row_dataset": 100.0,
+          "domain_pct_of_row_dataset": 100.0,
+          "same_label_canonical_overlap": 234898,
+          "conflicting_label_canonical_overlap": 0
+        },
+        "mendeley_legitphish": {
+          "exact_url_overlap": 36936,
+          "canonical_url_overlap": 36945,
+          "registrable_domain_overlap": 36531,
+          "canonical_pct_of_row_dataset": 15.7281,
+          "domain_pct_of_row_dataset": 20.8143,
+          "same_label_canonical_overlap": 36944,
+          "conflicting_label_canonical_overlap": 0
+        },
+        "mendeley_url_phish_v2": {
+          "exact_url_overlap": 595,
+          "canonical_url_overlap": 2369,
+          "registrable_domain_overlap": 7200,
+          "canonical_pct_of_row_dataset": 1.0085,
+          "domain_pct_of_row_dataset": 4.1024,
+          "same_label_canonical_overlap": 2364,
+          "conflicting_label_canonical_overlap": 5
+        },
+        "mendeley_philegit_100k": {
+          "exact_url_overlap": 80383,
+          "canonical_url_overlap": 80338,
+          "registrable_domain_overlap": 64115,
+          "canonical_pct_of_row_dataset": 34.2012,
+          "domain_pct_of_row_dataset": 36.5309,
+          "same_label_canonical_overlap": 80338,
+          "conflicting_label_canonical_overlap": 0
+        },
+        "mendeley_phishing_2024_combined": {
+          "exact_url_overlap": 428,
+          "canonical_url_overlap": 1711,
+          "registrable_domain_overlap": 7759,
+          "canonical_pct_of_row_dataset": 0.7284,
+          "domain_pct_of_row_dataset": 4.4209,
+          "same_label_canonical_overlap": 1711,
+          "conflicting_label_canonical_overlap": 0
+        },
+        "mendeley_phishing_2024_phishing_only": {
+          "exact_url_overlap": 4036,
+          "canonical_url_overlap": 4027,
+          "registrable_domain_overlap": 1276,
+          "canonical_pct_of_row_dataset": 1.7144,
+          "domain_pct_of_row_dataset": 0.727,
+          "same_label_canonical_overlap": 4024,
+          "conflicting_label_canonical_overlap": 3
+        },
+        "mendeley_phishing_2026": {
+          "exact_url_overlap": 4076,
+          "canonical_url_overlap": 4083,
+          "registrable_domain_overlap": 1368,
+          "canonical_pct_of_row_dataset": 1.7382,
+          "domain_pct_of_row_dataset": 0.7794,
+          "same_label_canonical_overlap": 4080,
+          "conflicting_label_canonical_overlap": 3
+        }
+      },
+      "mendeley_legitphish": {
+        "uci_967_phiusiil": {
+          "exact_url_overlap": 36936,
+          "canonical_url_overlap": 36945,
+          "registrable_domain_overlap": 36531,
+          "canonical_pct_of_row_dataset": 36.6267,
+          "domain_pct_of_row_dataset": 58.1982,
+          "same_label_canonical_overlap": 36944,
+          "conflicting_label_canonical_overlap": 0
+        },
+        "mendeley_legitphish": {
+          "exact_url_overlap": 100873,
+          "canonical_url_overlap": 100869,
+          "registrable_domain_overlap": 62770,
+          "canonical_pct_of_row_dataset": 100.0,
+          "domain_pct_of_row_dataset": 100.0,
+          "same_label_canonical_overlap": 100869,
+          "conflicting_label_canonical_overlap": 0
+        },
+        "mendeley_url_phish_v2": {
+          "exact_url_overlap": 176,
+          "canonical_url_overlap": 648,
+          "registrable_domain_overlap": 2130,
+          "canonical_pct_of_row_dataset": 0.6424,
+          "domain_pct_of_row_dataset": 3.3933,
+          "same_label_canonical_overlap": 647,
+          "conflicting_label_canonical_overlap": 1
+        },
+        "mendeley_philegit_100k": {
+          "exact_url_overlap": 33189,
+          "canonical_url_overlap": 33191,
+          "registrable_domain_overlap": 24927,
+          "canonical_pct_of_row_dataset": 32.9051,
+          "domain_pct_of_row_dataset": 39.7116,
+          "same_label_canonical_overlap": 33190,
+          "conflicting_label_canonical_overlap": 0
+        },
+        "mendeley_phishing_2024_combined": {
+          "exact_url_overlap": 127,
+          "canonical_url_overlap": 502,
+          "registrable_domain_overlap": 2173,
+          "canonical_pct_of_row_dataset": 0.4977,
+          "domain_pct_of_row_dataset": 3.4618,
+          "same_label_canonical_overlap": 502,
+          "conflicting_label_canonical_overlap": 0
+        },
+        "mendeley_phishing_2024_phishing_only": {
+          "exact_url_overlap": 1,
+          "canonical_url_overlap": 2,
+          "registrable_domain_overlap": 97,
+          "canonical_pct_of_row_dataset": 0.002,
+          "domain_pct_of_row_dataset": 0.1545,
+          "same_label_canonical_overlap": 2,
+          "conflicting_label_canonical_overlap": 0
+        },
+        "mendeley_phishing_2026": {
+          "exact_url_overlap": 16,
+          "canonical_url_overlap": 23,
+          "registrable_domain_overlap": 156,
+          "canonical_pct_of_row_dataset": 0.0228,
+          "domain_pct_of_row_dataset": 0.2485,
+          "same_label_canonical_overlap": 23,
+          "conflicting_label_canonical_overlap": 0
+        }
+      },
+      "mendeley_url_phish_v2": {
+        "uci_967_phiusiil": {
+          "exact_url_overlap": 595,
+          "canonical_url_overlap": 2369,
+          "registrable_domain_overlap": 7200,
+          "canonical_pct_of_row_dataset": 2.0584,
+          "domain_pct_of_row_dataset": 7.9249,
+          "same_label_canonical_overlap": 2364,
+          "conflicting_label_canonical_overlap": 5
+        },
+        "mendeley_legitphish": {
+          "exact_url_overlap": 176,
+          "canonical_url_overlap": 648,
+          "registrable_domain_overlap": 2130,
+          "canonical_pct_of_row_dataset": 0.563,
+          "domain_pct_of_row_dataset": 2.3444,
+          "same_label_canonical_overlap": 647,
+          "conflicting_label_canonical_overlap": 1
+        },
+        "mendeley_url_phish_v2": {
+          "exact_url_overlap": 115231,
+          "canonical_url_overlap": 115088,
+          "registrable_domain_overlap": 90853,
+          "canonical_pct_of_row_dataset": 100.0,
+          "domain_pct_of_row_dataset": 100.0,
+          "same_label_canonical_overlap": 115088,
+          "conflicting_label_canonical_overlap": 0
+        },
+        "mendeley_philegit_100k": {
+          "exact_url_overlap": 229,
+          "canonical_url_overlap": 858,
+          "registrable_domain_overlap": 2981,
+          "canonical_pct_of_row_dataset": 0.7455,
+          "domain_pct_of_row_dataset": 3.2811,
+          "same_label_canonical_overlap": 856,
+          "conflicting_label_canonical_overlap": 2
+        },
+        "mendeley_phishing_2024_combined": {
+          "exact_url_overlap": 197,
+          "canonical_url_overlap": 278,
+          "registrable_domain_overlap": 3129,
+          "canonical_pct_of_row_dataset": 0.2416,
+          "domain_pct_of_row_dataset": 3.444,
+          "same_label_canonical_overlap": 278,
+          "conflicting_label_canonical_overlap": 0
+        },
+        "mendeley_phishing_2024_phishing_only": {
+          "exact_url_overlap": 0,
+          "canonical_url_overlap": 3,
+          "registrable_domain_overlap": 279,
+          "canonical_pct_of_row_dataset": 0.0026,
+          "domain_pct_of_row_dataset": 0.3071,
+          "same_label_canonical_overlap": 3,
+          "conflicting_label_canonical_overlap": 0
+        },
+        "mendeley_phishing_2026": {
+          "exact_url_overlap": 35,
+          "canonical_url_overlap": 42,
+          "registrable_domain_overlap": 367,
+          "canonical_pct_of_row_dataset": 0.0365,
+          "domain_pct_of_row_dataset": 0.4039,
+          "same_label_canonical_overlap": 42,
+          "conflicting_label_canonical_overlap": 0
+        }
+      },
+      "mendeley_philegit_100k": {
+        "uci_967_phiusiil": {
+          "exact_url_overlap": 80383,
+          "canonical_url_overlap": 80338,
+          "registrable_domain_overlap": 64115,
+          "canonical_pct_of_row_dataset": 80.3798,
+          "domain_pct_of_row_dataset": 85.0546,
+          "same_label_canonical_overlap": 80338,
+          "conflicting_label_canonical_overlap": 0
+        },
+        "mendeley_legitphish": {
+          "exact_url_overlap": 33189,
+          "canonical_url_overlap": 33191,
+          "registrable_domain_overlap": 24927,
+          "canonical_pct_of_row_dataset": 33.2083,
+          "domain_pct_of_row_dataset": 33.068,
+          "same_label_canonical_overlap": 33190,
+          "conflicting_label_canonical_overlap": 0
+        },
+        "mendeley_url_phish_v2": {
+          "exact_url_overlap": 229,
+          "canonical_url_overlap": 858,
+          "registrable_domain_overlap": 2981,
+          "canonical_pct_of_row_dataset": 0.8584,
+          "domain_pct_of_row_dataset": 3.9546,
+          "same_label_canonical_overlap": 856,
+          "conflicting_label_canonical_overlap": 2
+        },
+        "mendeley_philegit_100k": {
+          "exact_url_overlap": 100000,
+          "canonical_url_overlap": 99948,
+          "registrable_domain_overlap": 75381,
+          "canonical_pct_of_row_dataset": 100.0,
+          "domain_pct_of_row_dataset": 100.0,
+          "same_label_canonical_overlap": 99948,
+          "conflicting_label_canonical_overlap": 0
+        },
+        "mendeley_phishing_2024_combined": {
+          "exact_url_overlap": 157,
+          "canonical_url_overlap": 649,
+          "registrable_domain_overlap": 3168,
+          "canonical_pct_of_row_dataset": 0.6493,
+          "domain_pct_of_row_dataset": 4.2027,
+          "same_label_canonical_overlap": 649,
+          "conflicting_label_canonical_overlap": 0
+        },
+        "mendeley_phishing_2024_phishing_only": {
+          "exact_url_overlap": 1166,
+          "canonical_url_overlap": 1167,
+          "registrable_domain_overlap": 703,
+          "canonical_pct_of_row_dataset": 1.1676,
+          "domain_pct_of_row_dataset": 0.9326,
+          "same_label_canonical_overlap": 1167,
+          "conflicting_label_canonical_overlap": 0
+        },
+        "mendeley_phishing_2026": {
+          "exact_url_overlap": 1189,
+          "canonical_url_overlap": 1194,
+          "registrable_domain_overlap": 772,
+          "canonical_pct_of_row_dataset": 1.1946,
+          "domain_pct_of_row_dataset": 1.0241,
+          "same_label_canonical_overlap": 1194,
+          "conflicting_label_canonical_overlap": 0
+        }
+      },
+      "mendeley_phishing_2024_combined": {
+        "uci_967_phiusiil": {
+          "exact_url_overlap": 428,
+          "canonical_url_overlap": 1711,
+          "registrable_domain_overlap": 7759,
+          "canonical_pct_of_row_dataset": 0.3803,
+          "domain_pct_of_row_dataset": 5.8093,
+          "same_label_canonical_overlap": 1711,
+          "conflicting_label_canonical_overlap": 0
+        },
+        "mendeley_legitphish": {
+          "exact_url_overlap": 127,
+          "canonical_url_overlap": 502,
+          "registrable_domain_overlap": 2173,
+          "canonical_pct_of_row_dataset": 0.1116,
+          "domain_pct_of_row_dataset": 1.627,
+          "same_label_canonical_overlap": 502,
+          "conflicting_label_canonical_overlap": 0
+        },
+        "mendeley_url_phish_v2": {
+          "exact_url_overlap": 197,
+          "canonical_url_overlap": 278,
+          "registrable_domain_overlap": 3129,
+          "canonical_pct_of_row_dataset": 0.0618,
+          "domain_pct_of_row_dataset": 2.3427,
+          "same_label_canonical_overlap": 278,
+          "conflicting_label_canonical_overlap": 0
+        },
+        "mendeley_philegit_100k": {
+          "exact_url_overlap": 157,
+          "canonical_url_overlap": 649,
+          "registrable_domain_overlap": 3168,
+          "canonical_pct_of_row_dataset": 0.1443,
+          "domain_pct_of_row_dataset": 2.3719,
+          "same_label_canonical_overlap": 649,
+          "conflicting_label_canonical_overlap": 0
+        },
+        "mendeley_phishing_2024_combined": {
+          "exact_url_overlap": 450176,
+          "canonical_url_overlap": 449897,
+          "registrable_domain_overlap": 133561,
+          "canonical_pct_of_row_dataset": 100.0,
+          "domain_pct_of_row_dataset": 100.0,
+          "same_label_canonical_overlap": 449897,
+          "conflicting_label_canonical_overlap": 0
+        },
+        "mendeley_phishing_2024_phishing_only": {
+          "exact_url_overlap": 48,
+          "canonical_url_overlap": 49,
+          "registrable_domain_overlap": 255,
+          "canonical_pct_of_row_dataset": 0.0109,
+          "domain_pct_of_row_dataset": 0.1909,
+          "same_label_canonical_overlap": 48,
+          "conflicting_label_canonical_overlap": 1
+        },
+        "mendeley_phishing_2026": {
+          "exact_url_overlap": 185,
+          "canonical_url_overlap": 201,
+          "registrable_domain_overlap": 503,
+          "canonical_pct_of_row_dataset": 0.0447,
+          "domain_pct_of_row_dataset": 0.3766,
+          "same_label_canonical_overlap": 200,
+          "conflicting_label_canonical_overlap": 1
+        }
+      },
+      "mendeley_phishing_2024_phishing_only": {
+        "uci_967_phiusiil": {
+          "exact_url_overlap": 4036,
+          "canonical_url_overlap": 4027,
+          "registrable_domain_overlap": 1276,
+          "canonical_pct_of_row_dataset": 7.5122,
+          "domain_pct_of_row_dataset": 14.2857,
+          "same_label_canonical_overlap": 4024,
+          "conflicting_label_canonical_overlap": 3
+        },
+        "mendeley_legitphish": {
+          "exact_url_overlap": 1,
+          "canonical_url_overlap": 2,
+          "registrable_domain_overlap": 97,
+          "canonical_pct_of_row_dataset": 0.0037,
+          "domain_pct_of_row_dataset": 1.086,
+          "same_label_canonical_overlap": 2,
+          "conflicting_label_canonical_overlap": 0
+        },
+        "mendeley_url_phish_v2": {
+          "exact_url_overlap": 0,
+          "canonical_url_overlap": 3,
+          "registrable_domain_overlap": 279,
+          "canonical_pct_of_row_dataset": 0.0056,
+          "domain_pct_of_row_dataset": 3.1236,
+          "same_label_canonical_overlap": 3,
+          "conflicting_label_canonical_overlap": 0
+        },
+        "mendeley_philegit_100k": {
+          "exact_url_overlap": 1166,
+          "canonical_url_overlap": 1167,
+          "registrable_domain_overlap": 703,
+          "canonical_pct_of_row_dataset": 2.177,
+          "domain_pct_of_row_dataset": 7.8706,
+          "same_label_canonical_overlap": 1167,
+          "conflicting_label_canonical_overlap": 0
+        },
+        "mendeley_phishing_2024_combined": {
+          "exact_url_overlap": 48,
+          "canonical_url_overlap": 49,
+          "registrable_domain_overlap": 255,
+          "canonical_pct_of_row_dataset": 0.0914,
+          "domain_pct_of_row_dataset": 2.8549,
+          "same_label_canonical_overlap": 48,
+          "conflicting_label_canonical_overlap": 1
+        },
+        "mendeley_phishing_2024_phishing_only": {
+          "exact_url_overlap": 54805,
+          "canonical_url_overlap": 53606,
+          "registrable_domain_overlap": 8932,
+          "canonical_pct_of_row_dataset": 100.0,
+          "domain_pct_of_row_dataset": 100.0,
+          "same_label_canonical_overlap": 53606,
+          "conflicting_label_canonical_overlap": 0
+        },
+        "mendeley_phishing_2026": {
+          "exact_url_overlap": 54786,
+          "canonical_url_overlap": 53587,
+          "registrable_domain_overlap": 8932,
+          "canonical_pct_of_row_dataset": 99.9646,
+          "domain_pct_of_row_dataset": 100.0,
+          "same_label_canonical_overlap": 53587,
+          "conflicting_label_canonical_overlap": 0
+        }
+      },
+      "mendeley_phishing_2026": {
+        "uci_967_phiusiil": {
+          "exact_url_overlap": 4076,
+          "canonical_url_overlap": 4083,
+          "registrable_domain_overlap": 1368,
+          "canonical_pct_of_row_dataset": 3.1878,
+          "domain_pct_of_row_dataset": 14.53,
+          "same_label_canonical_overlap": 4080,
+          "conflicting_label_canonical_overlap": 3
+        },
+        "mendeley_legitphish": {
+          "exact_url_overlap": 16,
+          "canonical_url_overlap": 23,
+          "registrable_domain_overlap": 156,
+          "canonical_pct_of_row_dataset": 0.018,
+          "domain_pct_of_row_dataset": 1.6569,
+          "same_label_canonical_overlap": 23,
+          "conflicting_label_canonical_overlap": 0
+        },
+        "mendeley_url_phish_v2": {
+          "exact_url_overlap": 35,
+          "canonical_url_overlap": 42,
+          "registrable_domain_overlap": 367,
+          "canonical_pct_of_row_dataset": 0.0328,
+          "domain_pct_of_row_dataset": 3.898,
+          "same_label_canonical_overlap": 42,
+          "conflicting_label_canonical_overlap": 0
+        },
+        "mendeley_philegit_100k": {
+          "exact_url_overlap": 1189,
+          "canonical_url_overlap": 1194,
+          "registrable_domain_overlap": 772,
+          "canonical_pct_of_row_dataset": 0.9322,
+          "domain_pct_of_row_dataset": 8.1997,
+          "same_label_canonical_overlap": 1194,
+          "conflicting_label_canonical_overlap": 0
+        },
+        "mendeley_phishing_2024_combined": {
+          "exact_url_overlap": 185,
+          "canonical_url_overlap": 201,
+          "registrable_domain_overlap": 503,
+          "canonical_pct_of_row_dataset": 0.1569,
+          "domain_pct_of_row_dataset": 5.3425,
+          "same_label_canonical_overlap": 200,
+          "conflicting_label_canonical_overlap": 1
+        },
+        "mendeley_phishing_2024_phishing_only": {
+          "exact_url_overlap": 54786,
+          "canonical_url_overlap": 53587,
+          "registrable_domain_overlap": 8932,
+          "canonical_pct_of_row_dataset": 41.838,
+          "domain_pct_of_row_dataset": 94.8699,
+          "same_label_canonical_overlap": 53587,
+          "conflicting_label_canonical_overlap": 0
+        },
+        "mendeley_phishing_2026": {
+          "exact_url_overlap": 129777,
+          "canonical_url_overlap": 128082,
+          "registrable_domain_overlap": 9415,
+          "canonical_pct_of_row_dataset": 100.0,
+          "domain_pct_of_row_dataset": 100.0,
+          "same_label_canonical_overlap": 128082,
+          "conflicting_label_canonical_overlap": 0
+        }
+      }
+    }
+  },
+  "label_conflict_summary": {
+    "total_conflicting_canonical_urls": 10,
+    "total_conflicting_rows": 27,
+    "within_source_conflict_urls": 1,
+    "cross_source_conflict_urls": 9,
+    "conflicts_by_source_pair": {
+      "mendeley_url_phish_v2(legit=0) vs uci_967_phiusiil(phish=1)": 4,
+      "uci_967_phiusiil(legit=0) vs mendeley_phishing_2024_phishing_only(phish=1)": 3,
+      "uci_967_phiusiil(legit=0) vs mendeley_phishing_2026(phish=1)": 3,
+      "mendeley_url_phish_v2(legit=0) vs mendeley_philegit_100k(phish=1)": 2,
+      "mendeley_legitphish(legit=0) vs mendeley_url_phish_v2(phish=1)": 1,
+      "uci_967_phiusiil(legit=0) vs mendeley_url_phish_v2(phish=1)": 1,
+      "uci_967_phiusiil(legit=0) vs uci_967_phiusiil(phish=1)": 1,
+      "mendeley_phishing_2024_combined(legit=0) vs mendeley_phishing_2024_phishing_only(phish=1)": 1,
+      "mendeley_phishing_2024_combined(legit=0) vs mendeley_phishing_2026(phish=1)": 1
+    },
+    "sample_conflicts": [
+      {
+        "url_fingerprint": "redacted",
+        "normalized_url": "hxxps://site-00002.invalid/redacted",
+        "registrable_domain": "site-00002.invalid",
+        "legit_sources": [
+          "mendeley_legitphish",
+          "uci_967_phiusiil"
+        ],
+        "phish_sources": [
+          "mendeley_url_phish_v2"
+        ],
+        "row_count": 3
+      },
+      {
+        "url_fingerprint": "redacted",
+        "normalized_url": "hxxps://site-00003.invalid/redacted",
+        "registrable_domain": "site-00003.invalid",
+        "legit_sources": [
+          "mendeley_url_phish_v2"
+        ],
+        "phish_sources": [
+          "mendeley_philegit_100k",
+          "uci_967_phiusiil"
+        ],
+        "row_count": 3
+      },
+      {
+        "url_fingerprint": "redacted",
+        "normalized_url": "hxxps://site-00004.invalid/redacted",
+        "registrable_domain": "site-00004.invalid",
+        "legit_sources": [
+          "mendeley_url_phish_v2"
+        ],
+        "phish_sources": [
+          "uci_967_phiusiil"
+        ],
+        "row_count": 2
+      },
+      {
+        "url_fingerprint": "redacted",
+        "normalized_url": "hxxps://site-00005.invalid/redacted",
+        "registrable_domain": "site-00005.invalid",
+        "legit_sources": [
+          "uci_967_phiusiil"
+        ],
+        "phish_sources": [
+          "mendeley_phishing_2024_phishing_only",
+          "mendeley_phishing_2026"
+        ],
+        "row_count": 3
+      },
+      {
+        "url_fingerprint": "redacted",
+        "normalized_url": "hxxps://site-00006.invalid/redacted",
+        "registrable_domain": "site-00006.invalid",
+        "legit_sources": [
+          "uci_967_phiusiil"
+        ],
+        "phish_sources": [
+          "mendeley_phishing_2024_phishing_only",
+          "mendeley_phishing_2026"
+        ],
+        "row_count": 3
+      },
+      {
+        "url_fingerprint": "redacted",
+        "normalized_url": "hxxps://site-00007.invalid/redacted",
+        "registrable_domain": "site-00007.invalid",
+        "legit_sources": [
+          "uci_967_phiusiil"
+        ],
+        "phish_sources": [
+          "mendeley_phishing_2024_phishing_only",
+          "mendeley_phishing_2026"
+        ],
+        "row_count": 3
+      },
+      {
+        "url_fingerprint": "redacted",
+        "normalized_url": "hxxps://site-00008.invalid/redacted",
+        "registrable_domain": "site-00008.invalid",
+        "legit_sources": [
+          "uci_967_phiusiil"
+        ],
+        "phish_sources": [
+          "uci_967_phiusiil"
+        ],
+        "row_count": 2
+      },
+      {
+        "url_fingerprint": "redacted",
+        "normalized_url": "hxxps://site-00009.invalid/redacted",
+        "registrable_domain": "site-00009.invalid",
+        "legit_sources": [
+          "mendeley_phishing_2024_combined"
+        ],
+        "phish_sources": [
+          "mendeley_phishing_2024_phishing_only",
+          "mendeley_phishing_2026"
+        ],
+        "row_count": 3
+      },
+      {
+        "url_fingerprint": "redacted",
+        "normalized_url": "hxxps://site-00010.invalid/redacted",
+        "registrable_domain": "site-00010.invalid",
+        "legit_sources": [
+          "mendeley_url_phish_v2"
+        ],
+        "phish_sources": [
+          "mendeley_philegit_100k",
+          "uci_967_phiusiil"
+        ],
+        "row_count": 3
+      },
+      {
+        "url_fingerprint": "redacted",
+        "normalized_url": "hxxps://site-00011.invalid/redacted",
+        "registrable_domain": "site-00011.invalid",
+        "legit_sources": [
+          "mendeley_url_phish_v2"
+        ],
+        "phish_sources": [
+          "uci_967_phiusiil"
+        ],
+        "row_count": 2
+      }
+    ]
+  },
+  "preliminary_grouped_split_feasibility": {
+    "uci_967_phiusiil": {
+      "feasible": true,
+      "verdict": "feasible",
+      "eligible_rows": 234897,
+      "eligible_registrable_domains": 175508,
+      "ungroupable_rows_missing_registrable_domain": 0,
+      "overall_phishing_rate_pct": 42.5923,
+      "largest_single_domain": "web.app",
+      "largest_single_domain_rows": 5701,
+      "largest_single_domain_share_pct": 2.427,
+      "max_split_row_deviation_pp": 0.2443,
+      "max_split_class_deviation_pp": 0.7302,
+      "zero_leakage_verified": true,
+      "domain_overlaps": {
+        "train_val": 0,
+        "train_test": 0,
+        "val_test": 0
+      },
+      "canonical_url_overlaps": {
+        "train_val": 0,
+        "train_test": 0,
+        "val_test": 0
+      },
+      "splits": {
+        "train": {
+          "rows": 163854,
+          "row_share_pct": 69.7557,
+          "target_row_share_pct": 70.0,
+          "registrable_domains": 137687,
+          "domain_share_pct": 78.4506,
+          "legitimate_0": 94583,
+          "phishing_1": 69271,
+          "phishing_rate_pct": 42.2761
+        },
+        "val": {
+          "rows": 35522,
+          "row_share_pct": 15.1224,
+          "target_row_share_pct": 15.0,
+          "registrable_domains": 18911,
+          "domain_share_pct": 10.775,
+          "legitimate_0": 20133,
+          "phishing_1": 15389,
+          "phishing_rate_pct": 43.3224
+        },
+        "test": {
+          "rows": 35521,
+          "row_share_pct": 15.1219,
+          "target_row_share_pct": 15.0,
+          "registrable_domains": 18910,
+          "domain_share_pct": 10.7744,
+          "legitimate_0": 20133,
+          "phishing_1": 15388,
+          "phishing_rate_pct": 43.3209
+        }
+      }
+    },
+    "mendeley_legitphish": {
+      "feasible": true,
+      "verdict": "feasible",
+      "eligible_rows": 100788,
+      "eligible_registrable_domains": 62769,
+      "ungroupable_rows_missing_registrable_domain": 80,
+      "overall_phishing_rate_pct": 62.9162,
+      "largest_single_domain": "cumpar-auto-orice-tip.ro",
+      "largest_single_domain_rows": 965,
+      "largest_single_domain_share_pct": 0.9575,
+      "max_split_row_deviation_pp": 0.7547,
+      "max_split_class_deviation_pp": 1.2492,
+      "zero_leakage_verified": true,
+      "domain_overlaps": {
+        "train_val": 0,
+        "train_test": 0,
+        "val_test": 0
+      },
+      "canonical_url_overlaps": {
+        "train_val": 0,
+        "train_test": 0,
+        "val_test": 0
+      },
+      "splits": {
+        "train": {
+          "rows": 69791,
+          "row_share_pct": 69.2453,
+          "target_row_share_pct": 70.0,
+          "registrable_domains": 51331,
+          "domain_share_pct": 81.7776,
+          "legitimate_0": 26268,
+          "phishing_1": 43523,
+          "phishing_rate_pct": 62.3619
+        },
+        "val": {
+          "rows": 15498,
+          "row_share_pct": 15.3768,
+          "target_row_share_pct": 15.0,
+          "registrable_domains": 5720,
+          "domain_share_pct": 9.1128,
+          "legitimate_0": 5554,
+          "phishing_1": 9944,
+          "phishing_rate_pct": 64.1631
+        },
+        "test": {
+          "rows": 15499,
+          "row_share_pct": 15.3778,
+          "target_row_share_pct": 15.0,
+          "registrable_domains": 5718,
+          "domain_share_pct": 9.1096,
+          "legitimate_0": 5554,
+          "phishing_1": 9945,
+          "phishing_rate_pct": 64.1654
+        }
+      }
+    },
+    "mendeley_url_phish_v2": {
+      "feasible": true,
+      "verdict": "feasible",
+      "eligible_rows": 115079,
+      "eligible_registrable_domains": 90853,
+      "ungroupable_rows_missing_registrable_domain": 9,
+      "overall_phishing_rate_pct": 14.371,
+      "largest_single_domain": "weebly.com",
+      "largest_single_domain_rows": 2454,
+      "largest_single_domain_share_pct": 2.1324,
+      "max_split_row_deviation_pp": 0.0072,
+      "max_split_class_deviation_pp": 0.0388,
+      "zero_leakage_verified": true,
+      "domain_overlaps": {
+        "train_val": 0,
+        "train_test": 0,
+        "val_test": 0
+      },
+      "canonical_url_overlaps": {
+        "train_val": 0,
+        "train_test": 0,
+        "val_test": 0
+      },
+      "splits": {
+        "train": {
+          "rows": 80547,
+          "row_share_pct": 69.9928,
+          "target_row_share_pct": 70.0,
+          "registrable_domains": 73293,
+          "domain_share_pct": 80.6721,
+          "legitimate_0": 68985,
+          "phishing_1": 11562,
+          "phishing_rate_pct": 14.3544
+        },
+        "val": {
+          "rows": 17266,
+          "row_share_pct": 15.0036,
+          "target_row_share_pct": 15.0,
+          "registrable_domains": 8782,
+          "domain_share_pct": 9.6662,
+          "legitimate_0": 14778,
+          "phishing_1": 2488,
+          "phishing_rate_pct": 14.4098
+        },
+        "test": {
+          "rows": 17266,
+          "row_share_pct": 15.0036,
+          "target_row_share_pct": 15.0,
+          "registrable_domains": 8778,
+          "domain_share_pct": 9.6618,
+          "legitimate_0": 14778,
+          "phishing_1": 2488,
+          "phishing_rate_pct": 14.4098
+        }
+      }
+    },
+    "mendeley_philegit_100k": {
+      "feasible": true,
+      "verdict": "feasible",
+      "eligible_rows": 99918,
+      "eligible_registrable_domains": 75381,
+      "ungroupable_rows_missing_registrable_domain": 30,
+      "overall_phishing_rate_pct": 49.961,
+      "largest_single_domain": "web.app",
+      "largest_single_domain_rows": 1722,
+      "largest_single_domain_share_pct": 1.7234,
+      "max_split_row_deviation_pp": 0.0226,
+      "max_split_class_deviation_pp": 0.0557,
+      "zero_leakage_verified": true,
+      "domain_overlaps": {
+        "train_val": 0,
+        "train_test": 0,
+        "val_test": 0
+      },
+      "canonical_url_overlaps": {
+        "train_val": 0,
+        "train_test": 0,
+        "val_test": 0
+      },
+      "splits": {
+        "train": {
+          "rows": 69920,
+          "row_share_pct": 69.9774,
+          "target_row_share_pct": 70.0,
+          "registrable_domains": 60985,
+          "domain_share_pct": 80.9023,
+          "legitimate_0": 35004,
+          "phishing_1": 34916,
+          "phishing_rate_pct": 49.9371
+        },
+        "val": {
+          "rows": 14999,
+          "row_share_pct": 15.0113,
+          "target_row_share_pct": 15.0,
+          "registrable_domains": 7198,
+          "domain_share_pct": 9.5488,
+          "legitimate_0": 7497,
+          "phishing_1": 7502,
+          "phishing_rate_pct": 50.0167
+        },
+        "test": {
+          "rows": 14999,
+          "row_share_pct": 15.0113,
+          "target_row_share_pct": 15.0,
+          "registrable_domains": 7198,
+          "domain_share_pct": 9.5488,
+          "legitimate_0": 7497,
+          "phishing_1": 7502,
+          "phishing_rate_pct": 50.0167
+        }
+      }
+    },
+    "mendeley_phishing_2024_combined": {
+      "feasible": true,
+      "verdict": "feasible",
+      "eligible_rows": 449494,
+      "eligible_registrable_domains": 133561,
+      "ungroupable_rows_missing_registrable_domain": 403,
+      "overall_phishing_rate_pct": 23.1093,
+      "largest_single_domain": "wikipedia.org",
+      "largest_single_domain_rows": 12895,
+      "largest_single_domain_share_pct": 2.8688,
+      "max_split_row_deviation_pp": 0.0,
+      "max_split_class_deviation_pp": 0.0003,
+      "zero_leakage_verified": true,
+      "domain_overlaps": {
+        "train_val": 0,
+        "train_test": 0,
+        "val_test": 0
+      },
+      "canonical_url_overlaps": {
+        "train_val": 0,
+        "train_test": 0,
+        "val_test": 0
+      },
+      "splits": {
+        "train": {
+          "rows": 314646,
+          "row_share_pct": 70.0,
+          "target_row_share_pct": 70.0,
+          "registrable_domains": 122156,
+          "domain_share_pct": 91.4608,
+          "legitimate_0": 241933,
+          "phishing_1": 72713,
+          "phishing_rate_pct": 23.1095
+        },
+        "val": {
+          "rows": 67424,
+          "row_share_pct": 15.0,
+          "target_row_share_pct": 15.0,
+          "registrable_domains": 5700,
+          "domain_share_pct": 4.2677,
+          "legitimate_0": 51843,
+          "phishing_1": 15581,
+          "phishing_rate_pct": 23.109
+        },
+        "test": {
+          "rows": 67424,
+          "row_share_pct": 15.0,
+          "target_row_share_pct": 15.0,
+          "registrable_domains": 5705,
+          "domain_share_pct": 4.2715,
+          "legitimate_0": 51843,
+          "phishing_1": 15581,
+          "phishing_rate_pct": 23.109
+        }
+      }
+    },
+    "mendeley_phishing_2024_phishing_only": {
+      "feasible": false,
+      "verdict": "not_applicable_single_class_or_empty",
+      "eligible_rows": 53588,
+      "ungroupable_rows_missing_registrable_domain": 18
+    },
+    "mendeley_phishing_2026": {
+      "feasible": false,
+      "verdict": "high_concentration_risk",
+      "eligible_rows": 128050,
+      "eligible_registrable_domains": 9415,
+      "ungroupable_rows_missing_registrable_domain": 32,
+      "overall_phishing_rate_pct": 41.8493,
+      "largest_single_domain": "google.com",
+      "largest_single_domain_rows": 4068,
+      "largest_single_domain_share_pct": 3.1769,
+      "max_split_row_deviation_pp": 2.3694,
+      "max_split_class_deviation_pp": 7.9378,
+      "zero_leakage_verified": true,
+      "domain_overlaps": {
+        "train_val": 0,
+        "train_test": 0,
+        "val_test": 0
+      },
+      "canonical_url_overlaps": {
+        "train_val": 0,
+        "train_test": 0,
+        "val_test": 0
+      },
+      "splits": {
+        "train": {
+          "rows": 86601,
+          "row_share_pct": 67.6306,
+          "target_row_share_pct": 70.0,
+          "registrable_domains": 9277,
+          "domain_share_pct": 98.5343,
+          "legitimate_0": 53359,
+          "phishing_1": 33242,
+          "phishing_rate_pct": 38.3852
+        },
+        "val": {
+          "rows": 20552,
+          "row_share_pct": 16.05,
+          "target_row_share_pct": 15.0,
+          "registrable_domains": 69,
+          "domain_share_pct": 0.7329,
+          "legitimate_0": 10610,
+          "phishing_1": 9942,
+          "phishing_rate_pct": 48.3749
+        },
+        "test": {
+          "rows": 20897,
+          "row_share_pct": 16.3194,
+          "target_row_share_pct": 15.0,
+          "registrable_domains": 69,
+          "domain_share_pct": 0.7329,
+          "legitimate_0": 10493,
+          "phishing_1": 10404,
+          "phishing_rate_pct": 49.7871
+        }
+      }
+    }
+  },
+  "generated_charts": [
+    "reports/charts/01_dataset_class_distribution.png",
+    "reports/charts/02_https_and_root_path_bias.png",
+    "reports/charts/03_url_length_and_query_comparison.png",
+    "reports/charts/04_cross_dataset_overlap_heatmap.png",
+    "reports/charts/05_domain_concentration_and_diversity.png",
+    "reports/charts/06_grouped_split_feasibility.png"
+  ]
+}

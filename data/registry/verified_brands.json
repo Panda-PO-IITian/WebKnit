@@ -1,0 +1,2299 @@
+{
+  "schema_version": "1.0",
+  "registry_name": "WebKnit Verified Brand Registry",
+  "registry_version": "1.0.0",
+  "last_updated": "2026-11-20",
+  "verification_policy": "Strict primary-source verification policy. Only domains with direct primary corporate, legal, security, support, documentation, or regulatory/government evidence and status='verified' may reside in this active registry. Multi-tenant customer hosting suffixes are excluded and managed separately in shared_hosting_providers.json.",
+  "organizations": [
+    {
+      "brand_id": "paypal",
+      "display_name": "PayPal",
+      "legal_entity": "PayPal Holdings, Inc.",
+      "category": "financial_services",
+      "region": "global",
+      "aliases": [
+        "paypal"
+      ],
+      "generic_english_terms": [],
+      "hosts_user_generated_content": false,
+      "official_domains": [
+        {
+          "hostname": "paypal.com",
+          "official_url": "https://www.paypal.com",
+          "domain_role": "primary",
+          "ownership_scope": "Organisation-controlled web property; official domain identity confirms ownership, not safety of every hosted page.",
+          "region_scope": "global",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://www.paypal.com/us/legalhub/home",
+          "source_title": "PayPal Legal Hub — User Agreements & Policies",
+          "verification_notes": "PayPal's official legal hub establishes paypal.com as the primary consumer and merchant payment domain.",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        },
+        {
+          "hostname": "paypal.me",
+          "official_url": "https://www.paypal.me",
+          "domain_role": "product",
+          "ownership_scope": "PayPal-owned payment-link domain; individual user path handles are user-directed and require caution.",
+          "region_scope": "global",
+          "match_policy": "exact_and_www",
+          "source_url": "https://www.paypal.com/us/legalhub/home",
+          "source_title": "PayPal Legal Hub — PayPal.Me Service",
+          "verification_notes": "Official PayPal person-to-person payment link domain governed under PayPal Legal Hub; user-chosen path handles exist beneath this domain.",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "brand_id": "google",
+      "display_name": "Google",
+      "legal_entity": "Google LLC",
+      "category": "technology_cloud",
+      "region": "global",
+      "aliases": [
+        "google",
+        "gmail",
+        "youtube"
+      ],
+      "generic_english_terms": [],
+      "hosts_user_generated_content": true,
+      "official_domains": [
+        {
+          "hostname": "google.com",
+          "official_url": "https://www.google.com",
+          "domain_role": "primary",
+          "ownership_scope": "Google-controlled domain; certain subdomains (e.g., docs.google.com, sites.google.com, drive.google.com) host user-generated content.",
+          "region_scope": "global",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://about.google/",
+          "source_title": "About Google — Official Corporate Portal",
+          "verification_notes": "Official Google corporate portal identifying google.com and core product subdomains (including accounts.google.com).",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        },
+        {
+          "hostname": "about.google",
+          "official_url": "https://about.google",
+          "domain_role": "corporate",
+          "ownership_scope": "Organisation-controlled web property; official domain identity confirms ownership, not safety of every hosted page.",
+          "region_scope": "global",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://about.google/",
+          "source_title": "About Google — Official Corporate Portal",
+          "verification_notes": "Official corporate information portal under Google's branded .google TLD.",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        },
+        {
+          "hostname": "gmail.com",
+          "official_url": "https://mail.google.com",
+          "domain_role": "product",
+          "ownership_scope": "Organisation-controlled web property; official domain identity confirms ownership, not safety of every hosted page.",
+          "region_scope": "global",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://about.google/products/",
+          "source_title": "Google Products — Official Product Directory",
+          "verification_notes": "Official Google webmail brand domain listed under Google's official product suite.",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        },
+        {
+          "hostname": "youtube.com",
+          "official_url": "https://www.youtube.com",
+          "domain_role": "product",
+          "ownership_scope": "Google-owned platform hosting user-uploaded videos and links; domain identity does not verify user content safety.",
+          "region_scope": "global",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://about.google/products/",
+          "source_title": "Google Products — YouTube",
+          "verification_notes": "Official video platform operated by Google LLC; hosts extensive user-generated content.",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "brand_id": "microsoft",
+      "display_name": "Microsoft",
+      "legal_entity": "Microsoft Corporation",
+      "category": "technology_cloud",
+      "region": "global",
+      "aliases": [
+        "microsoft",
+        "outlook",
+        "office365",
+        "onedrive"
+      ],
+      "generic_english_terms": [],
+      "hosts_user_generated_content": true,
+      "official_domains": [
+        {
+          "hostname": "microsoft.com",
+          "official_url": "https://www.microsoft.com",
+          "domain_role": "primary",
+          "ownership_scope": "Organisation-controlled web property; official domain identity confirms ownership, not safety of every hosted page.",
+          "region_scope": "global",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://learn.microsoft.com/en-us/microsoft-365/enterprise/urls-and-ip-address-ranges",
+          "source_title": "Microsoft Learn — Microsoft 365 URLs and IP address ranges",
+          "verification_notes": "Official Microsoft Learn documentation establishing microsoft.com as the primary corporate and support domain.",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        },
+        {
+          "hostname": "microsoftonline.com",
+          "official_url": "https://login.microsoftonline.com",
+          "domain_role": "product",
+          "ownership_scope": "Organisation-controlled web property; official domain identity confirms ownership, not safety of every hosted page.",
+          "region_scope": "global",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://learn.microsoft.com/en-us/microsoft-365/enterprise/urls-and-ip-address-ranges",
+          "source_title": "Microsoft Learn — Microsoft Entra ID / M365 Authentication Endpoints",
+          "verification_notes": "Official Microsoft cloud identity and Entra ID authentication domain documented by Microsoft Learn.",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        },
+        {
+          "hostname": "live.com",
+          "official_url": "https://login.live.com",
+          "domain_role": "product",
+          "ownership_scope": "Microsoft-owned service domain; OneDrive shared links host user-uploaded files.",
+          "region_scope": "global",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://learn.microsoft.com/en-us/microsoft-365/enterprise/urls-and-ip-address-ranges",
+          "source_title": "Microsoft Learn — Microsoft Account Endpoints",
+          "verification_notes": "Official Microsoft consumer account and OneDrive service domain documented in Microsoft official guidance.",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        },
+        {
+          "hostname": "outlook.com",
+          "official_url": "https://outlook.live.com",
+          "domain_role": "product",
+          "ownership_scope": "Organisation-controlled web property; official domain identity confirms ownership, not safety of every hosted page.",
+          "region_scope": "global",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://learn.microsoft.com/en-us/microsoft-365/enterprise/urls-and-ip-address-ranges",
+          "source_title": "Microsoft Learn — Outlook Web Endpoints",
+          "verification_notes": "Official Microsoft webmail service domain.",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        },
+        {
+          "hostname": "office.com",
+          "official_url": "https://www.office.com",
+          "domain_role": "product",
+          "ownership_scope": "Organisation-controlled web property; official domain identity confirms ownership, not safety of every hosted page.",
+          "region_scope": "global",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://learn.microsoft.com/en-us/microsoft-365/enterprise/urls-and-ip-address-ranges",
+          "source_title": "Microsoft Learn — Microsoft 365 Office Portal",
+          "verification_notes": "Official Microsoft 365 productivity portal domain.",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        },
+        {
+          "hostname": "cloud.microsoft",
+          "official_url": "https://cloud.microsoft",
+          "domain_role": "product",
+          "ownership_scope": "Organisation-controlled web property; official domain identity confirms ownership, not safety of every hosted page.",
+          "region_scope": "global",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://learn.microsoft.com/en-us/microsoft-365/enterprise/cloud-microsoft-domain",
+          "source_title": "Microsoft Learn — Unified cloud.microsoft Domain Architecture",
+          "verification_notes": "Official consolidated Microsoft 365 cloud product domain documented on Microsoft Learn.",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "brand_id": "apple",
+      "display_name": "Apple",
+      "legal_entity": "Apple Inc.",
+      "category": "technology_cloud",
+      "region": "global",
+      "aliases": [
+        "apple",
+        "icloud"
+      ],
+      "generic_english_terms": [
+        "apple"
+      ],
+      "hosts_user_generated_content": false,
+      "official_domains": [
+        {
+          "hostname": "apple.com",
+          "official_url": "https://www.apple.com",
+          "domain_role": "primary",
+          "ownership_scope": "Organisation-controlled web property; official domain identity confirms ownership, not safety of every hosted page.",
+          "region_scope": "global",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://www.apple.com/legal/",
+          "source_title": "Apple Legal — Official Terms and Legal Notices",
+          "verification_notes": "Official Apple Inc. legal portal identifying apple.com as Apple's primary global corporate and store domain.",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        },
+        {
+          "hostname": "icloud.com",
+          "official_url": "https://www.icloud.com",
+          "domain_role": "product",
+          "ownership_scope": "Organisation-controlled web property; official domain identity confirms ownership, not safety of every hosted page.",
+          "region_scope": "global",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://www.apple.com/legal/internet-services/icloud/",
+          "source_title": "Apple Legal — iCloud Terms and Conditions",
+          "verification_notes": "Official Apple Legal iCloud terms establishing icloud.com as Apple's cloud service domain.",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "brand_id": "amazon",
+      "display_name": "Amazon",
+      "legal_entity": "Amazon.com, Inc.",
+      "category": "ecommerce_retail",
+      "region": "global",
+      "aliases": [
+        "amazon",
+        "primevideo"
+      ],
+      "generic_english_terms": [],
+      "hosts_user_generated_content": false,
+      "official_domains": [
+        {
+          "hostname": "amazon.com",
+          "official_url": "https://www.amazon.com",
+          "domain_role": "primary",
+          "ownership_scope": "Organisation-controlled web property; official domain identity confirms ownership, not safety of every hosted page.",
+          "region_scope": "global",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=GLSBYFE9MGKKQXXM",
+          "source_title": "Amazon.com Help — Conditions of Use",
+          "verification_notes": "Official Amazon Conditions of Use establishing amazon.com as the primary global storefront domain.",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        },
+        {
+          "hostname": "amazon.in",
+          "official_url": "https://www.amazon.in",
+          "domain_role": "regional",
+          "ownership_scope": "Organisation-controlled web property; official domain identity confirms ownership, not safety of every hosted page.",
+          "region_scope": "india",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://www.amazon.in/gp/help/customer/display.html?nodeId=200545940",
+          "source_title": "Amazon.in Help — Conditions of Use (India)",
+          "verification_notes": "Official Amazon India legal Conditions of Use verifying amazon.in as Amazon's Indian marketplace domain.",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        },
+        {
+          "hostname": "aws.amazon.com",
+          "official_url": "https://aws.amazon.com",
+          "domain_role": "product",
+          "ownership_scope": "Organisation-controlled web property; official domain identity confirms ownership, not safety of every hosted page.",
+          "region_scope": "global",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://aws.amazon.com/terms/",
+          "source_title": "AWS Site Terms — Amazon Web Services",
+          "verification_notes": "Official AWS corporate and console portal subdomain; customer-hosted S3/CloudFront/Beanstalk suffixes are tracked separately in shared_hosting_providers.json.",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        },
+        {
+          "hostname": "primevideo.com",
+          "official_url": "https://www.primevideo.com",
+          "domain_role": "product",
+          "ownership_scope": "Organisation-controlled web property; official domain identity confirms ownership, not safety of every hosted page.",
+          "region_scope": "global",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://www.primevideo.com/help/ref=atv_hp_nd_cnt?nodeId=202095490",
+          "source_title": "Amazon Prime Video — Terms of Use",
+          "verification_notes": "Official Amazon Prime Video international streaming domain.",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "brand_id": "github",
+      "display_name": "GitHub",
+      "legal_entity": "GitHub, Inc.",
+      "category": "developer_platform",
+      "region": "global",
+      "aliases": [
+        "github"
+      ],
+      "generic_english_terms": [],
+      "hosts_user_generated_content": true,
+      "official_domains": [
+        {
+          "hostname": "github.com",
+          "official_url": "https://github.com",
+          "domain_role": "primary",
+          "ownership_scope": "GitHub-controlled platform hosting user repositories and releases; domain verification confirms GitHub ownership, not safety of individual user repositories.",
+          "region_scope": "global",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service",
+          "source_title": "GitHub Docs — GitHub Terms of Service",
+          "verification_notes": "Official GitHub documentation establishing github.com as GitHub's primary code-hosting domain. Note: user-hosted GitHub Pages (*.github.io) is excluded and classified separately as shared hosting.",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "brand_id": "netflix",
+      "display_name": "Netflix",
+      "legal_entity": "Netflix, Inc.",
+      "category": "media_entertainment",
+      "region": "global",
+      "aliases": [
+        "netflix"
+      ],
+      "generic_english_terms": [],
+      "hosts_user_generated_content": false,
+      "official_domains": [
+        {
+          "hostname": "netflix.com",
+          "official_url": "https://www.netflix.com",
+          "domain_role": "primary",
+          "ownership_scope": "Organisation-controlled web property; official domain identity confirms ownership, not safety of every hosted page.",
+          "region_scope": "global",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://help.netflix.com/legal/termsofuse",
+          "source_title": "Netflix Help Center — Terms of Use",
+          "verification_notes": "Official Netflix Help Center legal terms confirming netflix.com as Netflix's primary streaming and support domain.",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "brand_id": "linkedin",
+      "display_name": "LinkedIn",
+      "legal_entity": "LinkedIn Corporation",
+      "category": "social_communication",
+      "region": "global",
+      "aliases": [
+        "linkedin"
+      ],
+      "generic_english_terms": [],
+      "hosts_user_generated_content": true,
+      "official_domains": [
+        {
+          "hostname": "linkedin.com",
+          "official_url": "https://www.linkedin.com",
+          "domain_role": "primary",
+          "ownership_scope": "LinkedIn-owned platform hosting user profiles and posts; domain match does not guarantee safety of user-shared links.",
+          "region_scope": "global",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://www.linkedin.com/legal/user-agreement",
+          "source_title": "LinkedIn Legal — User Agreement",
+          "verification_notes": "Official LinkedIn User Agreement establishing linkedin.com as the primary professional networking domain.",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "brand_id": "jpmorgan_chase",
+      "display_name": "JPMorgan Chase / Chase",
+      "legal_entity": "JPMorgan Chase & Co.",
+      "category": "financial_services",
+      "region": "us",
+      "aliases": [
+        "chase",
+        "jpmorgan",
+        "jpmorganchase"
+      ],
+      "generic_english_terms": [
+        "chase"
+      ],
+      "hosts_user_generated_content": false,
+      "official_domains": [
+        {
+          "hostname": "chase.com",
+          "official_url": "https://www.chase.com",
+          "domain_role": "primary",
+          "ownership_scope": "Organisation-controlled web property; official domain identity confirms ownership, not safety of every hosted page.",
+          "region_scope": "us",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://www.chase.com/digital/resources/terms-of-use",
+          "source_title": "Chase — Official Terms of Use",
+          "verification_notes": "Official Chase banking Terms of Use establishing chase.com as the consumer and commercial banking portal.",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        },
+        {
+          "hostname": "jpmorganchase.com",
+          "official_url": "https://www.jpmorganchase.com",
+          "domain_role": "corporate",
+          "ownership_scope": "Organisation-controlled web property; official domain identity confirms ownership, not safety of every hosted page.",
+          "region_scope": "global",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://www.jpmorganchase.com/terms",
+          "source_title": "JPMorgan Chase & Co. — Corporate Terms of Use",
+          "verification_notes": "Official parent corporate website for JPMorgan Chase & Co.",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        },
+        {
+          "hostname": "jpmorgan.com",
+          "official_url": "https://www.jpmorgan.com",
+          "domain_role": "product",
+          "ownership_scope": "Organisation-controlled web property; official domain identity confirms ownership, not safety of every hosted page.",
+          "region_scope": "global",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://www.jpmorgan.com/terms",
+          "source_title": "J.P. Morgan — Official Terms and Conditions",
+          "verification_notes": "Official institutional investment banking and asset management portal.",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "brand_id": "valve_steam",
+      "display_name": "Steam / Valve",
+      "legal_entity": "Valve Corporation",
+      "category": "media_entertainment",
+      "region": "global",
+      "aliases": [
+        "steam",
+        "steampowered",
+        "valve"
+      ],
+      "generic_english_terms": [
+        "steam",
+        "valve"
+      ],
+      "hosts_user_generated_content": true,
+      "official_domains": [
+        {
+          "hostname": "steampowered.com",
+          "official_url": "https://store.steampowered.com",
+          "domain_role": "primary",
+          "ownership_scope": "Organisation-controlled web property; official domain identity confirms ownership, not safety of every hosted page.",
+          "region_scope": "global",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://store.steampowered.com/subscriber_agreement/",
+          "source_title": "Steam — Official Steam Subscriber Agreement",
+          "verification_notes": "Official Valve Steam Subscriber Agreement establishing steampowered.com as the primary Steam store and support domain.",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        },
+        {
+          "hostname": "steamcommunity.com",
+          "official_url": "https://steamcommunity.com",
+          "domain_role": "product",
+          "ownership_scope": "Valve-owned community platform hosting user-generated profiles and marketplace links; domain ownership does not validate user-posted content.",
+          "region_scope": "global",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://store.steampowered.com/subscriber_agreement/",
+          "source_title": "Steam — Official Steam Community Terms",
+          "verification_notes": "Official Steam Community domain operated by Valve Corporation; hosts user profiles, forums, and workshop listings.",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        },
+        {
+          "hostname": "valvesoftware.com",
+          "official_url": "https://www.valvesoftware.com",
+          "domain_role": "corporate",
+          "ownership_scope": "Organisation-controlled web property; official domain identity confirms ownership, not safety of every hosted page.",
+          "region_scope": "global",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://www.valvesoftware.com/en/about",
+          "source_title": "Valve Corporation — Official Corporate Portal",
+          "verification_notes": "Official corporate website for Valve Corporation.",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "brand_id": "visa",
+      "display_name": "Visa",
+      "legal_entity": "Visa Inc.",
+      "category": "financial_services",
+      "region": "global",
+      "aliases": [
+        "visa"
+      ],
+      "generic_english_terms": [
+        "visa"
+      ],
+      "hosts_user_generated_content": false,
+      "official_domains": [
+        {
+          "hostname": "visa.com",
+          "official_url": "https://www.visa.com",
+          "domain_role": "primary",
+          "ownership_scope": "Organisation-controlled web property; official domain identity confirms ownership, not safety of every hosted page.",
+          "region_scope": "global",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://www.visa.com/legal.html",
+          "source_title": "Visa — Official Legal Terms",
+          "verification_notes": "Official Visa legal page identifying visa.com as Visa Inc.'s primary global corporate domain.",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "brand_id": "mastercard",
+      "display_name": "Mastercard",
+      "legal_entity": "Mastercard Incorporated",
+      "category": "financial_services",
+      "region": "global",
+      "aliases": [
+        "mastercard"
+      ],
+      "generic_english_terms": [],
+      "hosts_user_generated_content": false,
+      "official_domains": [
+        {
+          "hostname": "mastercard.com",
+          "official_url": "https://www.mastercard.com",
+          "domain_role": "primary",
+          "ownership_scope": "Organisation-controlled web property; official domain identity confirms ownership, not safety of every hosted page.",
+          "region_scope": "global",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://www.mastercard.us/en-us/vision/security-accountability/fraud-and-security.html",
+          "source_title": "Mastercard — Official Fraud & Security Portal",
+          "verification_notes": "Official Mastercard corporate portal establishing mastercard.com as the primary global domain.",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        },
+        {
+          "hostname": "mastercard.us",
+          "official_url": "https://www.mastercard.us",
+          "domain_role": "regional",
+          "ownership_scope": "Organisation-controlled web property; official domain identity confirms ownership, not safety of every hosted page.",
+          "region_scope": "us",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://www.mastercard.us/en-us/home/strategies/privacy/global-privacy-notice.html",
+          "source_title": "Mastercard — Global Privacy Notice (US Portal)",
+          "verification_notes": "Official Mastercard United States portal hosting the Global Privacy Notice and security resources.",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "brand_id": "meta",
+      "display_name": "Meta",
+      "legal_entity": "Meta Platforms, Inc.",
+      "category": "social_communication",
+      "region": "global",
+      "aliases": [
+        "meta",
+        "facebook",
+        "instagram",
+        "whatsapp",
+        "threads"
+      ],
+      "generic_english_terms": [
+        "meta",
+        "threads"
+      ],
+      "hosts_user_generated_content": true,
+      "official_domains": [
+        {
+          "hostname": "meta.com",
+          "official_url": "https://www.meta.com",
+          "domain_role": "corporate",
+          "ownership_scope": "Organisation-controlled web property; official domain identity confirms ownership, not safety of every hosted page.",
+          "region_scope": "global",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://www.meta.com/legal/",
+          "source_title": "Meta — Official Legal & Terms Center",
+          "verification_notes": "Official Meta Platforms corporate domain covering the Meta Family of Apps.",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        },
+        {
+          "hostname": "facebook.com",
+          "official_url": "https://www.facebook.com",
+          "domain_role": "product",
+          "ownership_scope": "Meta-owned social platform hosting user-generated pages and posts; domain verification does not endorse user content.",
+          "region_scope": "global",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://www.facebook.com/privacy/center/",
+          "source_title": "Meta Privacy Center — Facebook Terms",
+          "verification_notes": "Official Meta product domain for Facebook; hosts user-generated pages, posts, and external links.",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        },
+        {
+          "hostname": "instagram.com",
+          "official_url": "https://www.instagram.com",
+          "domain_role": "product",
+          "ownership_scope": "Meta-owned social platform hosting user profiles and bio links.",
+          "region_scope": "global",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://www.meta.com/legal/",
+          "source_title": "Meta Legal — Instagram Product Terms",
+          "verification_notes": "Official Meta product domain for Instagram.",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        },
+        {
+          "hostname": "whatsapp.com",
+          "official_url": "https://www.whatsapp.com",
+          "domain_role": "product",
+          "ownership_scope": "Organisation-controlled web property; official domain identity confirms ownership, not safety of every hosted page.",
+          "region_scope": "global",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://www.whatsapp.com/legal/",
+          "source_title": "WhatsApp Legal Info — Meta Platforms",
+          "verification_notes": "Official Meta product domain for WhatsApp Messenger.",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        },
+        {
+          "hostname": "threads.net",
+          "official_url": "https://www.threads.net",
+          "domain_role": "product",
+          "ownership_scope": "Meta-owned social platform hosting user-generated posts.",
+          "region_scope": "global",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://www.meta.com/legal/",
+          "source_title": "Meta Legal — Threads Supplemental Terms",
+          "verification_notes": "Official Meta product domain for Threads.",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "brand_id": "x_corp",
+      "display_name": "X (formerly Twitter)",
+      "legal_entity": "X Corp.",
+      "category": "social_communication",
+      "region": "global",
+      "aliases": [
+        "x",
+        "twitter"
+      ],
+      "generic_english_terms": [
+        "x"
+      ],
+      "hosts_user_generated_content": true,
+      "official_domains": [
+        {
+          "hostname": "x.com",
+          "official_url": "https://x.com",
+          "domain_role": "primary",
+          "ownership_scope": "X Corp.-owned social platform hosting user posts and links.",
+          "region_scope": "global",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://x.com/en/tos",
+          "source_title": "X — Official Terms of Service",
+          "verification_notes": "Official X Corp. Terms of Service establishing x.com as the primary platform domain.",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        },
+        {
+          "hostname": "twitter.com",
+          "official_url": "https://twitter.com",
+          "domain_role": "legacy_official",
+          "ownership_scope": "X Corp.-owned legacy social platform domain.",
+          "region_scope": "global",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://x.com/en/tos",
+          "source_title": "X — Official Terms of Service (Legacy twitter.com Domain)",
+          "verification_notes": "Official legacy Twitter domain retained and operated by X Corp.",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "brand_id": "telegram",
+      "display_name": "Telegram",
+      "legal_entity": "Telegram Messenger Inc.",
+      "category": "social_communication",
+      "region": "global",
+      "aliases": [
+        "telegram"
+      ],
+      "generic_english_terms": [],
+      "hosts_user_generated_content": true,
+      "official_domains": [
+        {
+          "hostname": "telegram.org",
+          "official_url": "https://telegram.org",
+          "domain_role": "primary",
+          "ownership_scope": "Organisation-controlled web property; official domain identity confirms ownership, not safety of every hosted page.",
+          "region_scope": "global",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://telegram.org/tos",
+          "source_title": "Telegram — Official Terms of Service",
+          "verification_notes": "Official Telegram Terms of Service and Bug Bounty portal establishing telegram.org as the official domain. User channel shortlink domain t.me is held separately for review.",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "brand_id": "discord",
+      "display_name": "Discord",
+      "legal_entity": "Discord Inc.",
+      "category": "social_communication",
+      "region": "global",
+      "aliases": [
+        "discord"
+      ],
+      "generic_english_terms": [],
+      "hosts_user_generated_content": true,
+      "official_domains": [
+        {
+          "hostname": "discord.com",
+          "official_url": "https://discord.com",
+          "domain_role": "primary",
+          "ownership_scope": "Discord-owned communication platform hosting user servers and attachments.",
+          "region_scope": "global",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://discord.com/safety",
+          "source_title": "Discord — Official Safety Center & Legal Hub",
+          "verification_notes": "Official Discord Safety Center establishing discord.com as Discord's primary platform domain. Invite domain discord.gg is held separately in review.",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "brand_id": "snapchat",
+      "display_name": "Snapchat",
+      "legal_entity": "Snap Inc.",
+      "category": "social_communication",
+      "region": "global",
+      "aliases": [
+        "snapchat",
+        "snap"
+      ],
+      "generic_english_terms": [
+        "snap"
+      ],
+      "hosts_user_generated_content": true,
+      "official_domains": [
+        {
+          "hostname": "snapchat.com",
+          "official_url": "https://www.snapchat.com",
+          "domain_role": "primary",
+          "ownership_scope": "Organisation-controlled web property; official domain identity confirms ownership, not safety of every hosted page.",
+          "region_scope": "global",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://support.snapchat.com/en-US/i/safety",
+          "source_title": "Snapchat Support — Safety and Security",
+          "verification_notes": "Official Snapchat Support portal verifying snapchat.com as the primary service domain.",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        },
+        {
+          "hostname": "snap.com",
+          "official_url": "https://www.snap.com",
+          "domain_role": "corporate",
+          "ownership_scope": "Organisation-controlled web property; official domain identity confirms ownership, not safety of every hosted page.",
+          "region_scope": "global",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://www.snap.com/terms",
+          "source_title": "Snap Inc. — Official Terms of Service",
+          "verification_notes": "Official parent corporate website for Snap Inc.",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "brand_id": "adobe",
+      "display_name": "Adobe",
+      "legal_entity": "Adobe Inc.",
+      "category": "enterprise_saas",
+      "region": "global",
+      "aliases": [
+        "adobe"
+      ],
+      "generic_english_terms": [],
+      "hosts_user_generated_content": true,
+      "official_domains": [
+        {
+          "hostname": "adobe.com",
+          "official_url": "https://www.adobe.com",
+          "domain_role": "primary",
+          "ownership_scope": "Adobe-owned corporate and SaaS domain; certain Adobe Cloud/Express subdomains host user-created documents and pages.",
+          "region_scope": "global",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://www.adobe.com/legal.html",
+          "source_title": "Adobe — Official Legal Information & Trust Center",
+          "verification_notes": "Official Adobe Legal and Trust Center establishing adobe.com as Adobe's primary domain. Note: Adobe Express/Document Cloud subdomains can host user-published pages.",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "brand_id": "dropbox",
+      "display_name": "Dropbox",
+      "legal_entity": "Dropbox, Inc.",
+      "category": "technology_cloud",
+      "region": "global",
+      "aliases": [
+        "dropbox"
+      ],
+      "generic_english_terms": [],
+      "hosts_user_generated_content": true,
+      "official_domains": [
+        {
+          "hostname": "dropbox.com",
+          "official_url": "https://www.dropbox.com",
+          "domain_role": "primary",
+          "ownership_scope": "Dropbox-owned cloud storage domain hosting user-uploaded and shared files.",
+          "region_scope": "global",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://trust.dropbox.com/",
+          "source_title": "Dropbox Trust Center — Security & Compliance",
+          "verification_notes": "Official Dropbox Trust Center establishing dropbox.com as Dropbox's primary cloud storage domain.",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "brand_id": "zoom",
+      "display_name": "Zoom",
+      "legal_entity": "Zoom Communications, Inc.",
+      "category": "enterprise_saas",
+      "region": "global",
+      "aliases": [
+        "zoom"
+      ],
+      "generic_english_terms": [
+        "zoom"
+      ],
+      "hosts_user_generated_content": false,
+      "official_domains": [
+        {
+          "hostname": "zoom.us",
+          "official_url": "https://zoom.us",
+          "domain_role": "primary",
+          "ownership_scope": "Organisation-controlled web property; official domain identity confirms ownership, not safety of every hosted page.",
+          "region_scope": "global",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://zoom.us/security",
+          "source_title": "Zoom — Official Security Overview",
+          "verification_notes": "Official Zoom meeting and security portal domain.",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        },
+        {
+          "hostname": "zoom.com",
+          "official_url": "https://www.zoom.com",
+          "domain_role": "corporate",
+          "ownership_scope": "Organisation-controlled web property; official domain identity confirms ownership, not safety of every hosted page.",
+          "region_scope": "global",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://www.zoom.com/en/trust/",
+          "source_title": "Zoom Trust Center — Official Corporate Portal",
+          "verification_notes": "Official Zoom corporate and Trust Center domain.",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "brand_id": "salesforce",
+      "display_name": "Salesforce",
+      "legal_entity": "Salesforce, Inc.",
+      "category": "enterprise_saas",
+      "region": "global",
+      "aliases": [
+        "salesforce"
+      ],
+      "generic_english_terms": [],
+      "hosts_user_generated_content": false,
+      "official_domains": [
+        {
+          "hostname": "salesforce.com",
+          "official_url": "https://www.salesforce.com",
+          "domain_role": "primary",
+          "ownership_scope": "Organisation-controlled web property; official domain identity confirms ownership, not safety of every hosted page.",
+          "region_scope": "global",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://security.salesforce.com/",
+          "source_title": "Salesforce — Official Security & Privacy Portal",
+          "verification_notes": "Official Salesforce Security and Privacy pages verifying salesforce.com as the primary CRM domain.",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "brand_id": "canva",
+      "display_name": "Canva",
+      "legal_entity": "Canva Pty Ltd",
+      "category": "enterprise_saas",
+      "region": "global",
+      "aliases": [
+        "canva"
+      ],
+      "generic_english_terms": [],
+      "hosts_user_generated_content": true,
+      "official_domains": [
+        {
+          "hostname": "canva.com",
+          "official_url": "https://www.canva.com",
+          "domain_role": "primary",
+          "ownership_scope": "Canva-owned design platform; published user designs and shared links contain user-controlled content.",
+          "region_scope": "global",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://trust.canva.com/",
+          "source_title": "Canva — Official Trust & Legal Policies Centre",
+          "verification_notes": "Official Canva Trust Centre and Policies confirming canva.com as Canva's primary design platform domain.",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "brand_id": "spotify",
+      "display_name": "Spotify",
+      "legal_entity": "Spotify AB",
+      "category": "media_entertainment",
+      "region": "global",
+      "aliases": [
+        "spotify"
+      ],
+      "generic_english_terms": [],
+      "hosts_user_generated_content": false,
+      "official_domains": [
+        {
+          "hostname": "spotify.com",
+          "official_url": "https://www.spotify.com",
+          "domain_role": "primary",
+          "ownership_scope": "Organisation-controlled web property; official domain identity confirms ownership, not safety of every hosted page.",
+          "region_scope": "global",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://www.spotify.com/legal/",
+          "source_title": "Spotify — Official Legal Policies & Safety Center",
+          "verification_notes": "Official Spotify Legal portal establishing spotify.com as Spotify's primary streaming domain.",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "brand_id": "booking_com",
+      "display_name": "Booking.com",
+      "legal_entity": "Booking.com B.V.",
+      "category": "travel_hospitality",
+      "region": "global",
+      "aliases": [
+        "booking"
+      ],
+      "generic_english_terms": [
+        "booking"
+      ],
+      "hosts_user_generated_content": false,
+      "official_domains": [
+        {
+          "hostname": "booking.com",
+          "official_url": "https://www.booking.com",
+          "domain_role": "primary",
+          "ownership_scope": "Organisation-controlled web property; official domain identity confirms ownership, not safety of every hosted page.",
+          "region_scope": "global",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://www.booking.com/trustandsafety.html",
+          "source_title": "Booking.com — Official Trust & Safety Resource Center",
+          "verification_notes": "Official Booking.com Trust & Safety portal verifying booking.com as the primary travel platform domain.",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "brand_id": "airbnb",
+      "display_name": "Airbnb",
+      "legal_entity": "Airbnb, Inc.",
+      "category": "travel_hospitality",
+      "region": "global",
+      "aliases": [
+        "airbnb"
+      ],
+      "generic_english_terms": [],
+      "hosts_user_generated_content": false,
+      "official_domains": [
+        {
+          "hostname": "airbnb.com",
+          "official_url": "https://www.airbnb.com",
+          "domain_role": "primary",
+          "ownership_scope": "Organisation-controlled web property; official domain identity confirms ownership, not safety of every hosted page.",
+          "region_scope": "global",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://www.airbnb.com/terms",
+          "source_title": "Airbnb — Official Terms of Service",
+          "verification_notes": "Official Airbnb Terms of Service confirming airbnb.com as the global platform domain.",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        },
+        {
+          "hostname": "airbnb.co.in",
+          "official_url": "https://www.airbnb.co.in",
+          "domain_role": "regional",
+          "ownership_scope": "Organisation-controlled web property; official domain identity confirms ownership, not safety of every hosted page.",
+          "region_scope": "india",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://www.airbnb.co.in/help/article/2908",
+          "source_title": "Airbnb India — Official Legal Terms",
+          "verification_notes": "Official Airbnb India regional portal hosting localized Terms of Service.",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "brand_id": "uber",
+      "display_name": "Uber",
+      "legal_entity": "Uber Technologies, Inc.",
+      "category": "travel_hospitality",
+      "region": "global",
+      "aliases": [
+        "uber"
+      ],
+      "generic_english_terms": [
+        "uber"
+      ],
+      "hosts_user_generated_content": false,
+      "official_domains": [
+        {
+          "hostname": "uber.com",
+          "official_url": "https://www.uber.com",
+          "domain_role": "primary",
+          "ownership_scope": "Organisation-controlled web property; official domain identity confirms ownership, not safety of every hosted page.",
+          "region_scope": "global",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://www.uber.com/legal/",
+          "source_title": "Uber — Official Legal & Privacy Hub",
+          "verification_notes": "Official Uber Legal hub establishing uber.com as the primary mobility and delivery domain.",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "brand_id": "dhl",
+      "display_name": "DHL",
+      "legal_entity": "DHL Group",
+      "category": "logistics_delivery",
+      "region": "global",
+      "aliases": [
+        "dhl"
+      ],
+      "generic_english_terms": [],
+      "hosts_user_generated_content": false,
+      "official_domains": [
+        {
+          "hostname": "dhl.com",
+          "official_url": "https://www.dhl.com",
+          "domain_role": "primary",
+          "ownership_scope": "Organisation-controlled web property; official domain identity confirms ownership, not safety of every hosted page.",
+          "region_scope": "global",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://www.dhl.com/global-en/home/footer/fraud-awareness.html",
+          "source_title": "DHL — Official Fraud Awareness & Legal Notice",
+          "verification_notes": "Official DHL Fraud Awareness and Legal Notice verifying dhl.com as DHL Group's official logistics portal.",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "brand_id": "fedex",
+      "display_name": "FedEx",
+      "legal_entity": "FedEx Corporation",
+      "category": "logistics_delivery",
+      "region": "global",
+      "aliases": [
+        "fedex"
+      ],
+      "generic_english_terms": [],
+      "hosts_user_generated_content": false,
+      "official_domains": [
+        {
+          "hostname": "fedex.com",
+          "official_url": "https://www.fedex.com",
+          "domain_role": "primary",
+          "ownership_scope": "Organisation-controlled web property; official domain identity confirms ownership, not safety of every hosted page.",
+          "region_scope": "global",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://www.fedex.com/en-us/trust-center.html",
+          "source_title": "FedEx — Official Trust Center & Terms of Use",
+          "verification_notes": "Official FedEx Trust Center establishing fedex.com as FedEx Corporation's primary domain.",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "brand_id": "ups",
+      "display_name": "UPS",
+      "legal_entity": "United Parcel Service, Inc.",
+      "category": "logistics_delivery",
+      "region": "global",
+      "aliases": [
+        "ups"
+      ],
+      "generic_english_terms": [],
+      "hosts_user_generated_content": false,
+      "official_domains": [
+        {
+          "hostname": "ups.com",
+          "official_url": "https://www.ups.com",
+          "domain_role": "primary",
+          "ownership_scope": "Organisation-controlled web property; official domain identity confirms ownership, not safety of every hosted page.",
+          "region_scope": "global",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://www.ups.com/us/en/help-center/legal-terms-conditions/fraud-awareness.page",
+          "source_title": "UPS — Official Fraud Awareness & Legal Terms",
+          "verification_notes": "Official UPS Fraud Awareness portal confirming ups.com as UPS's primary parcel-delivery domain.",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "brand_id": "sbi",
+      "display_name": "State Bank of India (SBI)",
+      "legal_entity": "State Bank of India",
+      "category": "indian_banking",
+      "region": "india",
+      "aliases": [
+        "sbi",
+        "statebankofindia",
+        "onlinesbi"
+      ],
+      "generic_english_terms": [],
+      "hosts_user_generated_content": false,
+      "official_domains": [
+        {
+          "hostname": "sbi.bank.in",
+          "official_url": "https://sbi.bank.in",
+          "domain_role": "primary",
+          "ownership_scope": "Organisation-controlled web property; official domain identity confirms ownership, not safety of every hosted page.",
+          "region_scope": "india",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx",
+          "source_title": "RBI Circular RBI/2025-26/28 (.bank.in Mandate) & Official SBI Portal (sbi.bank.in)",
+          "verification_notes": "Primary RBI-mandated .bank.in exclusive banking domain (including onlinesbi.sbi.bank.in) migrated under RBI Circular RBI/2025-26/28 (April 22, 2025) and operated via IDRBT/NIXI.",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        },
+        {
+          "hostname": "sbi.co.in",
+          "official_url": "https://sbi.co.in",
+          "domain_role": "legacy_official",
+          "ownership_scope": "Organisation-controlled web property; official domain identity confirms ownership, not safety of every hosted page.",
+          "region_scope": "india",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://sbi.co.in",
+          "source_title": "State Bank of India — Established Official Domain (sbi.co.in)",
+          "verification_notes": "Established corporate SBI domain redirecting to and co-maintained alongside sbi.bank.in.",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        },
+        {
+          "hostname": "onlinesbi.sbi",
+          "official_url": "https://retail.onlinesbi.sbi",
+          "domain_role": "banking_portal",
+          "ownership_scope": "Organisation-controlled web property; official domain identity confirms ownership, not safety of every hosted page.",
+          "region_scope": "india",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://sbi.bank.in",
+          "source_title": "State Bank of India — Branded .sbi Internet Banking Domain",
+          "verification_notes": "Official SBI branded TLD internet banking domain operated by State Bank of India.",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "brand_id": "hdfc_bank",
+      "display_name": "HDFC Bank",
+      "legal_entity": "HDFC Bank Limited",
+      "category": "indian_banking",
+      "region": "india",
+      "aliases": [
+        "hdfc",
+        "hdfcbank"
+      ],
+      "generic_english_terms": [],
+      "hosts_user_generated_content": false,
+      "official_domains": [
+        {
+          "hostname": "hdfc.bank.in",
+          "official_url": "https://www.hdfc.bank.in",
+          "domain_role": "primary",
+          "ownership_scope": "Organisation-controlled web property; official domain identity confirms ownership, not safety of every hosted page.",
+          "region_scope": "india",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx",
+          "source_title": "RBI Circular RBI/2025-26/28 (.bank.in Mandate) & Official HDFC Bank Portal (hdfc.bank.in)",
+          "verification_notes": "Primary RBI-mandated .bank.in domain operated by HDFC Bank Limited.",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        },
+        {
+          "hostname": "hdfcbank.com",
+          "official_url": "https://www.hdfcbank.com",
+          "domain_role": "legacy_official",
+          "ownership_scope": "Organisation-controlled web property; official domain identity confirms ownership, not safety of every hosted page.",
+          "region_scope": "india",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://www.hdfcbank.com",
+          "source_title": "HDFC Bank — Official Website (hdfcbank.com)",
+          "verification_notes": "Established official HDFC Bank website co-maintained alongside hdfc.bank.in.",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "brand_id": "icici_bank",
+      "display_name": "ICICI Bank",
+      "legal_entity": "ICICI Bank Limited",
+      "category": "indian_banking",
+      "region": "india",
+      "aliases": [
+        "icici",
+        "icicibank"
+      ],
+      "generic_english_terms": [],
+      "hosts_user_generated_content": false,
+      "official_domains": [
+        {
+          "hostname": "icici.bank.in",
+          "official_url": "https://www.icici.bank.in",
+          "domain_role": "primary",
+          "ownership_scope": "Organisation-controlled web property; official domain identity confirms ownership, not safety of every hosted page.",
+          "region_scope": "india",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx",
+          "source_title": "RBI Circular RBI/2025-26/28 (.bank.in Mandate) & Official ICICI Bank Portal (icici.bank.in)",
+          "verification_notes": "Primary RBI-mandated .bank.in domain operated by ICICI Bank Limited.",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        },
+        {
+          "hostname": "icicibank.com",
+          "official_url": "https://www.icicibank.com",
+          "domain_role": "legacy_official",
+          "ownership_scope": "Organisation-controlled web property; official domain identity confirms ownership, not safety of every hosted page.",
+          "region_scope": "india",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://www.icicibank.com",
+          "source_title": "ICICI Bank — Official Website (icicibank.com)",
+          "verification_notes": "Established official ICICI Bank corporate and retail banking domain.",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "brand_id": "axis_bank",
+      "display_name": "Axis Bank",
+      "legal_entity": "Axis Bank Limited",
+      "category": "indian_banking",
+      "region": "india",
+      "aliases": [
+        "axis",
+        "axisbank"
+      ],
+      "generic_english_terms": [
+        "axis"
+      ],
+      "hosts_user_generated_content": false,
+      "official_domains": [
+        {
+          "hostname": "axis.bank.in",
+          "official_url": "https://www.axis.bank.in",
+          "domain_role": "primary",
+          "ownership_scope": "Organisation-controlled web property; official domain identity confirms ownership, not safety of every hosted page.",
+          "region_scope": "india",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx",
+          "source_title": "RBI Circular RBI/2025-26/28 (.bank.in Mandate) & Official Axis Bank Portal (axis.bank.in)",
+          "verification_notes": "Primary RBI-mandated .bank.in domain operated by Axis Bank Limited.",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        },
+        {
+          "hostname": "axisbank.com",
+          "official_url": "https://www.axisbank.com",
+          "domain_role": "legacy_official",
+          "ownership_scope": "Organisation-controlled web property; official domain identity confirms ownership, not safety of every hosted page.",
+          "region_scope": "india",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://www.axisbank.com",
+          "source_title": "Axis Bank — Official Website (axisbank.com)",
+          "verification_notes": "Established official Axis Bank domain co-maintained alongside axis.bank.in.",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "brand_id": "kotak_mahindra_bank",
+      "display_name": "Kotak Mahindra Bank",
+      "legal_entity": "Kotak Mahindra Bank Limited",
+      "category": "indian_banking",
+      "region": "india",
+      "aliases": [
+        "kotak",
+        "kotakbank",
+        "kotakmahindra"
+      ],
+      "generic_english_terms": [],
+      "hosts_user_generated_content": false,
+      "official_domains": [
+        {
+          "hostname": "kotak.bank.in",
+          "official_url": "https://www.kotak.bank.in",
+          "domain_role": "primary",
+          "ownership_scope": "Organisation-controlled web property; official domain identity confirms ownership, not safety of every hosted page.",
+          "region_scope": "india",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx",
+          "source_title": "RBI Circular RBI/2025-26/28 (.bank.in Mandate) & Official Kotak Portal (kotak.bank.in)",
+          "verification_notes": "Primary RBI-mandated .bank.in domain operated by Kotak Mahindra Bank Limited.",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        },
+        {
+          "hostname": "kotak.com",
+          "official_url": "https://www.kotak.com",
+          "domain_role": "legacy_official",
+          "ownership_scope": "Organisation-controlled web property; official domain identity confirms ownership, not safety of every hosted page.",
+          "region_scope": "india",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://www.kotak.com",
+          "source_title": "Kotak Mahindra Bank — Official Website (kotak.com)",
+          "verification_notes": "Established official Kotak Mahindra Bank website co-maintained alongside kotak.bank.in.",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "brand_id": "pnb",
+      "display_name": "Punjab National Bank (PNB)",
+      "legal_entity": "Punjab National Bank",
+      "category": "indian_banking",
+      "region": "india",
+      "aliases": [
+        "pnb",
+        "pnbindia",
+        "punjabnationalbank"
+      ],
+      "generic_english_terms": [],
+      "hosts_user_generated_content": false,
+      "official_domains": [
+        {
+          "hostname": "pnb.bank.in",
+          "official_url": "https://pnb.bank.in",
+          "domain_role": "primary",
+          "ownership_scope": "Organisation-controlled web property; official domain identity confirms ownership, not safety of every hosted page.",
+          "region_scope": "india",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx",
+          "source_title": "RBI Circular RBI/2025-26/28 (.bank.in Mandate) & Official PNB Portal (pnb.bank.in)",
+          "verification_notes": "Primary RBI-mandated .bank.in domain operated by Punjab National Bank.",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        },
+        {
+          "hostname": "pnbindia.in",
+          "official_url": "https://www.pnbindia.in",
+          "domain_role": "legacy_official",
+          "ownership_scope": "Organisation-controlled web property; official domain identity confirms ownership, not safety of every hosted page.",
+          "region_scope": "india",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://www.pnbindia.in",
+          "source_title": "Punjab National Bank — Established Official Website (pnbindia.in)",
+          "verification_notes": "Established corporate PNB domain migrated to pnb.bank.in.",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "brand_id": "bank_of_baroda",
+      "display_name": "Bank of Baroda",
+      "legal_entity": "Bank of Baroda",
+      "category": "indian_banking",
+      "region": "india",
+      "aliases": [
+        "bankofbaroda",
+        "barodabank"
+      ],
+      "generic_english_terms": [],
+      "hosts_user_generated_content": false,
+      "official_domains": [
+        {
+          "hostname": "bankofbaroda.bank.in",
+          "official_url": "https://bankofbaroda.bank.in",
+          "domain_role": "primary",
+          "ownership_scope": "Organisation-controlled web property; official domain identity confirms ownership, not safety of every hosted page.",
+          "region_scope": "india",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx",
+          "source_title": "RBI Circular RBI/2025-26/28 (.bank.in Mandate) & Official Bank of Baroda Portal",
+          "verification_notes": "Primary RBI-mandated .bank.in domain operated by Bank of Baroda.",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        },
+        {
+          "hostname": "bankofbaroda.in",
+          "official_url": "https://www.bankofbaroda.in",
+          "domain_role": "legacy_official",
+          "ownership_scope": "Organisation-controlled web property; official domain identity confirms ownership, not safety of every hosted page.",
+          "region_scope": "india",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://www.bankofbaroda.in",
+          "source_title": "Bank of Baroda — Established Official Website (bankofbaroda.in)",
+          "verification_notes": "Established Bank of Baroda official website migrated to bankofbaroda.bank.in.",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "brand_id": "canara_bank",
+      "display_name": "Canara Bank",
+      "legal_entity": "Canara Bank",
+      "category": "indian_banking",
+      "region": "india",
+      "aliases": [
+        "canarabank"
+      ],
+      "generic_english_terms": [],
+      "hosts_user_generated_content": false,
+      "official_domains": [
+        {
+          "hostname": "canarabank.bank.in",
+          "official_url": "https://www.canarabank.bank.in",
+          "domain_role": "primary",
+          "ownership_scope": "Organisation-controlled web property; official domain identity confirms ownership, not safety of every hosted page.",
+          "region_scope": "india",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx",
+          "source_title": "RBI Circular RBI/2025-26/28 (.bank.in Mandate) & Official Canara Bank Portal",
+          "verification_notes": "Primary RBI-mandated .bank.in domain operated by Canara Bank.",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        },
+        {
+          "hostname": "canarabank.com",
+          "official_url": "https://canarabank.com",
+          "domain_role": "legacy_official",
+          "ownership_scope": "Organisation-controlled web property; official domain identity confirms ownership, not safety of every hosted page.",
+          "region_scope": "india",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://canarabank.com",
+          "source_title": "Canara Bank — Established Official Website (canarabank.com)",
+          "verification_notes": "Established official Canara Bank website co-maintained alongside canarabank.bank.in.",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "brand_id": "union_bank_of_india",
+      "display_name": "Union Bank of India",
+      "legal_entity": "Union Bank of India",
+      "category": "indian_banking",
+      "region": "india",
+      "aliases": [
+        "unionbankofindia"
+      ],
+      "generic_english_terms": [],
+      "hosts_user_generated_content": false,
+      "official_domains": [
+        {
+          "hostname": "unionbankofindia.bank.in",
+          "official_url": "https://www.unionbankofindia.bank.in",
+          "domain_role": "primary",
+          "ownership_scope": "Organisation-controlled web property; official domain identity confirms ownership, not safety of every hosted page.",
+          "region_scope": "india",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx",
+          "source_title": "RBI Circular RBI/2025-26/28 (.bank.in Mandate) & Official Union Bank Portal",
+          "verification_notes": "Primary RBI-mandated .bank.in domain operated by Union Bank of India.",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        },
+        {
+          "hostname": "unionbankofindia.co.in",
+          "official_url": "https://www.unionbankofindia.co.in",
+          "domain_role": "legacy_official",
+          "ownership_scope": "Organisation-controlled web property; official domain identity confirms ownership, not safety of every hosted page.",
+          "region_scope": "india",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://www.unionbankofindia.co.in",
+          "source_title": "Union Bank of India — Established Official Website (unionbankofindia.co.in)",
+          "verification_notes": "Established corporate domain for Union Bank of India.",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "brand_id": "idfc_first_bank",
+      "display_name": "IDFC FIRST Bank",
+      "legal_entity": "IDFC FIRST Bank Limited",
+      "category": "indian_banking",
+      "region": "india",
+      "aliases": [
+        "idfcfirst",
+        "idfcfirstbank",
+        "idfc"
+      ],
+      "generic_english_terms": [],
+      "hosts_user_generated_content": false,
+      "official_domains": [
+        {
+          "hostname": "idfcfirst.bank.in",
+          "official_url": "https://www.idfcfirst.bank.in",
+          "domain_role": "primary",
+          "ownership_scope": "Organisation-controlled web property; official domain identity confirms ownership, not safety of every hosted page.",
+          "region_scope": "india",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx",
+          "source_title": "RBI Circular RBI/2025-26/28 (.bank.in Mandate) & Official IDFC FIRST Bank Portal",
+          "verification_notes": "Primary RBI-mandated .bank.in domain operated by IDFC FIRST Bank Limited.",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        },
+        {
+          "hostname": "idfcfirstbank.com",
+          "official_url": "https://www.idfcfirstbank.com",
+          "domain_role": "legacy_official",
+          "ownership_scope": "Organisation-controlled web property; official domain identity confirms ownership, not safety of every hosted page.",
+          "region_scope": "india",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://www.idfcfirstbank.com",
+          "source_title": "IDFC FIRST Bank — Official Website (idfcfirstbank.com)",
+          "verification_notes": "Established official IDFC FIRST Bank corporate and banking website.",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "brand_id": "yes_bank",
+      "display_name": "YES BANK",
+      "legal_entity": "YES BANK Limited",
+      "category": "indian_banking",
+      "region": "india",
+      "aliases": [
+        "yesbank"
+      ],
+      "generic_english_terms": [],
+      "hosts_user_generated_content": false,
+      "official_domains": [
+        {
+          "hostname": "yes.bank.in",
+          "official_url": "https://www.yes.bank.in",
+          "domain_role": "primary",
+          "ownership_scope": "Organisation-controlled web property; official domain identity confirms ownership, not safety of every hosted page.",
+          "region_scope": "india",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx",
+          "source_title": "RBI Circular RBI/2025-26/28 (.bank.in Mandate) & Official YES BANK Portal",
+          "verification_notes": "Primary RBI-mandated .bank.in domain operated by YES BANK Limited.",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        },
+        {
+          "hostname": "yesbank.in",
+          "official_url": "https://www.yesbank.in",
+          "domain_role": "legacy_official",
+          "ownership_scope": "Organisation-controlled web property; official domain identity confirms ownership, not safety of every hosted page.",
+          "region_scope": "india",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://www.yesbank.in",
+          "source_title": "YES BANK — Official Website (yesbank.in)",
+          "verification_notes": "Established official YES BANK website co-maintained alongside yes.bank.in.",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "brand_id": "indusind_bank",
+      "display_name": "IndusInd Bank",
+      "legal_entity": "IndusInd Bank Limited",
+      "category": "indian_banking",
+      "region": "india",
+      "aliases": [
+        "indusind",
+        "indusindbank"
+      ],
+      "generic_english_terms": [],
+      "hosts_user_generated_content": false,
+      "official_domains": [
+        {
+          "hostname": "indusind.bank.in",
+          "official_url": "https://www.indusind.bank.in",
+          "domain_role": "primary",
+          "ownership_scope": "Organisation-controlled web property; official domain identity confirms ownership, not safety of every hosted page.",
+          "region_scope": "india",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx",
+          "source_title": "RBI Circular RBI/2025-26/28 (.bank.in Mandate) & Official IndusInd Bank Portal",
+          "verification_notes": "Primary RBI-mandated .bank.in domain operated by IndusInd Bank Limited.",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        },
+        {
+          "hostname": "indusind.com",
+          "official_url": "https://www.indusind.com",
+          "domain_role": "legacy_official",
+          "ownership_scope": "Organisation-controlled web property; official domain identity confirms ownership, not safety of every hosted page.",
+          "region_scope": "india",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://www.indusind.com",
+          "source_title": "IndusInd Bank — Official Website (indusind.com)",
+          "verification_notes": "Established official IndusInd Bank website co-maintained alongside indusind.bank.in.",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "brand_id": "paytm",
+      "display_name": "Paytm",
+      "legal_entity": "One97 Communications Limited",
+      "category": "indian_payments",
+      "region": "india",
+      "aliases": [
+        "paytm",
+        "one97"
+      ],
+      "generic_english_terms": [],
+      "hosts_user_generated_content": false,
+      "official_domains": [
+        {
+          "hostname": "paytm.com",
+          "official_url": "https://paytm.com",
+          "domain_role": "primary",
+          "ownership_scope": "Organisation-controlled web property; official domain identity confirms ownership, not safety of every hosted page.",
+          "region_scope": "india",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://paytm.com/information-security-policy",
+          "source_title": "Paytm — Official Information Security & Privacy Policy",
+          "verification_notes": "Official Paytm legal and information security documentation establishing paytm.com as the consumer payment platform.",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        },
+        {
+          "hostname": "one97.com",
+          "official_url": "https://www.one97.com",
+          "domain_role": "corporate",
+          "ownership_scope": "Organisation-controlled web property; official domain identity confirms ownership, not safety of every hosted page.",
+          "region_scope": "india",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://paytm.com/privacy-policy",
+          "source_title": "Paytm Privacy Policy — Parent Company One97 Communications Limited",
+          "verification_notes": "Official corporate domain of Paytm's parent entity One97 Communications Limited.",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "brand_id": "phonepe",
+      "display_name": "PhonePe",
+      "legal_entity": "PhonePe Private Limited",
+      "category": "indian_payments",
+      "region": "india",
+      "aliases": [
+        "phonepe"
+      ],
+      "generic_english_terms": [],
+      "hosts_user_generated_content": false,
+      "official_domains": [
+        {
+          "hostname": "phonepe.com",
+          "official_url": "https://www.phonepe.com",
+          "domain_role": "primary",
+          "ownership_scope": "Organisation-controlled web property; official domain identity confirms ownership, not safety of every hosted page.",
+          "region_scope": "india",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://www.phonepe.com/security/",
+          "source_title": "PhonePe — Official Security & Privacy Policy",
+          "verification_notes": "Official PhonePe security and legal pages confirming phonepe.com as PhonePe's primary UPI and payments domain.",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "brand_id": "razorpay",
+      "display_name": "Razorpay",
+      "legal_entity": "Razorpay Software Limited",
+      "category": "indian_payments",
+      "region": "india",
+      "aliases": [
+        "razorpay"
+      ],
+      "generic_english_terms": [],
+      "hosts_user_generated_content": false,
+      "official_domains": [
+        {
+          "hostname": "razorpay.com",
+          "official_url": "https://razorpay.com",
+          "domain_role": "primary",
+          "ownership_scope": "Organisation-controlled web property; official domain identity confirms ownership, not safety of every hosted page.",
+          "region_scope": "india",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://razorpay.com/security/",
+          "source_title": "Razorpay — Official Security & Privacy Policy",
+          "verification_notes": "Official Razorpay security and legal pages confirming razorpay.com as Razorpay's primary payment gateway domain.",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "brand_id": "cred",
+      "display_name": "CRED",
+      "legal_entity": "Dreamplug Technologies Private Limited",
+      "category": "indian_payments",
+      "region": "india",
+      "aliases": [
+        "cred"
+      ],
+      "generic_english_terms": [
+        "cred"
+      ],
+      "hosts_user_generated_content": false,
+      "official_domains": [
+        {
+          "hostname": "cred.club",
+          "official_url": "https://cred.club",
+          "domain_role": "primary",
+          "ownership_scope": "Organisation-controlled web property; official domain identity confirms ownership, not safety of every hosted page.",
+          "region_scope": "india",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://cred.club/security",
+          "source_title": "CRED — Official Security & Privacy Policy",
+          "verification_notes": "Official CRED Security and Privacy pages verifying cred.club as CRED's primary consumer platform domain.",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "brand_id": "npci",
+      "display_name": "NPCI / BHIM / RuPay",
+      "legal_entity": "National Payments Corporation of India (NPCI)",
+      "category": "indian_payments",
+      "region": "india",
+      "aliases": [
+        "npci",
+        "bhim",
+        "bhimupi",
+        "rupay"
+      ],
+      "generic_english_terms": [],
+      "hosts_user_generated_content": false,
+      "official_domains": [
+        {
+          "hostname": "npci.org.in",
+          "official_url": "https://www.npci.org.in",
+          "domain_role": "primary",
+          "ownership_scope": "Organisation-controlled web property; official domain identity confirms ownership, not safety of every hosted page.",
+          "region_scope": "india",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://www.npci.org.in/cyber-security",
+          "source_title": "NPCI — Official Cyber Security & Privacy Policy",
+          "verification_notes": "Official institutional portal of the National Payments Corporation of India (umbrella organisation for UPI, IMPS, BHIM, and RuPay).",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        },
+        {
+          "hostname": "bhimupi.org.in",
+          "official_url": "https://www.bhimupi.org.in",
+          "domain_role": "product",
+          "ownership_scope": "Organisation-controlled web property; official domain identity confirms ownership, not safety of every hosted page.",
+          "region_scope": "india",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://www.bhimupi.org.in/privacy-policy",
+          "source_title": "BHIM UPI — Official Privacy Policy (NPCI)",
+          "verification_notes": "Official BHIM UPI product portal operated by NPCI, grouped under parent organisation NPCI to avoid duplicate entries.",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        },
+        {
+          "hostname": "rupay.co.in",
+          "official_url": "https://www.rupay.co.in",
+          "domain_role": "product",
+          "ownership_scope": "Organisation-controlled web property; official domain identity confirms ownership, not safety of every hosted page.",
+          "region_scope": "india",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://www.npci.org.in/what-we-do/rupay/product-overview",
+          "source_title": "NPCI — Official RuPay Product Overview",
+          "verification_notes": "Official RuPay card network product portal operated by NPCI, grouped under parent organisation NPCI.",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "brand_id": "flipkart",
+      "display_name": "Flipkart",
+      "legal_entity": "Flipkart Internet Private Limited",
+      "category": "ecommerce_retail",
+      "region": "india",
+      "aliases": [
+        "flipkart"
+      ],
+      "generic_english_terms": [],
+      "hosts_user_generated_content": false,
+      "official_domains": [
+        {
+          "hostname": "flipkart.com",
+          "official_url": "https://www.flipkart.com",
+          "domain_role": "primary",
+          "ownership_scope": "Organisation-controlled web property; official domain identity confirms ownership, not safety of every hosted page.",
+          "region_scope": "india",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://www.flipkart.com/pages/privacypolicy",
+          "source_title": "Flipkart — Official Privacy Policy & Terms of Use",
+          "verification_notes": "Official Flipkart Privacy Policy confirming flipkart.com as Flipkart's primary Indian e-commerce domain.",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "brand_id": "myntra",
+      "display_name": "Myntra",
+      "legal_entity": "Myntra Designs Private Limited (Flipkart Group)",
+      "category": "ecommerce_retail",
+      "region": "india",
+      "aliases": [
+        "myntra"
+      ],
+      "generic_english_terms": [],
+      "hosts_user_generated_content": false,
+      "official_domains": [
+        {
+          "hostname": "myntra.com",
+          "official_url": "https://www.myntra.com",
+          "domain_role": "primary",
+          "ownership_scope": "Organisation-controlled web property; official domain identity confirms ownership, not safety of every hosted page.",
+          "region_scope": "india",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://www.myntra.com/termsofuse",
+          "source_title": "Myntra — Official Terms of Use",
+          "verification_notes": "Official Myntra Terms of Use verifying myntra.com as Myntra's distinct consumer fashion platform domain.",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "brand_id": "meesho",
+      "display_name": "Meesho",
+      "legal_entity": "Meesho Limited",
+      "category": "ecommerce_retail",
+      "region": "india",
+      "aliases": [
+        "meesho"
+      ],
+      "generic_english_terms": [],
+      "hosts_user_generated_content": false,
+      "official_domains": [
+        {
+          "hostname": "meesho.com",
+          "official_url": "https://www.meesho.com",
+          "domain_role": "primary",
+          "ownership_scope": "Organisation-controlled web property; official domain identity confirms ownership, not safety of every hosted page.",
+          "region_scope": "india",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://www.meesho.com/legal/privacy",
+          "source_title": "Meesho — Official Privacy Policy & Terms",
+          "verification_notes": "Official Meesho legal pages verifying meesho.com as Meesho's primary e-commerce marketplace domain.",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "brand_id": "swiggy",
+      "display_name": "Swiggy",
+      "legal_entity": "Swiggy Limited",
+      "category": "ecommerce_retail",
+      "region": "india",
+      "aliases": [
+        "swiggy"
+      ],
+      "generic_english_terms": [],
+      "hosts_user_generated_content": false,
+      "official_domains": [
+        {
+          "hostname": "swiggy.com",
+          "official_url": "https://www.swiggy.com",
+          "domain_role": "primary",
+          "ownership_scope": "Organisation-controlled web property; official domain identity confirms ownership, not safety of every hosted page.",
+          "region_scope": "india",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://www.swiggy.com/privacy-policy",
+          "source_title": "Swiggy — Official Privacy Policy & Terms",
+          "verification_notes": "Official Swiggy Privacy Policy and Terms confirming swiggy.com as Swiggy's primary delivery domain.",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "brand_id": "zomato",
+      "display_name": "Zomato",
+      "legal_entity": "Eternal Limited (formerly Zomato Limited)",
+      "category": "ecommerce_retail",
+      "region": "india",
+      "aliases": [
+        "zomato"
+      ],
+      "generic_english_terms": [],
+      "hosts_user_generated_content": false,
+      "official_domains": [
+        {
+          "hostname": "zomato.com",
+          "official_url": "https://www.zomato.com",
+          "domain_role": "primary",
+          "ownership_scope": "Organisation-controlled web property; official domain identity confirms ownership, not safety of every hosted page.",
+          "region_scope": "india",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://www.zomato.com/policies/privacy/",
+          "source_title": "Zomato — Official Privacy Policy & Terms of Service",
+          "verification_notes": "Official Zomato Privacy Policy verifying zomato.com as the primary consumer food-delivery brand domain.",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        },
+        {
+          "hostname": "eternal.com",
+          "official_url": "https://www.eternal.com",
+          "domain_role": "corporate",
+          "ownership_scope": "Organisation-controlled web property; official domain identity confirms ownership, not safety of every hosted page.",
+          "region_scope": "india",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://www.zomato.com/policies/privacy/",
+          "source_title": "Eternal Limited — Official Corporate Domain (Parent of Zomato)",
+          "verification_notes": "Official corporate parent domain of Eternal Limited (renamed from Zomato Limited).",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "brand_id": "airtel",
+      "display_name": "Airtel",
+      "legal_entity": "Bharti Airtel Limited",
+      "category": "telecom",
+      "region": "india",
+      "aliases": [
+        "airtel"
+      ],
+      "generic_english_terms": [],
+      "hosts_user_generated_content": false,
+      "official_domains": [
+        {
+          "hostname": "airtel.in",
+          "official_url": "https://www.airtel.in",
+          "domain_role": "primary",
+          "ownership_scope": "Organisation-controlled web property; official domain identity confirms ownership, not safety of every hosted page.",
+          "region_scope": "india",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://www.airtel.in",
+          "source_title": "Bharti Airtel India — Official Website & Privacy Centre",
+          "verification_notes": "Official Bharti Airtel India consumer portal and privacy centre confirming airtel.in as Airtel's primary Indian telecom domain.",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "brand_id": "jio",
+      "display_name": "Jio",
+      "legal_entity": "Reliance Jio Infocomm Limited",
+      "category": "telecom",
+      "region": "india",
+      "aliases": [
+        "jio",
+        "reliancejio"
+      ],
+      "generic_english_terms": [],
+      "hosts_user_generated_content": false,
+      "official_domains": [
+        {
+          "hostname": "jio.com",
+          "official_url": "https://www.jio.com",
+          "domain_role": "primary",
+          "ownership_scope": "Organisation-controlled web property; official domain identity confirms ownership, not safety of every hosted page.",
+          "region_scope": "india",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://www.jio.com",
+          "source_title": "Reliance Jio — Official Website & Privacy Policy",
+          "verification_notes": "Official Reliance Jio consumer portal confirming jio.com as Jio's primary telecom and digital services domain.",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "brand_id": "vodafone_idea_vi",
+      "display_name": "Vodafone Idea / Vi",
+      "legal_entity": "Vodafone Idea Limited",
+      "category": "telecom",
+      "region": "india",
+      "aliases": [
+        "vi",
+        "myvi",
+        "vodafoneidea"
+      ],
+      "generic_english_terms": [],
+      "hosts_user_generated_content": false,
+      "official_domains": [
+        {
+          "hostname": "myvi.in",
+          "official_url": "https://www.myvi.in",
+          "domain_role": "primary",
+          "ownership_scope": "Organisation-controlled web property; official domain identity confirms ownership, not safety of every hosted page.",
+          "region_scope": "india",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://www.myvi.in",
+          "source_title": "Vodafone Idea (Vi) — Official Consumer Website & Privacy Policy",
+          "verification_notes": "Official Vi (Vodafone Idea Limited) consumer website confirming myvi.in as the primary telecom portal. Note: short alias 'vi' is protected by strict alias guardrails against false positives.",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "brand_id": "irctc",
+      "display_name": "IRCTC",
+      "legal_entity": "Indian Railway Catering and Tourism Corporation Ltd.",
+      "category": "travel_hospitality",
+      "region": "india",
+      "aliases": [
+        "irctc"
+      ],
+      "generic_english_terms": [],
+      "hosts_user_generated_content": false,
+      "official_domains": [
+        {
+          "hostname": "irctc.co.in",
+          "official_url": "https://www.irctc.co.in",
+          "domain_role": "primary",
+          "ownership_scope": "Organisation-controlled web property; official domain identity confirms ownership, not safety of every hosted page.",
+          "region_scope": "india",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://www.irctc.co.in",
+          "source_title": "IRCTC — Official Railway Ticketing Portal & eQuery Support",
+          "verification_notes": "Official IRCTC Indian Railways e-ticketing and support portal (including equery.irctc.co.in).",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "brand_id": "makemytrip",
+      "display_name": "MakeMyTrip",
+      "legal_entity": "MakeMyTrip (India) Private Limited",
+      "category": "travel_hospitality",
+      "region": "india",
+      "aliases": [
+        "makemytrip"
+      ],
+      "generic_english_terms": [],
+      "hosts_user_generated_content": false,
+      "official_domains": [
+        {
+          "hostname": "makemytrip.com",
+          "official_url": "https://www.makemytrip.com",
+          "domain_role": "primary",
+          "ownership_scope": "Organisation-controlled web property; official domain identity confirms ownership, not safety of every hosted page.",
+          "region_scope": "india",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://www.makemytrip.com/legal/privacy_policy.html",
+          "source_title": "MakeMyTrip — Official Privacy Policy & User Agreement",
+          "verification_notes": "Official MakeMyTrip legal documentation verifying makemytrip.com as the primary travel booking domain.",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "brand_id": "uidai",
+      "display_name": "UIDAI (Aadhaar)",
+      "legal_entity": "Unique Identification Authority of India (Government of India)",
+      "category": "government_public_service",
+      "region": "india",
+      "aliases": [
+        "uidai",
+        "aadhaar"
+      ],
+      "generic_english_terms": [],
+      "hosts_user_generated_content": false,
+      "official_domains": [
+        {
+          "hostname": "uidai.gov.in",
+          "official_url": "https://uidai.gov.in",
+          "domain_role": "government_portal",
+          "ownership_scope": "Organisation-controlled web property; official domain identity confirms ownership, not safety of every hosted page.",
+          "region_scope": "india",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://uidai.gov.in",
+          "source_title": "UIDAI — Official Government of India Aadhaar Portal",
+          "verification_notes": "Official .gov.in Government of India portal operated by the Unique Identification Authority of India (including myaadhaar.uidai.gov.in).",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "brand_id": "digilocker",
+      "display_name": "DigiLocker",
+      "legal_entity": "National e-Governance Division (NeGD), MeitY, Government of India",
+      "category": "government_public_service",
+      "region": "india",
+      "aliases": [
+        "digilocker"
+      ],
+      "generic_english_terms": [],
+      "hosts_user_generated_content": false,
+      "official_domains": [
+        {
+          "hostname": "digilocker.gov.in",
+          "official_url": "https://www.digilocker.gov.in",
+          "domain_role": "government_portal",
+          "ownership_scope": "Organisation-controlled web property; official domain identity confirms ownership, not safety of every hosted page.",
+          "region_scope": "india",
+          "match_policy": "exact_and_verified_subdomains",
+          "source_url": "https://www.digilocker.gov.in",
+          "source_title": "DigiLocker — Official MeitY Government of India Portal",
+          "verification_notes": "Official .gov.in Government of India digital document wallet portal operated by NeGD/MeitY (including support.digilocker.gov.in).",
+          "verification_status": "verified",
+          "verified_at": "2026-11-20",
+          "last_reviewed_at": "2026-11-20"
+        }
+      ]
+    }
+  ]
+}

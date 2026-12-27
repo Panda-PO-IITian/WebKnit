@@ -1,0 +1,934 @@
+{
+  "schema_version": "1.0",
+  "analyzer_version": "1.0.0",
+  "verified_brands_path": "data\\registry\\verified_brands.json",
+  "shared_hosting_path": "data\\registry\\shared_hosting_providers.json",
+  "registry_stats": {
+    "registry_version": "1.0.0",
+    "active_verified_organizations": 58,
+    "verified_official_domains": 101,
+    "pending_review_domains": 12,
+    "unverified_candidate_organizations": 4,
+    "rejected_from_official_brand_registry": 8,
+    "verified_shared_hosting_providers": 20,
+    "shared_hosting_suffix_count": 25,
+    "categories": {
+      "developer_platform": 1,
+      "ecommerce_retail": 6,
+      "enterprise_saas": 4,
+      "financial_services": 4,
+      "government_public_service": 2,
+      "indian_banking": 12,
+      "indian_payments": 5,
+      "logistics_delivery": 3,
+      "media_entertainment": 3,
+      "social_communication": 6,
+      "technology_cloud": 4,
+      "telecom": 3,
+      "travel_hospitality": 5
+    },
+    "regions": {
+      "global": 28,
+      "india": 29,
+      "us": 1
+    },
+    "domain_roles": {
+      "banking_portal": 1,
+      "corporate": 8,
+      "government_portal": 2,
+      "legacy_official": 13,
+      "primary": 55,
+      "product": 19,
+      "regional": 3
+    },
+    "match_policies": {
+      "exact_and_verified_subdomains": 100,
+      "exact_and_www": 1
+    },
+    "service_cold_init_ms": 34.77
+  },
+  "official_matching": {
+    "total": 16,
+    "passed": 16,
+    "cases": [
+      {
+        "url": "hxxps://site-06264.invalid/redacted",
+        "expected_brand": "paypal",
+        "actual_brand": "paypal",
+        "match_type": "exact_domain",
+        "category": "brand_exact_match",
+        "passed": true
+      },
+      {
+        "url": "hxxps://site-06265.invalid/redacted",
+        "expected_brand": "paypal",
+        "actual_brand": "paypal",
+        "match_type": "official_subdomain",
+        "category": "brand_official_subdomain_match",
+        "passed": true
+      },
+      {
+        "url": "hxxps://site-06266.invalid/redacted",
+        "expected_brand": "paypal",
+        "actual_brand": "paypal",
+        "match_type": "exact_domain",
+        "category": "brand_exact_match",
+        "passed": true
+      },
+      {
+        "url": "hxxps://site-06267.invalid/redacted",
+        "expected_brand": "google",
+        "actual_brand": "google",
+        "match_type": "official_subdomain",
+        "category": "brand_official_subdomain_match",
+        "passed": true
+      },
+      {
+        "url": "hxxps://site-06268.invalid/redacted",
+        "expected_brand": "microsoft",
+        "actual_brand": "microsoft",
+        "match_type": "official_subdomain",
+        "category": "brand_official_subdomain_match",
+        "passed": true
+      },
+      {
+        "url": "hxxps://site-06269.invalid/redacted",
+        "expected_brand": "apple",
+        "actual_brand": "apple",
+        "match_type": "official_subdomain",
+        "category": "brand_official_subdomain_match",
+        "passed": true
+      },
+      {
+        "url": "hxxps://site-06270.invalid/redacted",
+        "expected_brand": "amazon",
+        "actual_brand": "amazon",
+        "match_type": "official_subdomain",
+        "category": "brand_official_subdomain_match",
+        "passed": true
+      },
+      {
+        "url": "hxxps://site-06271.invalid/redacted",
+        "expected_brand": "github",
+        "actual_brand": "github",
+        "match_type": "exact_domain",
+        "category": "brand_exact_match",
+        "passed": true
+      },
+      {
+        "url": "hxxps://site-06272.invalid/redacted",
+        "expected_brand": "sbi",
+        "actual_brand": "sbi",
+        "match_type": "exact_domain",
+        "category": "brand_exact_match",
+        "passed": true
+      },
+      {
+        "url": "hxxps://site-06273.invalid/redacted",
+        "expected_brand": "sbi",
+        "actual_brand": "sbi",
+        "match_type": "official_subdomain",
+        "category": "brand_official_subdomain_match",
+        "passed": true
+      },
+      {
+        "url": "hxxps://site-06274.invalid/redacted",
+        "expected_brand": "hdfc_bank",
+        "actual_brand": "hdfc_bank",
+        "match_type": "official_subdomain",
+        "category": "brand_official_subdomain_match",
+        "passed": true
+      },
+      {
+        "url": "hxxps://site-06275.invalid/redacted",
+        "expected_brand": "icici_bank",
+        "actual_brand": "icici_bank",
+        "match_type": "official_subdomain",
+        "category": "brand_official_subdomain_match",
+        "passed": true
+      },
+      {
+        "url": "hxxps://site-06276.invalid/redacted",
+        "expected_brand": "npci",
+        "actual_brand": "npci",
+        "match_type": "official_subdomain",
+        "category": "brand_official_subdomain_match",
+        "passed": true
+      },
+      {
+        "url": "hxxps://site-06277.invalid/redacted",
+        "expected_brand": "uidai",
+        "actual_brand": "uidai",
+        "match_type": "official_subdomain",
+        "category": "brand_official_subdomain_match",
+        "passed": true
+      },
+      {
+        "url": "hxxps://site-06278.invalid/redacted",
+        "expected_brand": "digilocker",
+        "actual_brand": "digilocker",
+        "match_type": "official_subdomain",
+        "category": "brand_official_subdomain_match",
+        "passed": true
+      },
+      {
+        "url": "hxxps://site-06279.invalid/redacted",
+        "expected_brand": "paypal",
+        "actual_brand": "paypal",
+        "match_type": "official_www_subdomain",
+        "category": "brand_official_subdomain_match",
+        "passed": true
+      }
+    ]
+  },
+  "lookalike_detection": {
+    "total": 18,
+    "passed": 18,
+    "cases": [
+      {
+        "url": "hxxps://site-06280.invalid/redacted",
+        "expected_brand": "paypal",
+        "expected_category": "possible_brand_impersonation",
+        "actual_category": "possible_brand_impersonation",
+        "reason_code": "BRAND_WITH_SECURITY_KEYWORDS",
+        "edit_distance": null,
+        "similarity": null,
+        "passed": true
+      },
+      {
+        "url": "hxxps://site-06281.invalid/redacted",
+        "expected_brand": "apple",
+        "expected_category": "possible_brand_impersonation",
+        "actual_category": "possible_brand_impersonation",
+        "reason_code": "BRAND_WITH_SECURITY_KEYWORDS",
+        "edit_distance": null,
+        "similarity": null,
+        "passed": true
+      },
+      {
+        "url": "hxxps://site-06282.invalid/redacted",
+        "expected_brand": "sbi",
+        "expected_category": "possible_brand_impersonation",
+        "actual_category": "possible_brand_impersonation",
+        "reason_code": "BRAND_WITH_SECURITY_KEYWORDS",
+        "edit_distance": null,
+        "similarity": null,
+        "passed": true
+      },
+      {
+        "url": "hxxps://site-06283.invalid/redacted",
+        "expected_brand": "hdfc_bank",
+        "expected_category": "possible_brand_impersonation",
+        "actual_category": "possible_brand_impersonation",
+        "reason_code": "BRAND_WITH_SECURITY_KEYWORDS",
+        "edit_distance": null,
+        "similarity": null,
+        "passed": true
+      },
+      {
+        "url": "hxxps://site-06284.invalid/redacted",
+        "expected_brand": "paypal",
+        "expected_category": "possible_brand_impersonation",
+        "actual_category": "possible_brand_impersonation",
+        "reason_code": "HYPHENATED_BRAND_IMITATION",
+        "edit_distance": null,
+        "similarity": null,
+        "passed": true
+      },
+      {
+        "url": "hxxps://site-06285.invalid/redacted",
+        "expected_brand": "microsoft",
+        "expected_category": "possible_brand_impersonation",
+        "actual_category": "possible_brand_impersonation",
+        "reason_code": "HYPHENATED_BRAND_IMITATION",
+        "edit_distance": null,
+        "similarity": null,
+        "passed": true
+      },
+      {
+        "url": "hxxps://site-06286.invalid/redacted",
+        "expected_brand": "paypal",
+        "expected_category": "possible_brand_impersonation",
+        "actual_category": "possible_brand_impersonation",
+        "reason_code": "OFFICIAL_DOMAIN_EMBEDDED_IN_HOSTNAME",
+        "edit_distance": null,
+        "similarity": null,
+        "passed": true
+      },
+      {
+        "url": "hxxps://site-06287.invalid/redacted",
+        "expected_brand": "paypal",
+        "expected_category": "possible_brand_impersonation",
+        "actual_category": "possible_brand_impersonation",
+        "reason_code": "DECEPTIVE_USERINFO_BRAND_SPOOF",
+        "edit_distance": null,
+        "similarity": null,
+        "passed": true
+      },
+      {
+        "url": "hxxps://site-06288.invalid/redacted",
+        "expected_brand": "paypal",
+        "expected_category": "possible_brand_impersonation",
+        "actual_category": "possible_brand_impersonation",
+        "reason_code": "BRAND_IN_DECEPTIVE_SUBDOMAIN",
+        "edit_distance": null,
+        "similarity": null,
+        "passed": true
+      },
+      {
+        "url": "hxxps://site-06289.invalid/redacted",
+        "expected_brand": "hdfc_bank",
+        "expected_category": "possible_brand_impersonation",
+        "actual_category": "possible_brand_impersonation",
+        "reason_code": "BRAND_WITH_SECURITY_KEYWORDS",
+        "edit_distance": null,
+        "similarity": null,
+        "passed": true
+      },
+      {
+        "url": "hxxps://site-06290.invalid/redacted",
+        "expected_brand": "paypal",
+        "expected_category": "possible_brand_lookalike",
+        "actual_category": "possible_brand_lookalike",
+        "reason_code": "LOOKALIKE_CHAR_SUBSTITUTION",
+        "edit_distance": 1,
+        "similarity": 0.8333,
+        "passed": true
+      },
+      {
+        "url": "hxxps://site-06291.invalid/redacted",
+        "expected_brand": "microsoft",
+        "expected_category": "possible_brand_lookalike",
+        "actual_category": "possible_brand_lookalike",
+        "reason_code": "LOOKALIKE_CHAR_SUBSTITUTION",
+        "edit_distance": 1,
+        "similarity": 0.8889,
+        "passed": true
+      },
+      {
+        "url": "hxxps://site-06292.invalid/redacted",
+        "expected_brand": "amazon",
+        "expected_category": "possible_brand_lookalike",
+        "actual_category": "possible_brand_lookalike",
+        "reason_code": "LOOKALIKE_CHAR_SUBSTITUTION",
+        "edit_distance": 1,
+        "similarity": 0.8333,
+        "passed": true
+      },
+      {
+        "url": "hxxps://site-06293.invalid/redacted",
+        "expected_brand": "paypal",
+        "expected_category": "possible_brand_lookalike",
+        "actual_category": "possible_brand_lookalike",
+        "reason_code": "LOOKALIKE_MISSING_CHAR",
+        "edit_distance": 1,
+        "similarity": 0.8333,
+        "passed": true
+      },
+      {
+        "url": "hxxps://site-06294.invalid/redacted",
+        "expected_brand": "paypal",
+        "expected_category": "possible_brand_lookalike",
+        "actual_category": "possible_brand_lookalike",
+        "reason_code": "LOOKALIKE_REPEATED_CHAR",
+        "edit_distance": 1,
+        "similarity": 0.8571,
+        "passed": true
+      },
+      {
+        "url": "hxxps://site-06295.invalid/redacted",
+        "expected_brand": "paypal",
+        "expected_category": "possible_brand_lookalike",
+        "actual_category": "possible_brand_lookalike",
+        "reason_code": "LOOKALIKE_TRANSPOSITION",
+        "edit_distance": 1,
+        "similarity": 0.8333,
+        "passed": true
+      },
+      {
+        "url": "hxxps://site-06296.invalid/redacted",
+        "expected_brand": "google",
+        "expected_category": "possible_brand_lookalike",
+        "actual_category": "possible_brand_lookalike",
+        "reason_code": "LOOKALIKE_TRANSPOSITION",
+        "edit_distance": 1,
+        "similarity": 0.8333,
+        "passed": true
+      },
+      {
+        "url": "hxxps://site-06297.invalid/redacted",
+        "expected_brand": "flipkart",
+        "expected_category": "possible_brand_lookalike",
+        "actual_category": "possible_brand_lookalike",
+        "reason_code": "LOOKALIKE_TRANSPOSITION",
+        "edit_distance": 1,
+        "similarity": 0.875,
+        "passed": true
+      }
+    ]
+  },
+  "idn_analysis": {
+    "total": 10,
+    "passed": 10,
+    "cases": [
+      {
+        "case": "ascii_official",
+        "url": "hxxps://site-06264.invalid/redacted",
+        "ascii_hostname": "paypal.com",
+        "unicode_hostname": "paypal.com",
+        "is_punycode": false,
+        "scripts_detected": [
+          "Latin"
+        ],
+        "has_mixed_scripts": false,
+        "is_confusable": false,
+        "confusable_brands": [],
+        "idna_error": null,
+        "passed": true
+      },
+      {
+        "case": "mixed_script_cyrillic_a",
+        "url": "hxxps://site-06298.invalid/redacted",
+        "ascii_hostname": "xn--pypal-4ve.com",
+        "unicode_hostname": "pаypal.com",
+        "is_punycode": true,
+        "scripts_detected": [
+          "Cyrillic",
+          "Latin"
+        ],
+        "has_mixed_scripts": true,
+        "is_confusable": true,
+        "confusable_brands": [
+          "paypal"
+        ],
+        "idna_error": null,
+        "passed": true
+      },
+      {
+        "case": "punycode_cyrillic_a",
+        "url": "hxxps://site-06299.invalid/redacted",
+        "ascii_hostname": "xn--pypal-4ve.com",
+        "unicode_hostname": "pаypal.com",
+        "is_punycode": true,
+        "scripts_detected": [
+          "Cyrillic",
+          "Latin"
+        ],
+        "has_mixed_scripts": true,
+        "is_confusable": true,
+        "confusable_brands": [
+          "paypal"
+        ],
+        "idna_error": null,
+        "passed": true
+      },
+      {
+        "case": "mixed_script_apple",
+        "url": "hxxps://site-06300.invalid/redacted",
+        "ascii_hostname": "xn--le-6kc8da.example",
+        "unicode_hostname": "аррle.example",
+        "is_punycode": true,
+        "scripts_detected": [
+          "Cyrillic",
+          "Latin"
+        ],
+        "has_mixed_scripts": true,
+        "is_confusable": true,
+        "confusable_brands": [
+          "apple"
+        ],
+        "idna_error": null,
+        "passed": true
+      },
+      {
+        "case": "whole_script_cyrillic_apple",
+        "url": "hxxps://site-06301.invalid/redacted",
+        "ascii_hostname": "xn--80ak6aa92e.example",
+        "unicode_hostname": "аррӏе.example",
+        "is_punycode": true,
+        "scripts_detected": [
+          "Cyrillic",
+          "Latin"
+        ],
+        "has_mixed_scripts": false,
+        "is_confusable": true,
+        "confusable_brands": [
+          "apple"
+        ],
+        "idna_error": null,
+        "passed": true
+      },
+      {
+        "case": "legitimate_german_idn",
+        "url": "hxxps://site-06302.invalid/redacted",
+        "ascii_hostname": "xn--mnchen-3ya.de",
+        "unicode_hostname": "münchen.de",
+        "is_punycode": true,
+        "scripts_detected": [
+          "Latin"
+        ],
+        "has_mixed_scripts": false,
+        "is_confusable": false,
+        "confusable_brands": [],
+        "idna_error": null,
+        "passed": true
+      },
+      {
+        "case": "legitimate_cyrillic_idn",
+        "url": "hxxps://site-06303.invalid/redacted",
+        "ascii_hostname": "xn--e1afmkfd.xn--p1ai",
+        "unicode_hostname": "пример.рф",
+        "is_punycode": true,
+        "scripts_detected": [
+          "Cyrillic"
+        ],
+        "has_mixed_scripts": false,
+        "is_confusable": false,
+        "confusable_brands": [],
+        "idna_error": null,
+        "passed": true
+      },
+      {
+        "case": "legitimate_devanagari_idn",
+        "url": "hxxps://site-06304.invalid/redacted",
+        "ascii_hostname": "xn--p1b6ci4b4b3a.xn--h2brj9c",
+        "unicode_hostname": "उदाहरण.भारत",
+        "is_punycode": true,
+        "scripts_detected": [
+          "Devanagari"
+        ],
+        "has_mixed_scripts": false,
+        "is_confusable": false,
+        "confusable_brands": [],
+        "idna_error": null,
+        "passed": true
+      },
+      {
+        "case": "legitimate_japanese_idn",
+        "url": "hxxps://site-06305.invalid/redacted",
+        "ascii_hostname": "xn--r8jz45g.jp",
+        "unicode_hostname": "例え.jp",
+        "is_punycode": true,
+        "scripts_detected": [
+          "Han",
+          "Hiragana",
+          "Latin"
+        ],
+        "has_mixed_scripts": false,
+        "is_confusable": false,
+        "confusable_brands": [],
+        "idna_error": null,
+        "passed": true
+      },
+      {
+        "case": "malformed_punycode",
+        "url": "hxxps://site-06306.invalid/redacted",
+        "ascii_hostname": "",
+        "unicode_hostname": "",
+        "is_punycode": true,
+        "scripts_detected": [],
+        "has_mixed_scripts": false,
+        "is_confusable": false,
+        "confusable_brands": [],
+        "idna_error": "invalid_punycode_decode:Label must not start or end with a hyphen",
+        "passed": true
+      }
+    ]
+  },
+  "shared_hosting": {
+    "total": 16,
+    "passed": 16,
+    "cases": [
+      {
+        "url": "hxxps://site-06307.invalid/redacted",
+        "is_shared_hosting": true,
+        "classification": "user_controlled_tenant",
+        "provider_id": "github_pages",
+        "tenant_domain": "alice.github.io",
+        "content_trust": "untrusted_user_controlled",
+        "passed": true
+      },
+      {
+        "url": "hxxps://site-06308.invalid/redacted",
+        "is_shared_hosting": true,
+        "classification": "user_controlled_tenant",
+        "provider_id": "cloudflare_pages",
+        "tenant_domain": "example.pages.dev",
+        "content_trust": "untrusted_user_controlled",
+        "passed": true
+      },
+      {
+        "url": "hxxps://site-06309.invalid/redacted",
+        "is_shared_hosting": true,
+        "classification": "user_controlled_tenant",
+        "provider_id": "vercel",
+        "tenant_domain": "project.vercel.app",
+        "content_trust": "untrusted_user_controlled",
+        "passed": true
+      },
+      {
+        "url": "hxxps://site-06310.invalid/redacted",
+        "is_shared_hosting": true,
+        "classification": "user_controlled_tenant",
+        "provider_id": "shopify",
+        "tenant_domain": "customer.myshopify.com",
+        "content_trust": "untrusted_user_controlled",
+        "passed": true
+      },
+      {
+        "url": "hxxps://site-06311.invalid/redacted",
+        "is_shared_hosting": true,
+        "classification": "user_controlled_tenant",
+        "provider_id": "blogger",
+        "tenant_domain": "example.blogspot.com",
+        "content_trust": "untrusted_user_controlled",
+        "passed": true
+      },
+      {
+        "url": "hxxps://site-06312.invalid/redacted",
+        "is_shared_hosting": true,
+        "classification": "user_controlled_tenant",
+        "provider_id": "firebase_hosting",
+        "tenant_domain": "sample.web.app",
+        "content_trust": "untrusted_user_controlled",
+        "passed": true
+      },
+      {
+        "url": "hxxps://site-06313.invalid/redacted",
+        "is_shared_hosting": true,
+        "classification": "user_controlled_tenant",
+        "provider_id": "render",
+        "tenant_domain": "example.onrender.com",
+        "content_trust": "untrusted_user_controlled",
+        "passed": true
+      },
+      {
+        "url": "hxxps://site-06314.invalid/redacted",
+        "is_shared_hosting": true,
+        "classification": "user_controlled_tenant",
+        "provider_id": "aws_hosting",
+        "tenant_domain": "bucket.s3.amazonaws.com",
+        "content_trust": "untrusted_user_controlled",
+        "passed": true
+      },
+      {
+        "url": "hxxps://site-06315.invalid/redacted",
+        "is_shared_hosting": true,
+        "classification": "user_controlled_tenant",
+        "provider_id": "aws_hosting",
+        "tenant_domain": "bucket.s3.us-east-1.amazonaws.com",
+        "content_trust": "untrusted_user_controlled",
+        "passed": true
+      },
+      {
+        "url": "hxxps://site-06316.invalid/redacted",
+        "is_shared_hosting": true,
+        "classification": "user_controlled_tenant",
+        "provider_id": "aws_cloudfront",
+        "tenant_domain": "d111111abcdef8.cloudfront.net",
+        "content_trust": "untrusted_user_controlled",
+        "passed": true
+      },
+      {
+        "url": "hxxps://site-06317.invalid/redacted",
+        "is_shared_hosting": true,
+        "classification": "user_controlled_tenant",
+        "provider_id": "azure_app_service",
+        "tenant_domain": "myapp.azurewebsites.net",
+        "content_trust": "untrusted_user_controlled",
+        "passed": true
+      },
+      {
+        "url": "hxxps://site-06318.invalid/redacted",
+        "is_shared_hosting": true,
+        "classification": "user_controlled_tenant",
+        "provider_id": "wordpress_com",
+        "tenant_domain": "myblog.wordpress.com",
+        "content_trust": "untrusted_user_controlled",
+        "passed": true
+      },
+      {
+        "url": "hxxps://site-06319.invalid/redacted",
+        "is_shared_hosting": false,
+        "classification": "official_provider_root",
+        "provider_id": "wordpress_com",
+        "tenant_domain": null,
+        "content_trust": "organization_controlled",
+        "passed": true
+      },
+      {
+        "url": "hxxps://site-06320.invalid/redacted",
+        "is_shared_hosting": false,
+        "classification": "official_provider_root",
+        "provider_id": "github_pages",
+        "tenant_domain": null,
+        "content_trust": "organization_with_ugc",
+        "passed": true
+      },
+      {
+        "url": "hxxps://site-06321.invalid/redacted",
+        "is_shared_hosting": false,
+        "classification": "official_provider_root",
+        "provider_id": "vercel",
+        "tenant_domain": null,
+        "content_trust": "organization_controlled",
+        "passed": true
+      },
+      {
+        "url": "hxxps://site-06322.invalid/redacted",
+        "is_shared_hosting": false,
+        "classification": "unknown_or_custom_domain",
+        "provider_id": null,
+        "tenant_domain": null,
+        "content_trust": "unknown",
+        "passed": true
+      }
+    ]
+  },
+  "false_positive_battery": {
+    "total": 25,
+    "false_positives": 0,
+    "false_positive_rate_pct": 0.0,
+    "cases": [
+      {
+        "url": "hxxps://site-06323.invalid/redacted",
+        "test_type": "path_mention_only",
+        "primary_category": "brand_mention_only",
+        "mentions": [
+          [
+            "paypal",
+            "path"
+          ]
+        ],
+        "false_positive": false
+      },
+      {
+        "url": "hxxps://site-06324.invalid/redacted",
+        "test_type": "query_mention_only",
+        "primary_category": "brand_mention_only",
+        "mentions": [
+          [
+            "microsoft",
+            "query"
+          ]
+        ],
+        "false_positive": false
+      },
+      {
+        "url": "hxxps://site-06325.invalid/redacted",
+        "test_type": "path_mention_only_indian_bank",
+        "primary_category": "brand_mention_only",
+        "mentions": [
+          [
+            "hdfc_bank",
+            "path"
+          ]
+        ],
+        "false_positive": false
+      },
+      {
+        "url": "hxxps://site-06326.invalid/redacted",
+        "test_type": "query_multi_brand_mention",
+        "primary_category": "brand_mention_only",
+        "mentions": [
+          [
+            "flipkart",
+            "query"
+          ],
+          [
+            "amazon",
+            "query"
+          ]
+        ],
+        "false_positive": false
+      },
+      {
+        "url": "hxxps://site-06327.invalid/redacted",
+        "test_type": "unrelated_word_containing_apple",
+        "primary_category": "no_verified_brand_match",
+        "mentions": [],
+        "false_positive": false
+      },
+      {
+        "url": "hxxps://site-06328.invalid/redacted",
+        "test_type": "unrelated_word_containing_chase",
+        "primary_category": "no_verified_brand_match",
+        "mentions": [],
+        "false_positive": false
+      },
+      {
+        "url": "hxxps://site-06329.invalid/redacted",
+        "test_type": "unrelated_word_containing_steam",
+        "primary_category": "no_verified_brand_match",
+        "mentions": [],
+        "false_positive": false
+      },
+      {
+        "url": "hxxps://site-06330.invalid/redacted",
+        "test_type": "short_aliases_in_words_and_path",
+        "primary_category": "no_verified_brand_match",
+        "mentions": [],
+        "false_positive": false
+      },
+      {
+        "url": "hxxps://site-06331.invalid/redacted",
+        "test_type": "short_alias_query_params",
+        "primary_category": "no_verified_brand_match",
+        "mentions": [],
+        "false_positive": false
+      },
+      {
+        "url": "hxxps://site-06332.invalid/redacted",
+        "test_type": "short_alias_x_unrelated",
+        "primary_category": "no_verified_brand_match",
+        "mentions": [],
+        "false_positive": false
+      },
+      {
+        "url": "hxxps://site-06333.invalid/redacted",
+        "test_type": "short_alias_vi_unrelated",
+        "primary_category": "no_verified_brand_match",
+        "mentions": [],
+        "false_positive": false
+      },
+      {
+        "url": "hxxps://site-06334.invalid/redacted",
+        "test_type": "generic_apple_compound",
+        "primary_category": "no_verified_brand_match",
+        "mentions": [],
+        "false_positive": false
+      },
+      {
+        "url": "hxxps://site-06335.invalid/redacted",
+        "test_type": "generic_apple_hyphen_nonsecurity",
+        "primary_category": "brand_mention_only",
+        "mentions": [
+          [
+            "apple",
+            "hostname"
+          ]
+        ],
+        "false_positive": false
+      },
+      {
+        "url": "hxxps://site-06336.invalid/redacted",
+        "test_type": "generic_visa_hyphen_nonsecurity",
+        "primary_category": "brand_mention_only",
+        "mentions": [
+          [
+            "visa",
+            "hostname"
+          ]
+        ],
+        "false_positive": false
+      },
+      {
+        "url": "hxxps://site-06337.invalid/redacted",
+        "test_type": "near_generic_apple_5char",
+        "primary_category": "no_verified_brand_match",
+        "mentions": [],
+        "false_positive": false
+      },
+      {
+        "url": "hxxps://site-06338.invalid/redacted",
+        "test_type": "near_generic_apple_5char",
+        "primary_category": "no_verified_brand_match",
+        "mentions": [],
+        "false_positive": false
+      },
+      {
+        "url": "hxxps://site-06339.invalid/redacted",
+        "test_type": "near_generic_chase_5char",
+        "primary_category": "no_verified_brand_match",
+        "mentions": [],
+        "false_positive": false
+      },
+      {
+        "url": "hxxps://site-06340.invalid/redacted",
+        "test_type": "near_generic_steam_5char",
+        "primary_category": "no_verified_brand_match",
+        "mentions": [],
+        "false_positive": false
+      },
+      {
+        "url": "hxxps://site-06341.invalid/redacted",
+        "test_type": "near_short_uber_4char",
+        "primary_category": "no_verified_brand_match",
+        "mentions": [],
+        "false_positive": false
+      },
+      {
+        "url": "hxxps://site-06342.invalid/redacted",
+        "test_type": "near_short_meta_4char",
+        "primary_category": "no_verified_brand_match",
+        "mentions": [],
+        "false_positive": false
+      },
+      {
+        "url": "hxxps://site-06343.invalid/redacted",
+        "test_type": "unrelated_legit_org",
+        "primary_category": "no_verified_brand_match",
+        "mentions": [],
+        "false_positive": false
+      },
+      {
+        "url": "hxxps://site-06302.invalid/redacted",
+        "test_type": "legit_idn_german",
+        "primary_category": "no_verified_brand_match",
+        "mentions": [],
+        "false_positive": false
+      },
+      {
+        "url": "hxxps://site-06303.invalid/redacted",
+        "test_type": "legit_idn_cyrillic",
+        "primary_category": "no_verified_brand_match",
+        "mentions": [],
+        "false_positive": false
+      },
+      {
+        "url": "hxxps://site-06304.invalid/redacted",
+        "test_type": "legit_idn_devanagari",
+        "primary_category": "no_verified_brand_match",
+        "mentions": [],
+        "false_positive": false
+      },
+      {
+        "url": "hxxps://site-06305.invalid/redacted",
+        "test_type": "legit_idn_japanese",
+        "primary_category": "no_verified_brand_match",
+        "mentions": [],
+        "false_positive": false
+      }
+    ]
+  },
+  "performance_benchmark": {
+    "sample_size": 1000,
+    "sample_source": "split_manifest_v1.parquet (test split, seed=42)",
+    "total_batch_ms": 880.51,
+    "mean_ms_per_url": 0.8758,
+    "median_ms_per_url": 0.6868,
+    "p95_ms_per_url": 2.1886,
+    "p99_ms_per_url": 3.4027,
+    "max_ms_per_url": 5.9869,
+    "throughput_urls_per_sec": 1135.7,
+    "legit_sample_count": 663,
+    "phish_sample_count": 337,
+    "legit_category_counts": {
+      "no_verified_brand_match": 565,
+      "brand_official_subdomain_match": 89,
+      "brand_mention_only": 9
+    },
+    "phish_category_counts": {
+      "no_verified_brand_match": 320,
+      "brand_mention_only": 11,
+      "possible_brand_impersonation": 4,
+      "possible_brand_lookalike": 2
+    },
+    "shared_hosting_tenant_hits": {
+      "legit": 55,
+      "phish": 75
+    },
+    "official_short_circuit_mean_ms": 0.1322,
+    "official_short_circuit_p95_ms": 0.1997
+  }
+}

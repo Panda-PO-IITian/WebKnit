@@ -1,0 +1,114 @@
+{
+  "schema_version": "1.0",
+  "generated_at_utc": "2026-11-19T18:51:35.654914+00:00",
+  "common_internal_convention": {
+    "0": "legitimate / benign",
+    "1": "phishing",
+    "null": "unmapped / missing (audited explicitly, never silently coerced)"
+  },
+  "datasets": {
+    "uci_967_phiusiil": {
+      "dataset_id": "uci_967_phiusiil",
+      "source_file": "data/raw/uci_967_phiusiil/extracted/PhiUSIIL_Phishing_URL_Dataset.csv",
+      "label_column": "label",
+      "mapping": {
+        "1": 0,
+        "0": 1
+      },
+      "fixed_label": null,
+      "documentation_basis": "UCI ML Repository Dataset 967 official page (134,850 legitimate = 1; 100,945 phishing = 0) verified against PhiUSIIL_Phishing_URL_Dataset.csv value counts {1: 134850, 0: 100945}.",
+      "verified_against_file": true,
+      "notes": "Inverted relative to WebKnit convention (raw 1 -> std 0, raw 0 -> std 1)."
+    },
+    "mendeley_legitphish": {
+      "dataset_id": "mendeley_legitphish",
+      "source_file": "data/raw/mendeley_legitphish/url_features_extracted1.csv",
+      "label_column": "ClassLabel",
+      "mapping": {
+        "1": 0,
+        "0": 1
+      },
+      "fixed_label": null,
+      "documentation_basis": "Mendeley DOI 10.17632/hx4m73v2sf.2 official description ('ClassLabel: 1 = Legitimate, 0 = Phishing'; 63,678 phishing, 37,540 legitimate) verified against url_features_extracted1.csv value counts {0.0: 63678, 1.0: 37540, NaN: 1}.",
+      "verified_against_file": true,
+      "notes": "Inverted relative to WebKnit convention. Explains published 101,219 vs 101,218 discrepancy: row index 65118 has ClassLabel = NaN and remains explicitly unmapped."
+    },
+    "mendeley_url_phish_v2": {
+      "dataset_id": "mendeley_url_phish_v2",
+      "source_file": "data/raw/mendeley_url_phish_v2/Dataset.csv",
+      "label_column": "label",
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "fixed_label": null,
+      "documentation_basis": "Mendeley DOI 10.17632/65z9twcx3r.2 official description ('0 = benign, 1 = phishing'; 100,000 benign, 16,600 phishing) verified against Dataset.csv {0: 100000, 1: 16600}.",
+      "verified_against_file": true,
+      "notes": "Matches WebKnit convention directly (raw 0 -> std 0, raw 1 -> std 1)."
+    },
+    "mendeley_philegit_100k": {
+      "dataset_id": "mendeley_philegit_100k",
+      "source_file": "data/raw/mendeley_philegit_100k/extracted/PhiLegit-100K.csv",
+      "label_column": "label_legit_1_phish_0",
+      "mapping": {
+        "1": 0,
+        "0": 1
+      },
+      "fixed_label": null,
+      "documentation_basis": "Extracted README_PhiLegit-100K.md ('label_legit_1_phish_0 (1 = legitimate, 0 = phishing)') verified against PhiLegit-100K.csv {0: 50000, 1: 50000} and source_dataset cross-tabulation.",
+      "verified_against_file": true,
+      "notes": "Inverted relative to WebKnit convention; derived from PhiUSIIL and LegitPhish."
+    },
+    "mendeley_phishing_2024_combined": {
+      "dataset_id": "mendeley_phishing_2024_combined",
+      "source_file": "data/raw/mendeley_phishing_2024/URL dataset.csv",
+      "label_column": "type",
+      "mapping": {
+        "legitimate": 0,
+        "phishing": 1
+      },
+      "fixed_label": null,
+      "documentation_basis": "Mendeley DOI 10.17632/vfszbj9b36.1 official description ('legitimate' = 345,738; 'phishing' = 104,438) verified against 'URL dataset.csv' {'legitimate': 345738, 'phishing': 104438}.",
+      "verified_against_file": true,
+      "notes": "String target labels mapped case-insensitively with original string preserved."
+    },
+    "mendeley_phishing_2024_phishing_only": {
+      "dataset_id": "mendeley_phishing_2024_phishing_only",
+      "source_file": "data/raw/mendeley_phishing_2024/Phishing URLs.csv",
+      "label_column": "Type",
+      "mapping": {
+        "Phishing": 1
+      },
+      "fixed_label": 1,
+      "documentation_basis": "Mendeley DOI 10.17632/vfszbj9b36.1 official description ('exclusively contains 54,807 URLs identified as phishing') verified against 'Phishing URLs.csv' {'Phishing': 54807}.",
+      "verified_against_file": true,
+      "notes": "Phishing-only companion file under the same DOI as 'URL dataset.csv'."
+    },
+    "mendeley_phishing_2026": {
+      "dataset_id": "mendeley_phishing_2026",
+      "source_file": "data/raw/mendeley_phishing_2026/dataset2.csv",
+      "label_column": "Label",
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "fixed_label": null,
+      "documentation_basis": "Mendeley DOI 10.17632/3jddhy2f6s.1 official description (94,919 legitimate, 54,807 phishing) verified against dataset2.csv {0: 94919, 1: 54807} and manual inspection of inert URL strings per class.",
+      "verified_against_file": true,
+      "notes": "Matches WebKnit convention directly (raw 0 -> std 0, raw 1 -> std 1)."
+    },
+    "uci_327_historical": {
+      "dataset_id": "uci_327_historical",
+      "source_file": "data/raw/uci_327_historical/extracted/Training Dataset.arff",
+      "label_column": "Result",
+      "mapping": {
+        "1": 0,
+        "-1": 1
+      },
+      "fixed_label": null,
+      "documentation_basis": "UCI ML Repository Dataset 327 + extracted 'Phishing Websites Features.docx' rule encoding (+1 = Legitimate, -1 = Phishing) verified against 'Training Dataset.arff' {1: 6157, -1: 4898} and SSLfinal_State/URL_of_Anchor means.",
+      "verified_against_file": true,
+      "notes": "Historical EDA dataset only (no raw URL column); never merged into URL-only corpus."
+    }
+  }
+}

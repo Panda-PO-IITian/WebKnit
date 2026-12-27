@@ -1,0 +1,475 @@
+{
+  "schema_version": "1.0",
+  "registry_name": "WebKnit Shared-Hosting & Multi-Tenant Providers Registry",
+  "registry_version": "1.0.0",
+  "last_updated": "2026-11-20",
+  "psl_separation_note": "This multi-tenant suffix registry operates strictly inside Block 5 domain intelligence and does NOT modify Block 2's offline ICANN-only Public Suffix List configuration (include_psl_private_domains=False in ml/data/domain_extraction.py), preserving Block 3/4 ML splits.",
+  "providers": [
+    {
+      "provider_id": "github_pages",
+      "provider_name": "GitHub Pages",
+      "official_platform_domain": "github.com",
+      "official_root_hostnames": [
+        "github.com",
+        "www.github.com"
+      ],
+      "hosted_suffixes": [
+        "github.io"
+      ],
+      "hosted_regex_patterns": [],
+      "root_also_hosts_tenants": false,
+      "official_documentation_url": "https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages",
+      "official_documentation_title": "GitHub Docs — About GitHub Pages",
+      "hosting_type": "static_site_hosting",
+      "tenant_identification_method": "label_immediately_left_of_suffix",
+      "registrable_tenant_boundary": "<account>.github.io",
+      "user_controlled_content": true,
+      "trust_handling_policy": "Provider platform (github.com) is verified GitHub corporate infrastructure, but every <account>.github.io tenant hosts arbitrary user-controlled static sites and must never inherit GitHub brand trust.",
+      "verified_at": "2026-11-20",
+      "last_reviewed_at": "2026-11-20"
+    },
+    {
+      "provider_id": "gitlab_pages",
+      "provider_name": "GitLab Pages",
+      "official_platform_domain": "gitlab.com",
+      "official_root_hostnames": [
+        "gitlab.com",
+        "www.gitlab.com"
+      ],
+      "hosted_suffixes": [
+        "gitlab.io"
+      ],
+      "hosted_regex_patterns": [],
+      "root_also_hosts_tenants": false,
+      "official_documentation_url": "https://docs.gitlab.com/ee/user/project/pages/",
+      "official_documentation_title": "GitLab Docs — GitLab Pages",
+      "hosting_type": "static_site_hosting",
+      "tenant_identification_method": "label_immediately_left_of_suffix",
+      "registrable_tenant_boundary": "<namespace>.gitlab.io",
+      "user_controlled_content": true,
+      "trust_handling_policy": "Each <namespace>.gitlab.io hostname serves user-controlled static pages; never equate tenant pages with GitLab official identity.",
+      "verified_at": "2026-11-20",
+      "last_reviewed_at": "2026-11-20"
+    },
+    {
+      "provider_id": "blogger",
+      "provider_name": "Blogger (Blogspot)",
+      "official_platform_domain": "blogger.com",
+      "official_root_hostnames": [
+        "blogger.com",
+        "www.blogger.com"
+      ],
+      "hosted_suffixes": [
+        "blogspot.com"
+      ],
+      "hosted_regex_patterns": [],
+      "root_also_hosts_tenants": false,
+      "official_documentation_url": "https://support.google.com/blogger/answer/1233387",
+      "official_documentation_title": "Google Blogger Help — Custom & Default Blogspot Domains",
+      "hosting_type": "blogging_cms",
+      "tenant_identification_method": "label_immediately_left_of_suffix",
+      "registrable_tenant_boundary": "<blog>.blogspot.com",
+      "user_controlled_content": true,
+      "trust_handling_policy": "Blogger is operated by Google, but *.blogspot.com subdomains are user-created blogs frequently abused for credential phishing; treat tenant content as untrusted user-controlled.",
+      "verified_at": "2026-11-20",
+      "last_reviewed_at": "2026-11-20"
+    },
+    {
+      "provider_id": "wordpress_com",
+      "provider_name": "WordPress.com",
+      "official_platform_domain": "wordpress.com",
+      "official_root_hostnames": [
+        "wordpress.com",
+        "www.wordpress.com"
+      ],
+      "hosted_suffixes": [
+        "wordpress.com"
+      ],
+      "hosted_regex_patterns": [],
+      "root_also_hosts_tenants": true,
+      "official_documentation_url": "https://wordpress.com/support/domains/",
+      "official_documentation_title": "WordPress.com Support — Domains & Free Site Addresses",
+      "hosting_type": "blogging_cms",
+      "tenant_identification_method": "non_www_subdomain_left_of_suffix",
+      "registrable_tenant_boundary": "<site>.wordpress.com",
+      "user_controlled_content": true,
+      "trust_handling_policy": "wordpress.com and www.wordpress.com are official provider roots, whereas <site>.wordpress.com subdomains host independent user-controlled websites.",
+      "verified_at": "2026-11-20",
+      "last_reviewed_at": "2026-11-20"
+    },
+    {
+      "provider_id": "cloudflare_pages",
+      "provider_name": "Cloudflare Pages",
+      "official_platform_domain": "cloudflare.com",
+      "official_root_hostnames": [
+        "cloudflare.com",
+        "pages.cloudflare.com",
+        "www.cloudflare.com"
+      ],
+      "hosted_suffixes": [
+        "pages.dev"
+      ],
+      "hosted_regex_patterns": [],
+      "root_also_hosts_tenants": false,
+      "official_documentation_url": "https://developers.cloudflare.com/pages/configuration/custom-domains/",
+      "official_documentation_title": "Cloudflare Developers — Cloudflare Pages Default pages.dev Domains",
+      "hosting_type": "static_site_hosting",
+      "tenant_identification_method": "label_immediately_left_of_suffix",
+      "registrable_tenant_boundary": "<project>.pages.dev",
+      "user_controlled_content": true,
+      "trust_handling_policy": "Cloudflare Pages deploys arbitrary user-controlled static/full-stack apps on *.pages.dev; never trust a tenant page due to Cloudflare infrastructure.",
+      "verified_at": "2026-11-20",
+      "last_reviewed_at": "2026-11-20"
+    },
+    {
+      "provider_id": "cloudflare_workers",
+      "provider_name": "Cloudflare Workers",
+      "official_platform_domain": "cloudflare.com",
+      "official_root_hostnames": [
+        "cloudflare.com",
+        "workers.cloudflare.com",
+        "www.cloudflare.com"
+      ],
+      "hosted_suffixes": [
+        "workers.dev"
+      ],
+      "hosted_regex_patterns": [],
+      "root_also_hosts_tenants": false,
+      "official_documentation_url": "https://developers.cloudflare.com/workers/configuration/routing/workers-dev/",
+      "official_documentation_title": "Cloudflare Developers — workers.dev Subdomain Routing",
+      "hosting_type": "serverless_compute",
+      "tenant_identification_method": "label_immediately_left_of_suffix",
+      "registrable_tenant_boundary": "<worker>.<subdomain>.workers.dev",
+      "user_controlled_content": true,
+      "trust_handling_policy": "Cloudflare Workers *.workers.dev endpoints run arbitrary developer-deployed serverless code and must be treated as user-controlled tenant endpoints.",
+      "verified_at": "2026-11-20",
+      "last_reviewed_at": "2026-11-20"
+    },
+    {
+      "provider_id": "firebase_hosting",
+      "provider_name": "Firebase Hosting",
+      "official_platform_domain": "firebase.google.com",
+      "official_root_hostnames": [
+        "firebase.google.com"
+      ],
+      "hosted_suffixes": [
+        "web.app",
+        "firebaseapp.com"
+      ],
+      "hosted_regex_patterns": [],
+      "root_also_hosts_tenants": false,
+      "official_documentation_url": "https://firebase.google.com/docs/hosting",
+      "official_documentation_title": "Firebase Documentation — Default Hosting Domains (web.app & firebaseapp.com)",
+      "hosting_type": "static_site_hosting",
+      "tenant_identification_method": "label_immediately_left_of_suffix",
+      "registrable_tenant_boundary": "<project>.web.app / <project>.firebaseapp.com",
+      "user_controlled_content": true,
+      "trust_handling_policy": "Although operated on Google infrastructure, *.web.app and *.firebaseapp.com host independent user-controlled web applications and must never inherit Google trust.",
+      "verified_at": "2026-11-20",
+      "last_reviewed_at": "2026-11-20"
+    },
+    {
+      "provider_id": "google_app_engine",
+      "provider_name": "Google App Engine",
+      "official_platform_domain": "cloud.google.com",
+      "official_root_hostnames": [
+        "cloud.google.com"
+      ],
+      "hosted_suffixes": [
+        "appspot.com"
+      ],
+      "hosted_regex_patterns": [],
+      "root_also_hosts_tenants": false,
+      "official_documentation_url": "https://cloud.google.com/appengine/docs/standard/how-requests-are-routed",
+      "official_documentation_title": "Google Cloud Docs — App Engine Default appspot.com Routing",
+      "hosting_type": "paas_app_hosting",
+      "tenant_identification_method": "label_immediately_left_of_suffix",
+      "registrable_tenant_boundary": "<project>.appspot.com",
+      "user_controlled_content": true,
+      "trust_handling_policy": "*.appspot.com serves customer-deployed Google App Engine workloads and must be classified as user-controlled tenant hosting rather than official Google content.",
+      "verified_at": "2026-11-20",
+      "last_reviewed_at": "2026-11-20"
+    },
+    {
+      "provider_id": "vercel",
+      "provider_name": "Vercel",
+      "official_platform_domain": "vercel.com",
+      "official_root_hostnames": [
+        "vercel.com",
+        "www.vercel.com"
+      ],
+      "hosted_suffixes": [
+        "vercel.app"
+      ],
+      "hosted_regex_patterns": [],
+      "root_also_hosts_tenants": false,
+      "official_documentation_url": "https://vercel.com/docs/projects/domains/working-with-domains",
+      "official_documentation_title": "Vercel Documentation — Default vercel.app Production & Preview Domains",
+      "hosting_type": "paas_app_hosting",
+      "tenant_identification_method": "label_immediately_left_of_suffix",
+      "registrable_tenant_boundary": "<project>.vercel.app",
+      "user_controlled_content": true,
+      "trust_handling_policy": "vercel.com is the official Vercel provider root, whereas *.vercel.app hosts arbitrary user-deployed frontend/serverless projects.",
+      "verified_at": "2026-11-20",
+      "last_reviewed_at": "2026-11-20"
+    },
+    {
+      "provider_id": "netlify",
+      "provider_name": "Netlify",
+      "official_platform_domain": "netlify.com",
+      "official_root_hostnames": [
+        "netlify.com",
+        "www.netlify.com"
+      ],
+      "hosted_suffixes": [
+        "netlify.app"
+      ],
+      "hosted_regex_patterns": [],
+      "root_also_hosts_tenants": false,
+      "official_documentation_url": "https://docs.netlify.com/domains-https/custom-domains/",
+      "official_documentation_title": "Netlify Docs — Default netlify.app Subdomains",
+      "hosting_type": "static_site_hosting",
+      "tenant_identification_method": "label_immediately_left_of_suffix",
+      "registrable_tenant_boundary": "<site>.netlify.app",
+      "user_controlled_content": true,
+      "trust_handling_policy": "netlify.com is the official Netlify provider domain, while *.netlify.app hosts independent user-controlled deployments.",
+      "verified_at": "2026-11-20",
+      "last_reviewed_at": "2026-11-20"
+    },
+    {
+      "provider_id": "replit",
+      "provider_name": "Replit",
+      "official_platform_domain": "replit.com",
+      "official_root_hostnames": [
+        "replit.com",
+        "www.replit.com"
+      ],
+      "hosted_suffixes": [
+        "replit.app",
+        "repl.co"
+      ],
+      "hosted_regex_patterns": [],
+      "root_also_hosts_tenants": false,
+      "official_documentation_url": "https://docs.replit.com/cloud-services/deployments/custom-domains",
+      "official_documentation_title": "Replit Docs — Default replit.app Deployment Domains",
+      "hosting_type": "paas_app_hosting",
+      "tenant_identification_method": "label_immediately_left_of_suffix",
+      "registrable_tenant_boundary": "<app>.replit.app / <repl>.repl.co",
+      "user_controlled_content": true,
+      "trust_handling_policy": "replit.com is Replit's official platform root, while *.replit.app and legacy *.repl.co serve user-controlled web apps.",
+      "verified_at": "2026-11-20",
+      "last_reviewed_at": "2026-11-20"
+    },
+    {
+      "provider_id": "railway",
+      "provider_name": "Railway",
+      "official_platform_domain": "railway.com",
+      "official_root_hostnames": [
+        "railway.app",
+        "railway.com",
+        "www.railway.com"
+      ],
+      "hosted_suffixes": [
+        "up.railway.app",
+        "railway.app"
+      ],
+      "hosted_regex_patterns": [],
+      "root_also_hosts_tenants": false,
+      "official_documentation_url": "https://docs.railway.com/guides/public-networking",
+      "official_documentation_title": "Railway Docs — Public Networking & Railway-Provided Domains",
+      "hosting_type": "paas_app_hosting",
+      "tenant_identification_method": "label_immediately_left_of_suffix",
+      "registrable_tenant_boundary": "<service>.up.railway.app",
+      "user_controlled_content": true,
+      "trust_handling_policy": "railway.com is Railway's official platform domain; *.up.railway.app exposes arbitrary user-deployed services.",
+      "verified_at": "2026-11-20",
+      "last_reviewed_at": "2026-11-20"
+    },
+    {
+      "provider_id": "render",
+      "provider_name": "Render",
+      "official_platform_domain": "render.com",
+      "official_root_hostnames": [
+        "render.com",
+        "www.render.com"
+      ],
+      "hosted_suffixes": [
+        "onrender.com"
+      ],
+      "hosted_regex_patterns": [],
+      "root_also_hosts_tenants": false,
+      "official_documentation_url": "https://docs.render.com/custom-domains",
+      "official_documentation_title": "Render Docs — Default onrender.com Service Domains",
+      "hosting_type": "paas_app_hosting",
+      "tenant_identification_method": "label_immediately_left_of_suffix",
+      "registrable_tenant_boundary": "<service>.onrender.com",
+      "user_controlled_content": true,
+      "trust_handling_policy": "render.com is Render's official provider domain, while *.onrender.com hosts independent user-controlled services.",
+      "verified_at": "2026-11-20",
+      "last_reviewed_at": "2026-11-20"
+    },
+    {
+      "provider_id": "heroku",
+      "provider_name": "Heroku",
+      "official_platform_domain": "heroku.com",
+      "official_root_hostnames": [
+        "heroku.com",
+        "www.heroku.com"
+      ],
+      "hosted_suffixes": [
+        "herokuapp.com"
+      ],
+      "hosted_regex_patterns": [],
+      "root_also_hosts_tenants": false,
+      "official_documentation_url": "https://devcenter.heroku.com/articles/custom-domains",
+      "official_documentation_title": "Heroku Dev Center — Default herokuapp.com App Domains",
+      "hosting_type": "paas_app_hosting",
+      "tenant_identification_method": "label_immediately_left_of_suffix",
+      "registrable_tenant_boundary": "<app>.herokuapp.com",
+      "user_controlled_content": true,
+      "trust_handling_policy": "heroku.com is Heroku's official platform domain; *.herokuapp.com hosts third-party customer applications.",
+      "verified_at": "2026-11-20",
+      "last_reviewed_at": "2026-11-20"
+    },
+    {
+      "provider_id": "aws_hosting",
+      "provider_name": "Amazon Web Services (S3 & Elastic Beanstalk)",
+      "official_platform_domain": "aws.amazon.com",
+      "official_root_hostnames": [
+        "aws.amazon.com"
+      ],
+      "hosted_suffixes": [
+        "s3.amazonaws.com",
+        "elasticbeanstalk.com"
+      ],
+      "hosted_regex_patterns": [
+        "^(?P<tenant>[a-z0-9][a-z0-9.-]*)\\.s3[.-][a-z0-9-]+\\.amazonaws\\.com$",
+        "^(?P<tenant>[a-z0-9][a-z0-9.-]*)\\.s3-website[.-][a-z0-9-]+\\.amazonaws\\.com$"
+      ],
+      "root_also_hosts_tenants": false,
+      "official_documentation_url": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/VirtualHosting.html",
+      "official_documentation_title": "AWS Documentation — Amazon S3 Virtual Hosting & Elastic Beanstalk Default Domains",
+      "hosting_type": "cloud_object_storage",
+      "tenant_identification_method": "bucket_or_environment_label_before_aws_endpoint",
+      "registrable_tenant_boundary": "<bucket>.s3[.region].amazonaws.com / <env>.<region>.elasticbeanstalk.com",
+      "user_controlled_content": true,
+      "trust_handling_policy": "aws.amazon.com is official Amazon Web Services infrastructure, while customer S3 buckets (*.s3.amazonaws.com, *.s3.<region>.amazonaws.com) and Elastic Beanstalk environments (*.elasticbeanstalk.com) host arbitrary user-controlled files and applications.",
+      "verified_at": "2026-11-20",
+      "last_reviewed_at": "2026-11-20"
+    },
+    {
+      "provider_id": "aws_cloudfront",
+      "provider_name": "Amazon CloudFront",
+      "official_platform_domain": "aws.amazon.com",
+      "official_root_hostnames": [
+        "aws.amazon.com"
+      ],
+      "hosted_suffixes": [
+        "cloudfront.net"
+      ],
+      "hosted_regex_patterns": [],
+      "root_also_hosts_tenants": false,
+      "official_documentation_url": "https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/distribution-web-values-specify.html",
+      "official_documentation_title": "AWS Documentation — Amazon CloudFront Distribution Domain Names",
+      "hosting_type": "cdn_edge_distribution",
+      "tenant_identification_method": "label_immediately_left_of_suffix",
+      "registrable_tenant_boundary": "<distribution-id>.cloudfront.net",
+      "user_controlled_content": true,
+      "trust_handling_policy": "*.cloudfront.net serves arbitrary AWS customer CDN distributions; never equate CloudFront edge hosting with Amazon corporate endorsement.",
+      "verified_at": "2026-11-20",
+      "last_reviewed_at": "2026-11-20"
+    },
+    {
+      "provider_id": "azure_app_service",
+      "provider_name": "Microsoft Azure App Service",
+      "official_platform_domain": "azure.microsoft.com",
+      "official_root_hostnames": [
+        "azure.microsoft.com"
+      ],
+      "hosted_suffixes": [
+        "azurewebsites.net"
+      ],
+      "hosted_regex_patterns": [],
+      "root_also_hosts_tenants": false,
+      "official_documentation_url": "https://learn.microsoft.com/en-us/azure/app-service/app-service-web-tutorial-custom-domain",
+      "official_documentation_title": "Microsoft Learn — Azure App Service Default azurewebsites.net Hostname",
+      "hosting_type": "paas_app_hosting",
+      "tenant_identification_method": "label_immediately_left_of_suffix",
+      "registrable_tenant_boundary": "<app>.azurewebsites.net",
+      "user_controlled_content": true,
+      "trust_handling_policy": "azure.microsoft.com is Microsoft's official Azure portal, while *.azurewebsites.net hosts independent third-party customer web applications and must never inherit Microsoft brand trust.",
+      "verified_at": "2026-11-20",
+      "last_reviewed_at": "2026-11-20"
+    },
+    {
+      "provider_id": "wix",
+      "provider_name": "Wix",
+      "official_platform_domain": "wix.com",
+      "official_root_hostnames": [
+        "wix.com",
+        "www.wix.com"
+      ],
+      "hosted_suffixes": [
+        "wixsite.com"
+      ],
+      "hosted_regex_patterns": [],
+      "root_also_hosts_tenants": false,
+      "official_documentation_url": "https://support.wix.com/en/article/understanding-your-free-wix-url",
+      "official_documentation_title": "Wix Help Center — Understanding Your Free wixsite.com URL",
+      "hosting_type": "website_builder",
+      "tenant_identification_method": "label_immediately_left_of_suffix",
+      "registrable_tenant_boundary": "<account>.wixsite.com",
+      "user_controlled_content": true,
+      "trust_handling_policy": "wix.com is Wix's official platform root; *.wixsite.com hosts free user-built websites whose content is fully user-controlled.",
+      "verified_at": "2026-11-20",
+      "last_reviewed_at": "2026-11-20"
+    },
+    {
+      "provider_id": "weebly",
+      "provider_name": "Weebly (Square)",
+      "official_platform_domain": "weebly.com",
+      "official_root_hostnames": [
+        "weebly.com",
+        "www.weebly.com"
+      ],
+      "hosted_suffixes": [
+        "weeblysite.com",
+        "weebly.com"
+      ],
+      "hosted_regex_patterns": [],
+      "root_also_hosts_tenants": true,
+      "official_documentation_url": "https://www.weebly.com/app/help/us/en/topics/connect-a-domain",
+      "official_documentation_title": "Weebly / Square Help Center — Free Subdomains & Custom Domains",
+      "hosting_type": "website_builder",
+      "tenant_identification_method": "non_www_subdomain_left_of_suffix",
+      "registrable_tenant_boundary": "<site>.weebly.com / <site>.weeblysite.com",
+      "user_controlled_content": true,
+      "trust_handling_policy": "weebly.com and www.weebly.com are official provider roots, whereas <site>.weebly.com and <site>.weeblysite.com host independent user-built websites.",
+      "verified_at": "2026-11-20",
+      "last_reviewed_at": "2026-11-20"
+    },
+    {
+      "provider_id": "shopify",
+      "provider_name": "Shopify",
+      "official_platform_domain": "shopify.com",
+      "official_root_hostnames": [
+        "shopify.com",
+        "www.shopify.com"
+      ],
+      "hosted_suffixes": [
+        "myshopify.com"
+      ],
+      "hosted_regex_patterns": [],
+      "root_also_hosts_tenants": false,
+      "official_documentation_url": "https://help.shopify.com/en/manual/domains/managing-domains/change-myshopify-domain",
+      "official_documentation_title": "Shopify Help Center — Default myshopify.com Store Domain",
+      "hosting_type": "ecommerce_storefront",
+      "tenant_identification_method": "label_immediately_left_of_suffix",
+      "registrable_tenant_boundary": "<store>.myshopify.com",
+      "user_controlled_content": true,
+      "trust_handling_policy": "shopify.com is Shopify's official platform domain, while <store>.myshopify.com identifies independent merchant-operated storefronts whose legitimacy varies per merchant.",
+      "verified_at": "2026-11-20",
+      "last_reviewed_at": "2026-11-20"
+    }
+  ]
+}

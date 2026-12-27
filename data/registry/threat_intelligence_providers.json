@@ -1,0 +1,81 @@
+{
+  "schema_version": "1.0",
+  "registry_name": "WebKnit External Threat-Intelligence Provider Inventory",
+  "registry_version": "1.0.0",
+  "last_verified_date": "2026-11-20",
+  "credential_policy": "API keys and Auth-Keys are NEVER stored in this file; credentials must be supplied strictly via backend-only WEBKNIT_* environment variables.",
+  "providers": [
+    {
+      "provider_id": "phishtank",
+      "provider_name": "PhishTank",
+      "purpose": "Exact-URL phishing verification lookup against community-verified phishing submissions.",
+      "threat_categories": [
+        "phishing"
+      ],
+      "api_documentation_url": "https://phishtank.org/api_info.php",
+      "terms_url": "https://phishtank.org/terms.php",
+      "faq_url": "https://phishtank.org/faq.php",
+      "enabled_by_default": false,
+      "adapter_implemented": true,
+      "authentication_requirement": "Optional backend application key (WEBKNIT_PHISHTANK_API_KEY) and mandatory descriptive User-Agent header.",
+      "commercial_usage_notes": "PhishTank states its data/API are available for commercial and non-commercial use without accuracy warranty; verify current terms before enabling in production.",
+      "rate_limit_notes": "Enforces dynamic request quotas via X-Request-Limit headers and HTTP 509 Bandwidth Limit Exceeded responses.",
+      "data_sharing_implications": "Transmits the exact submitted URL (excluding fragment) via HTTPS POST to checkurl.phishtank.com; requires explicit third_party_url_sharing_consent=true and privacy-gate approval.",
+      "verification_date": "2026-11-20"
+    },
+    {
+      "provider_id": "urlhaus",
+      "provider_name": "URLhaus (abuse.ch)",
+      "purpose": "Exact-URL lookup for active malware distribution links (distinct from phishing).",
+      "threat_categories": [
+        "malware_distribution"
+      ],
+      "api_documentation_url": "https://urlhaus.abuse.ch/api/",
+      "terms_url": "https://urlhaus.abuse.ch/api/#terms",
+      "enabled_by_default": false,
+      "adapter_implemented": true,
+      "authentication_requirement": "Mandatory backend Auth-Key header (WEBKNIT_URLHAUS_AUTH_KEY).",
+      "commercial_usage_notes": "Community API is governed by fair-use terms; commercial or for-profit usage may require enhanced access. Strictly read-only lookup only; never submits user URLs or bulk-downloads feeds.",
+      "rate_limit_notes": "Subject to abuse.ch fair-use rate limiting and HTTP 429 responses.",
+      "data_sharing_implications": "Transmits the exact submitted URL (excluding fragment) via HTTPS POST to urlhaus-api.abuse.ch/v1/url/; requires explicit third_party_url_sharing_consent=true and privacy-gate approval.",
+      "verification_date": "2026-11-20"
+    },
+    {
+      "provider_id": "google_webrisk",
+      "provider_name": "Google Cloud Web Risk (Lookup API v1)",
+      "purpose": "Commercial-eligible exact-URI threat classification across social engineering, malware, and unwanted software.",
+      "threat_categories": [
+        "social_engineering",
+        "malware",
+        "unwanted_software"
+      ],
+      "api_documentation_url": "https://docs.cloud.google.com/web-risk/docs/overview",
+      "terms_url": "https://cloud.google.com/terms",
+      "reference_note": "Uses Google Cloud Web Risk v1 uris:search rather than obsolete Safe Browsing v4 or non-commercial Safe Browsing APIs.",
+      "enabled_by_default": false,
+      "adapter_implemented": true,
+      "authentication_requirement": "Mandatory backend Google Cloud API key (WEBKNIT_GOOGLE_WEBRISK_API_KEY) with verified project billing/eligibility.",
+      "commercial_usage_notes": "Recommended by Google for commercial deployments (unlike Google Safe Browsing APIs which are non-commercial only); requires attribution and cache-expiry compliance (expireTime).",
+      "rate_limit_notes": "Subject to Google Cloud API quotas and HTTP 429 responses.",
+      "data_sharing_implications": "Transmits the submitted URI to webrisk.googleapis.com/v1/uris:search over HTTPS; requires explicit third_party_url_sharing_consent=true and privacy-gate approval.",
+      "verification_date": "2026-11-20"
+    },
+    {
+      "provider_id": "openphish",
+      "provider_name": "OpenPhish",
+      "purpose": "Phishing threat intelligence feed (NOT embedded in public WebKnit without commercial/authorized license).",
+      "threat_categories": [
+        "phishing"
+      ],
+      "api_documentation_url": "https://openphish.com/phishing_feeds.html",
+      "terms_url": "https://openphish.com/terms.html",
+      "enabled_by_default": false,
+      "adapter_implemented": false,
+      "authentication_requirement": "Commercial or explicitly authorized subscription required.",
+      "commercial_usage_notes": "Intentionally NOT enabled: OpenPhish's free Community Feed terms impose restrictions on product development, security operations, and business functions.",
+      "rate_limit_notes": "N/A — disabled by policy.",
+      "data_sharing_implications": "No user URLs are transmitted to OpenPhish.",
+      "verification_date": "2026-11-20"
+    }
+  ]
+}

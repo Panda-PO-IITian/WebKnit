@@ -1,0 +1,269 @@
+{
+  "model_name": "logistic_regression",
+  "model_version": "v1.0.0-block3",
+  "role": "experimental_comparison",
+  "training_dataset_id": "webknit_url_corpus_v1",
+  "dataset_manifest_version": "1.0",
+  "feature_schema_version": "url_features_v1",
+  "feature_names": [
+    "url_length",
+    "hostname_length",
+    "path_length",
+    "query_length",
+    "fragment_length",
+    "path_segment_count",
+    "hostname_label_count",
+    "subdomain_count",
+    "query_param_count",
+    "path_to_url_ratio",
+    "url_digit_count",
+    "hostname_digit_count",
+    "url_digit_ratio",
+    "hostname_digit_ratio",
+    "url_hyphen_count",
+    "url_dot_count",
+    "special_char_count",
+    "at_symbol_count",
+    "double_slash_in_path",
+    "percent_encoded_count",
+    "is_ip_host",
+    "is_punycode",
+    "hostname_hyphen_count",
+    "max_hostname_label_length",
+    "avg_hostname_label_length",
+    "hostname_entropy",
+    "url_entropy",
+    "has_explicit_port",
+    "public_suffix_length",
+    "registrable_domain_length",
+    "suspicious_keyword_count",
+    "suspicious_keyword_in_host",
+    "is_known_shortener",
+    "has_hex_or_long_encoded_run",
+    "subdomain_to_host_ratio",
+    "has_brand_like_subdomain_depth"
+  ],
+  "training_split_id": "webknit_url_corpus_v1_domain_grouped_seed42",
+  "training_subset_info": {
+    "subset_used": false,
+    "actual_rows_selected": 463898,
+    "full_training_rows": 463898,
+    "subset_share_of_train_pct": 100.0,
+    "domains_selected": 218763
+  },
+  "hyperparameters": {
+    "C": 0.01,
+    "class_weight": null
+  },
+  "preprocessing_steps": [
+    "FiniteFloat32Transformer (stateless float32 cast + finite guard)",
+    "StandardScaler (zero-mean unit-variance scaling fit on training partition only)"
+  ],
+  "positive_class_definition": "1 = phishing (0 = legitimate / benign)",
+  "training_date_utc": "2026-11-19T20:04:19.008243+00:00",
+  "environment": {
+    "python_version": "3.14.7",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "scikit_learn": "1.9.1",
+    "joblib": "1.6.0",
+    "tldextract": "5.4.0"
+  },
+  "random_seed": 42,
+  "selected_operating_threshold": 0.4,
+  "score_type": "probability",
+  "threshold_selection_policy": "Selected max-F1 validation threshold satisfying FPR <= 5% to balance phishing detection against legitimate-site false alarms.",
+  "fit_time_seconds": 2.5816,
+  "tuning_time_seconds": 55.114,
+  "latency": {
+    "single_url_latency_ms": 0.3356,
+    "batch_sample_size": 10000,
+    "batch_total_seconds": 0.0016,
+    "batch_latency_ms_per_1000_urls": 0.1554
+  },
+  "validation_metrics": {
+    "positive_class": 1,
+    "support_total": 134831,
+    "support_legitimate_0": 88785,
+    "support_phishing_1": 46046,
+    "predicted_phishing_1": 38940,
+    "accuracy": 0.915554,
+    "precision": 0.945044,
+    "recall": 0.799201,
+    "f1_score": 0.866025,
+    "specificity": 0.975897,
+    "false_positive_rate": 0.024103,
+    "roc_auc": 0.92996,
+    "pr_auc": 0.921428,
+    "brier_score": 0.074618,
+    "log_loss": 0.268529,
+    "score_type": "probability",
+    "confusion_matrix": {
+      "tn": 86645,
+      "fp": 2140,
+      "fn": 9246,
+      "tp": 36800,
+      "tn_pct": 64.2619,
+      "fp_pct": 1.5872,
+      "fn_pct": 6.8575,
+      "tp_pct": 27.2934
+    },
+    "false_alarms_fp": 2140,
+    "missed_phishing_fn": 9246
+  },
+  "validation_default_threshold_metrics": {
+    "positive_class": 1,
+    "support_total": 134831,
+    "support_legitimate_0": 88785,
+    "support_phishing_1": 46046,
+    "predicted_phishing_1": 36991,
+    "accuracy": 0.914582,
+    "precision": 0.966722,
+    "recall": 0.776615,
+    "f1_score": 0.861303,
+    "specificity": 0.986135,
+    "false_positive_rate": 0.013865,
+    "roc_auc": 0.92996,
+    "pr_auc": 0.921428,
+    "brier_score": 0.074618,
+    "log_loss": 0.268529,
+    "score_type": "probability",
+    "confusion_matrix": {
+      "tn": 87554,
+      "fp": 1231,
+      "fn": 10286,
+      "tp": 35760,
+      "tn_pct": 64.9361,
+      "fp_pct": 0.913,
+      "fn_pct": 7.6288,
+      "tp_pct": 26.5221
+    },
+    "false_alarms_fp": 1231,
+    "missed_phishing_fn": 10286
+  },
+  "validation_calibration": {
+    "applicable": true,
+    "brier_score": 0.074618,
+    "log_loss": 0.268529,
+    "ece_uniform_10bin": 0.041997,
+    "ece_quantile_10bin": 0.046178
+  },
+  "test_metrics": {
+    "positive_class": 1,
+    "support_total": 133478,
+    "support_legitimate_0": 87463,
+    "support_phishing_1": 46015,
+    "predicted_phishing_1": 42654,
+    "accuracy": 0.900186,
+    "precision": 0.883223,
+    "recall": 0.818711,
+    "f1_score": 0.849745,
+    "specificity": 0.94305,
+    "false_positive_rate": 0.05695,
+    "roc_auc": 0.924164,
+    "pr_auc": 0.917506,
+    "brier_score": 0.079618,
+    "log_loss": 0.291222,
+    "score_type": "probability",
+    "confusion_matrix": {
+      "tn": 82482,
+      "fp": 4981,
+      "fn": 8342,
+      "tp": 37673,
+      "tn_pct": 61.7945,
+      "fp_pct": 3.7317,
+      "fn_pct": 6.2497,
+      "tp_pct": 28.2241
+    },
+    "false_alarms_fp": 4981,
+    "missed_phishing_fn": 8342
+  },
+  "test_domain_grouped_bootstrap_ci": {
+    "method": "domain_grouped_cluster_bootstrap",
+    "n_bootstrap": 200,
+    "n_domains": 45062,
+    "confidence_level": 0.95,
+    "random_seed": 42,
+    "intervals": {
+      "accuracy": {
+        "mean": 0.899158,
+        "ci_lower": 0.858472,
+        "ci_upper": 0.924561
+      },
+      "precision": {
+        "mean": 0.879393,
+        "ci_lower": 0.752325,
+        "ci_upper": 0.953836
+      },
+      "recall": {
+        "mean": 0.808156,
+        "ci_lower": 0.746418,
+        "ci_upper": 0.863924
+      },
+      "f1_score": {
+        "mean": 0.841259,
+        "ci_lower": 0.763724,
+        "ci_upper": 0.898225
+      },
+      "specificity": {
+        "mean": 0.944157,
+        "ci_lower": 0.887816,
+        "ci_upper": 0.976719
+      },
+      "false_positive_rate": {
+        "mean": 0.055843,
+        "ci_lower": 0.023281,
+        "ci_upper": 0.112184
+      },
+      "roc_auc": {
+        "mean": 0.919982,
+        "ci_lower": 0.89174,
+        "ci_upper": 0.944086
+      },
+      "pr_auc": {
+        "mean": 0.909287,
+        "ci_lower": 0.856066,
+        "ci_upper": 0.952991
+      }
+    }
+  },
+  "external_unseen_benchmark_url_phish_v2": {
+    "positive_class": 1,
+    "support_total": 88840,
+    "support_legitimate_0": 83023,
+    "support_phishing_1": 5817,
+    "predicted_phishing_1": 25300,
+    "accuracy": 0.767774,
+    "precision": 0.207233,
+    "recall": 0.901324,
+    "f1_score": 0.336986,
+    "specificity": 0.758416,
+    "false_positive_rate": 0.241584,
+    "roc_auc": 0.88749,
+    "pr_auc": 0.593772,
+    "brier_score": 0.188397,
+    "log_loss": 0.648282,
+    "score_type": "probability",
+    "confusion_matrix": {
+      "tn": 62966,
+      "fp": 20057,
+      "fn": 574,
+      "tp": 5243,
+      "tn_pct": 70.8757,
+      "fp_pct": 22.5765,
+      "fn_pct": 0.6461,
+      "tp_pct": 5.9016
+    },
+    "false_alarms_fp": 20057,
+    "missed_phishing_fn": 574
+  },
+  "known_limitations": [
+    "Linear decision boundary in standardized feature space cannot capture complex nonlinear feature interactions.",
+    "Raw probabilities reflect training benchmark class prevalence (~34.6% phishing), not live browsing prevalence.",
+    "URL-only offline model: cannot inspect live DNS, TLS certificates, redirects, or webpage DOM."
+  ],
+  "artifact_relative_path": "artifacts/models/logistic_regression/model.joblib",
+  "artifact_size_bytes": 1899,
+  "artifact_sha256": "32f9a1c5ce723468174a7b212ca3429aba2ba3d47d8b967aada5977285491119"
+}

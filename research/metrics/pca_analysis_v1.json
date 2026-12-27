@@ -1,0 +1,1429 @@
+{
+  "schema_version": "1.0",
+  "generated_at_utc": "2026-11-20T03:50:07.946147+00:00",
+  "corpus_version": "webknit_url_corpus_v1",
+  "feature_schema_version": "url_features_v1",
+  "split_id": "webknit_url_corpus_v1_domain_grouped_seed42",
+  "random_seed": 42,
+  "primary_preprocessing_mode": "distribution_aware",
+  "feature_treatment_table": [
+    {
+      "feature": "url_length",
+      "group": "A_structure",
+      "feature_type": "skewed_nonnegative_count_or_length",
+      "experiment_a_standard": "StandardScaler",
+      "experiment_b_robust": "RobustScaler (median/IQR)",
+      "experiment_c_distribution_aware": "log1p -> StandardScaler"
+    },
+    {
+      "feature": "hostname_length",
+      "group": "A_structure",
+      "feature_type": "skewed_nonnegative_count_or_length",
+      "experiment_a_standard": "StandardScaler",
+      "experiment_b_robust": "RobustScaler (median/IQR)",
+      "experiment_c_distribution_aware": "log1p -> StandardScaler"
+    },
+    {
+      "feature": "path_length",
+      "group": "A_structure",
+      "feature_type": "skewed_nonnegative_count_or_length",
+      "experiment_a_standard": "StandardScaler",
+      "experiment_b_robust": "RobustScaler (median/IQR)",
+      "experiment_c_distribution_aware": "log1p -> StandardScaler"
+    },
+    {
+      "feature": "query_length",
+      "group": "A_structure",
+      "feature_type": "skewed_nonnegative_count_or_length",
+      "experiment_a_standard": "StandardScaler",
+      "experiment_b_robust": "RobustScaler (median/IQR)",
+      "experiment_c_distribution_aware": "log1p -> StandardScaler"
+    },
+    {
+      "feature": "fragment_length",
+      "group": "A_structure",
+      "feature_type": "skewed_nonnegative_count_or_length",
+      "experiment_a_standard": "StandardScaler",
+      "experiment_b_robust": "RobustScaler (median/IQR)",
+      "experiment_c_distribution_aware": "log1p -> StandardScaler"
+    },
+    {
+      "feature": "path_segment_count",
+      "group": "A_structure",
+      "feature_type": "skewed_nonnegative_count_or_length",
+      "experiment_a_standard": "StandardScaler",
+      "experiment_b_robust": "RobustScaler (median/IQR)",
+      "experiment_c_distribution_aware": "log1p -> StandardScaler"
+    },
+    {
+      "feature": "hostname_label_count",
+      "group": "A_structure",
+      "feature_type": "low_skew_structural_measure",
+      "experiment_a_standard": "StandardScaler",
+      "experiment_b_robust": "RobustScaler (median/IQR)",
+      "experiment_c_distribution_aware": "StandardScaler only (low skew; linear scale preserved)"
+    },
+    {
+      "feature": "subdomain_count",
+      "group": "A_structure",
+      "feature_type": "low_skew_structural_measure",
+      "experiment_a_standard": "StandardScaler",
+      "experiment_b_robust": "RobustScaler (median/IQR)",
+      "experiment_c_distribution_aware": "StandardScaler only (low skew; linear scale preserved)"
+    },
+    {
+      "feature": "query_param_count",
+      "group": "A_structure",
+      "feature_type": "skewed_nonnegative_count_or_length",
+      "experiment_a_standard": "StandardScaler",
+      "experiment_b_robust": "RobustScaler (median/IQR)",
+      "experiment_c_distribution_aware": "log1p -> StandardScaler"
+    },
+    {
+      "feature": "path_to_url_ratio",
+      "group": "A_structure",
+      "feature_type": "bounded_ratio",
+      "experiment_a_standard": "StandardScaler",
+      "experiment_b_robust": "RobustScaler (median/IQR)",
+      "experiment_c_distribution_aware": "StandardScaler only (ratio untouched by log1p)"
+    },
+    {
+      "feature": "url_digit_count",
+      "group": "B_characters",
+      "feature_type": "skewed_nonnegative_count_or_length",
+      "experiment_a_standard": "StandardScaler",
+      "experiment_b_robust": "RobustScaler (median/IQR)",
+      "experiment_c_distribution_aware": "log1p -> StandardScaler"
+    },
+    {
+      "feature": "hostname_digit_count",
+      "group": "B_characters",
+      "feature_type": "skewed_nonnegative_count_or_length",
+      "experiment_a_standard": "StandardScaler",
+      "experiment_b_robust": "RobustScaler (median/IQR)",
+      "experiment_c_distribution_aware": "log1p -> StandardScaler"
+    },
+    {
+      "feature": "url_digit_ratio",
+      "group": "B_characters",
+      "feature_type": "bounded_ratio",
+      "experiment_a_standard": "StandardScaler",
+      "experiment_b_robust": "RobustScaler (median/IQR)",
+      "experiment_c_distribution_aware": "StandardScaler only (ratio untouched by log1p)"
+    },
+    {
+      "feature": "hostname_digit_ratio",
+      "group": "B_characters",
+      "feature_type": "bounded_ratio",
+      "experiment_a_standard": "StandardScaler",
+      "experiment_b_robust": "RobustScaler (median/IQR)",
+      "experiment_c_distribution_aware": "StandardScaler only (ratio untouched by log1p)"
+    },
+    {
+      "feature": "url_hyphen_count",
+      "group": "B_characters",
+      "feature_type": "skewed_nonnegative_count_or_length",
+      "experiment_a_standard": "StandardScaler",
+      "experiment_b_robust": "RobustScaler (median/IQR)",
+      "experiment_c_distribution_aware": "log1p -> StandardScaler"
+    },
+    {
+      "feature": "url_dot_count",
+      "group": "B_characters",
+      "feature_type": "skewed_nonnegative_count_or_length",
+      "experiment_a_standard": "StandardScaler",
+      "experiment_b_robust": "RobustScaler (median/IQR)",
+      "experiment_c_distribution_aware": "log1p -> StandardScaler"
+    },
+    {
+      "feature": "special_char_count",
+      "group": "B_characters",
+      "feature_type": "skewed_nonnegative_count_or_length",
+      "experiment_a_standard": "StandardScaler",
+      "experiment_b_robust": "RobustScaler (median/IQR)",
+      "experiment_c_distribution_aware": "log1p -> StandardScaler"
+    },
+    {
+      "feature": "at_symbol_count",
+      "group": "B_characters",
+      "feature_type": "skewed_nonnegative_count_or_length",
+      "experiment_a_standard": "StandardScaler",
+      "experiment_b_robust": "RobustScaler (median/IQR)",
+      "experiment_c_distribution_aware": "log1p -> StandardScaler"
+    },
+    {
+      "feature": "double_slash_in_path",
+      "group": "B_characters",
+      "feature_type": "binary_indicator",
+      "experiment_a_standard": "StandardScaler",
+      "experiment_b_robust": "RobustScaler (median/IQR)",
+      "experiment_c_distribution_aware": "StandardScaler only (binary untouched by log1p)"
+    },
+    {
+      "feature": "percent_encoded_count",
+      "group": "B_characters",
+      "feature_type": "skewed_nonnegative_count_or_length",
+      "experiment_a_standard": "StandardScaler",
+      "experiment_b_robust": "RobustScaler (median/IQR)",
+      "experiment_c_distribution_aware": "log1p -> StandardScaler"
+    },
+    {
+      "feature": "is_ip_host",
+      "group": "C_hostname_domain",
+      "feature_type": "binary_indicator",
+      "experiment_a_standard": "StandardScaler",
+      "experiment_b_robust": "RobustScaler (median/IQR)",
+      "experiment_c_distribution_aware": "StandardScaler only (binary untouched by log1p)"
+    },
+    {
+      "feature": "is_punycode",
+      "group": "C_hostname_domain",
+      "feature_type": "binary_indicator",
+      "experiment_a_standard": "StandardScaler",
+      "experiment_b_robust": "RobustScaler (median/IQR)",
+      "experiment_c_distribution_aware": "StandardScaler only (binary untouched by log1p)"
+    },
+    {
+      "feature": "hostname_hyphen_count",
+      "group": "C_hostname_domain",
+      "feature_type": "skewed_nonnegative_count_or_length",
+      "experiment_a_standard": "StandardScaler",
+      "experiment_b_robust": "RobustScaler (median/IQR)",
+      "experiment_c_distribution_aware": "log1p -> StandardScaler"
+    },
+    {
+      "feature": "max_hostname_label_length",
+      "group": "C_hostname_domain",
+      "feature_type": "skewed_nonnegative_count_or_length",
+      "experiment_a_standard": "StandardScaler",
+      "experiment_b_robust": "RobustScaler (median/IQR)",
+      "experiment_c_distribution_aware": "log1p -> StandardScaler"
+    },
+    {
+      "feature": "avg_hostname_label_length",
+      "group": "C_hostname_domain",
+      "feature_type": "low_skew_structural_measure",
+      "experiment_a_standard": "StandardScaler",
+      "experiment_b_robust": "RobustScaler (median/IQR)",
+      "experiment_c_distribution_aware": "StandardScaler only (low skew; linear scale preserved)"
+    },
+    {
+      "feature": "hostname_entropy",
+      "group": "C_hostname_domain",
+      "feature_type": "shannon_entropy",
+      "experiment_a_standard": "StandardScaler",
+      "experiment_b_robust": "RobustScaler (median/IQR)",
+      "experiment_c_distribution_aware": "StandardScaler only (entropy untouched by log1p)"
+    },
+    {
+      "feature": "url_entropy",
+      "group": "C_hostname_domain",
+      "feature_type": "shannon_entropy",
+      "experiment_a_standard": "StandardScaler",
+      "experiment_b_robust": "RobustScaler (median/IQR)",
+      "experiment_c_distribution_aware": "StandardScaler only (entropy untouched by log1p)"
+    },
+    {
+      "feature": "has_explicit_port",
+      "group": "C_hostname_domain",
+      "feature_type": "binary_indicator",
+      "experiment_a_standard": "StandardScaler",
+      "experiment_b_robust": "RobustScaler (median/IQR)",
+      "experiment_c_distribution_aware": "StandardScaler only (binary untouched by log1p)"
+    },
+    {
+      "feature": "public_suffix_length",
+      "group": "C_hostname_domain",
+      "feature_type": "low_skew_structural_measure",
+      "experiment_a_standard": "StandardScaler",
+      "experiment_b_robust": "RobustScaler (median/IQR)",
+      "experiment_c_distribution_aware": "StandardScaler only (low skew; linear scale preserved)"
+    },
+    {
+      "feature": "registrable_domain_length",
+      "group": "C_hostname_domain",
+      "feature_type": "low_skew_structural_measure",
+      "experiment_a_standard": "StandardScaler",
+      "experiment_b_robust": "RobustScaler (median/IQR)",
+      "experiment_c_distribution_aware": "StandardScaler only (low skew; linear scale preserved)"
+    },
+    {
+      "feature": "suspicious_keyword_count",
+      "group": "D_url_patterns",
+      "feature_type": "skewed_nonnegative_count_or_length",
+      "experiment_a_standard": "StandardScaler",
+      "experiment_b_robust": "RobustScaler (median/IQR)",
+      "experiment_c_distribution_aware": "log1p -> StandardScaler"
+    },
+    {
+      "feature": "suspicious_keyword_in_host",
+      "group": "D_url_patterns",
+      "feature_type": "skewed_nonnegative_count_or_length",
+      "experiment_a_standard": "StandardScaler",
+      "experiment_b_robust": "RobustScaler (median/IQR)",
+      "experiment_c_distribution_aware": "log1p -> StandardScaler"
+    },
+    {
+      "feature": "is_known_shortener",
+      "group": "D_url_patterns",
+      "feature_type": "binary_indicator",
+      "experiment_a_standard": "StandardScaler",
+      "experiment_b_robust": "RobustScaler (median/IQR)",
+      "experiment_c_distribution_aware": "StandardScaler only (binary untouched by log1p)"
+    },
+    {
+      "feature": "has_hex_or_long_encoded_run",
+      "group": "D_url_patterns",
+      "feature_type": "binary_indicator",
+      "experiment_a_standard": "StandardScaler",
+      "experiment_b_robust": "RobustScaler (median/IQR)",
+      "experiment_c_distribution_aware": "StandardScaler only (binary untouched by log1p)"
+    },
+    {
+      "feature": "subdomain_to_host_ratio",
+      "group": "D_url_patterns",
+      "feature_type": "bounded_ratio",
+      "experiment_a_standard": "StandardScaler",
+      "experiment_b_robust": "RobustScaler (median/IQR)",
+      "experiment_c_distribution_aware": "StandardScaler only (ratio untouched by log1p)"
+    },
+    {
+      "feature": "has_brand_like_subdomain_depth",
+      "group": "D_url_patterns",
+      "feature_type": "binary_indicator",
+      "experiment_a_standard": "StandardScaler",
+      "experiment_b_robust": "RobustScaler (median/IQR)",
+      "experiment_c_distribution_aware": "StandardScaler only (binary untouched by log1p)"
+    }
+  ],
+  "experiments": {
+    "standard_scaled": {
+      "preprocessing_mode": "standard_scaled",
+      "random_state": 42,
+      "n_train_rows": 463898,
+      "n_original_features": 36,
+      "fit_time_seconds": 1.4068,
+      "explained_variance_ratio": [
+        0.16662,
+        0.132728,
+        0.090341,
+        0.08274,
+        0.063925,
+        0.039684,
+        0.03851,
+        0.035816,
+        0.030912,
+        0.03043,
+        0.029457,
+        0.027155,
+        0.026605,
+        0.024984,
+        0.024108,
+        0.021412,
+        0.019153,
+        0.017395,
+        0.014839,
+        0.013099,
+        0.011076,
+        0.010895,
+        0.009383,
+        0.007858,
+        0.007106,
+        0.006456,
+        0.005371,
+        0.002835,
+        0.002575,
+        0.001862,
+        0.001572,
+        0.001272,
+        0.000828,
+        0.00065,
+        0.000349,
+        0.0
+      ],
+      "cumulative_explained_variance": [
+        0.16662,
+        0.299348,
+        0.389689,
+        0.472429,
+        0.536355,
+        0.576039,
+        0.614548,
+        0.650365,
+        0.681277,
+        0.711707,
+        0.741164,
+        0.768319,
+        0.794925,
+        0.819909,
+        0.844016,
+        0.865429,
+        0.884581,
+        0.901976,
+        0.916815,
+        0.929914,
+        0.94099,
+        0.951885,
+        0.961268,
+        0.969125,
+        0.976232,
+        0.982687,
+        0.988058,
+        0.990893,
+        0.993468,
+        0.995329,
+        0.996901,
+        0.998173,
+        0.999001,
+        0.999651,
+        1.0,
+        1.0
+      ],
+      "eigenvalues": [
+        5.998316,
+        4.778226,
+        3.252293,
+        2.978647,
+        2.301321,
+        1.42862,
+        1.386361,
+        1.289386,
+        1.112834,
+        1.095483,
+        1.060466,
+        0.977595,
+        0.957799,
+        0.899417,
+        0.867883,
+        0.770843,
+        0.689492,
+        0.626208,
+        0.534193,
+        0.47157,
+        0.398739,
+        0.392211,
+        0.337788,
+        0.282877,
+        0.255828,
+        0.232409,
+        0.193346,
+        0.102052,
+        0.092694,
+        0.067015,
+        0.056594,
+        0.045788,
+        0.029794,
+        0.023404,
+        0.01256,
+        1.3e-05
+      ],
+      "kaiser_eigenvalue_ge_1_count": 11,
+      "components_for_targets": {
+        "var_80": 14,
+        "var_90": 18,
+        "var_95": 22
+      },
+      "variance_at_targets": {
+        "var_80": 0.819909,
+        "var_90": 0.901976,
+        "var_95": 0.951885
+      },
+      "n_val_rows": 134831,
+      "val_transform_time_seconds": 0.1081,
+      "val_variance_at_targets": {
+        "var_80": 0.881313,
+        "var_90": 0.93657,
+        "var_95": 0.969387
+      }
+    },
+    "robust_scaled": {
+      "preprocessing_mode": "robust_scaled",
+      "random_state": 42,
+      "n_train_rows": 463898,
+      "n_original_features": 36,
+      "fit_time_seconds": 1.3446,
+      "explained_variance_ratio": [
+        0.78555,
+        0.185064,
+        0.010003,
+        0.00627,
+        0.002838,
+        0.002167,
+        0.002011,
+        0.001292,
+        0.001137,
+        0.000778,
+        0.000773,
+        0.000504,
+        0.000414,
+        0.000232,
+        0.000186,
+        0.000165,
+        0.000157,
+        0.00012,
+        0.0001,
+        5.1e-05,
+        4.6e-05,
+        3.5e-05,
+        2.6e-05,
+        2.3e-05,
+        1.4e-05,
+        1e-05,
+        9e-06,
+        8e-06,
+        4e-06,
+        4e-06,
+        3e-06,
+        2e-06,
+        1e-06,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "cumulative_explained_variance": [
+        0.78555,
+        0.970614,
+        0.980617,
+        0.986888,
+        0.989726,
+        0.991892,
+        0.993904,
+        0.995196,
+        0.996333,
+        0.997111,
+        0.997885,
+        0.998389,
+        0.998803,
+        0.999036,
+        0.999222,
+        0.999388,
+        0.999545,
+        0.999665,
+        0.999765,
+        0.999816,
+        0.999862,
+        0.999897,
+        0.999923,
+        0.999946,
+        0.99996,
+        0.99997,
+        0.999979,
+        0.999987,
+        0.99999,
+        0.999994,
+        0.999997,
+        0.999998,
+        0.999999,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "eigenvalues": [
+        956.401245,
+        225.314636,
+        12.178762,
+        7.634174,
+        3.455101,
+        2.63784,
+        2.448891,
+        1.572997,
+        1.384594,
+        0.947608,
+        0.941476,
+        0.613934,
+        0.504626,
+        0.28296,
+        0.226937,
+        0.201214,
+        0.19128,
+        0.146442,
+        0.121929,
+        0.06198,
+        0.056356,
+        0.042355,
+        0.031601,
+        0.02823,
+        0.016964,
+        0.012453,
+        0.010545,
+        0.009308,
+        0.004636,
+        0.004338,
+        0.003303,
+        0.00192,
+        0.00118,
+        0.000532,
+        0.000416,
+        2.7e-05
+      ],
+      "kaiser_eigenvalue_ge_1_count": 9,
+      "components_for_targets": {
+        "var_80": 2,
+        "var_90": 2,
+        "var_95": 2
+      },
+      "variance_at_targets": {
+        "var_80": 0.970614,
+        "var_90": 0.970614,
+        "var_95": 0.970614
+      },
+      "n_val_rows": 134831,
+      "val_transform_time_seconds": 0.0924,
+      "val_variance_at_targets": {
+        "var_80": 0.994608,
+        "var_90": 0.994608,
+        "var_95": 0.994608
+      }
+    },
+    "distribution_aware": {
+      "preprocessing_mode": "distribution_aware",
+      "random_state": 42,
+      "n_train_rows": 463898,
+      "n_original_features": 36,
+      "fit_time_seconds": 1.6922,
+      "explained_variance_ratio": [
+        0.180476,
+        0.134196,
+        0.094658,
+        0.08869,
+        0.060019,
+        0.0426,
+        0.038367,
+        0.035321,
+        0.034483,
+        0.029461,
+        0.029108,
+        0.026864,
+        0.026268,
+        0.025128,
+        0.021365,
+        0.020009,
+        0.019282,
+        0.017426,
+        0.014878,
+        0.012697,
+        0.010252,
+        0.008443,
+        0.006764,
+        0.00628,
+        0.003678,
+        0.002884,
+        0.002013,
+        0.001661,
+        0.001561,
+        0.001436,
+        0.001074,
+        0.000893,
+        0.00075,
+        0.000544,
+        0.00029,
+        0.000181
+      ],
+      "cumulative_explained_variance": [
+        0.180476,
+        0.314672,
+        0.409331,
+        0.498021,
+        0.55804,
+        0.60064,
+        0.639007,
+        0.674328,
+        0.70881,
+        0.738271,
+        0.767379,
+        0.794243,
+        0.82051,
+        0.845639,
+        0.867004,
+        0.887013,
+        0.906296,
+        0.923721,
+        0.938599,
+        0.951296,
+        0.961548,
+        0.969991,
+        0.976755,
+        0.983035,
+        0.986713,
+        0.989597,
+        0.991609,
+        0.99327,
+        0.994831,
+        0.996267,
+        0.997341,
+        0.998234,
+        0.998985,
+        0.999529,
+        0.999819,
+        1.0
+      ],
+      "eigenvalues": [
+        6.497153,
+        4.831072,
+        3.40771,
+        3.19284,
+        2.160689,
+        1.533613,
+        1.381219,
+        1.271552,
+        1.241376,
+        1.060594,
+        1.047875,
+        0.967107,
+        0.945632,
+        0.904621,
+        0.769156,
+        0.720324,
+        0.694168,
+        0.627325,
+        0.535593,
+        0.457095,
+        0.369077,
+        0.303946,
+        0.243497,
+        0.226082,
+        0.132405,
+        0.103824,
+        0.072452,
+        0.059791,
+        0.056192,
+        0.051696,
+        0.03867,
+        0.032157,
+        0.027008,
+        0.019583,
+        0.010449,
+        0.00652
+      ],
+      "kaiser_eigenvalue_ge_1_count": 11,
+      "components_for_targets": {
+        "var_80": 13,
+        "var_90": 17,
+        "var_95": 20
+      },
+      "variance_at_targets": {
+        "var_80": 0.82051,
+        "var_90": 0.906296,
+        "var_95": 0.951296
+      },
+      "n_val_rows": 134831,
+      "val_transform_time_seconds": 0.2017,
+      "val_variance_at_targets": {
+        "var_80": 0.811981,
+        "var_90": 0.897178,
+        "var_95": 0.94789
+      }
+    }
+  },
+  "visualization_sample_info": {
+    "total_available_rows": 134831,
+    "total_available_domains": 45064,
+    "target_rows": 8000,
+    "max_per_domain": 1,
+    "seed": 42,
+    "actual_rows_selected": 8000,
+    "unique_domains_selected": 8000,
+    "avg_urls_per_domain_selected": 1.0
+  },
+  "top_loadings_by_pc": {
+    "PC1": [
+      {
+        "principal_component": "PC1",
+        "pc_index": 1,
+        "pc_explained_variance_ratio": 0.180476,
+        "pc_eigenvalue": 6.497153,
+        "original_feature": "url_length",
+        "feature_group": "A_structure",
+        "loading": 0.366308,
+        "abs_loading": 0.366308,
+        "squared_loading_share": 0.134182
+      },
+      {
+        "principal_component": "PC1",
+        "pc_index": 1,
+        "pc_explained_variance_ratio": 0.180476,
+        "pc_eigenvalue": 6.497153,
+        "original_feature": "url_entropy",
+        "feature_group": "C_hostname_domain",
+        "loading": 0.352442,
+        "abs_loading": 0.352442,
+        "squared_loading_share": 0.124215
+      },
+      {
+        "principal_component": "PC1",
+        "pc_index": 1,
+        "pc_explained_variance_ratio": 0.180476,
+        "pc_eigenvalue": 6.497153,
+        "original_feature": "special_char_count",
+        "feature_group": "B_characters",
+        "loading": 0.31487,
+        "abs_loading": 0.31487,
+        "squared_loading_share": 0.099143
+      },
+      {
+        "principal_component": "PC1",
+        "pc_index": 1,
+        "pc_explained_variance_ratio": 0.180476,
+        "pc_eigenvalue": 6.497153,
+        "original_feature": "url_digit_count",
+        "feature_group": "B_characters",
+        "loading": 0.308944,
+        "abs_loading": 0.308944,
+        "squared_loading_share": 0.095446
+      },
+      {
+        "principal_component": "PC1",
+        "pc_index": 1,
+        "pc_explained_variance_ratio": 0.180476,
+        "pc_eigenvalue": 6.497153,
+        "original_feature": "path_length",
+        "feature_group": "A_structure",
+        "loading": 0.308009,
+        "abs_loading": 0.308009,
+        "squared_loading_share": 0.094869
+      },
+      {
+        "principal_component": "PC1",
+        "pc_index": 1,
+        "pc_explained_variance_ratio": 0.180476,
+        "pc_eigenvalue": 6.497153,
+        "original_feature": "path_segment_count",
+        "feature_group": "A_structure",
+        "loading": 0.284911,
+        "abs_loading": 0.284911,
+        "squared_loading_share": 0.081174
+      }
+    ],
+    "PC2": [
+      {
+        "principal_component": "PC2",
+        "pc_index": 2,
+        "pc_explained_variance_ratio": 0.134196,
+        "pc_eigenvalue": 4.831072,
+        "original_feature": "hostname_length",
+        "feature_group": "A_structure",
+        "loading": 0.420713,
+        "abs_loading": 0.420713,
+        "squared_loading_share": 0.177
+      },
+      {
+        "principal_component": "PC2",
+        "pc_index": 2,
+        "pc_explained_variance_ratio": 0.134196,
+        "pc_eigenvalue": 4.831072,
+        "original_feature": "hostname_entropy",
+        "feature_group": "C_hostname_domain",
+        "loading": 0.381192,
+        "abs_loading": 0.381192,
+        "squared_loading_share": 0.145308
+      },
+      {
+        "principal_component": "PC2",
+        "pc_index": 2,
+        "pc_explained_variance_ratio": 0.134196,
+        "pc_eigenvalue": 4.831072,
+        "original_feature": "max_hostname_label_length",
+        "feature_group": "C_hostname_domain",
+        "loading": 0.357636,
+        "abs_loading": 0.357636,
+        "squared_loading_share": 0.127903
+      },
+      {
+        "principal_component": "PC2",
+        "pc_index": 2,
+        "pc_explained_variance_ratio": 0.134196,
+        "pc_eigenvalue": 4.831072,
+        "original_feature": "avg_hostname_label_length",
+        "feature_group": "C_hostname_domain",
+        "loading": 0.329348,
+        "abs_loading": 0.329348,
+        "squared_loading_share": 0.10847
+      },
+      {
+        "principal_component": "PC2",
+        "pc_index": 2,
+        "pc_explained_variance_ratio": 0.134196,
+        "pc_eigenvalue": 4.831072,
+        "original_feature": "hostname_label_count",
+        "feature_group": "A_structure",
+        "loading": 0.232703,
+        "abs_loading": 0.232703,
+        "squared_loading_share": 0.054151
+      },
+      {
+        "principal_component": "PC2",
+        "pc_index": 2,
+        "pc_explained_variance_ratio": 0.134196,
+        "pc_eigenvalue": 4.831072,
+        "original_feature": "hostname_hyphen_count",
+        "feature_group": "C_hostname_domain",
+        "loading": 0.216424,
+        "abs_loading": 0.216424,
+        "squared_loading_share": 0.046839
+      }
+    ],
+    "PC3": [
+      {
+        "principal_component": "PC3",
+        "pc_index": 3,
+        "pc_explained_variance_ratio": 0.094658,
+        "pc_eigenvalue": 3.40771,
+        "original_feature": "hostname_digit_ratio",
+        "feature_group": "B_characters",
+        "loading": 0.480364,
+        "abs_loading": 0.480364,
+        "squared_loading_share": 0.23075
+      },
+      {
+        "principal_component": "PC3",
+        "pc_index": 3,
+        "pc_explained_variance_ratio": 0.094658,
+        "pc_eigenvalue": 3.40771,
+        "original_feature": "hostname_digit_count",
+        "feature_group": "B_characters",
+        "loading": 0.428488,
+        "abs_loading": 0.428488,
+        "squared_loading_share": 0.183602
+      },
+      {
+        "principal_component": "PC3",
+        "pc_index": 3,
+        "pc_explained_variance_ratio": 0.094658,
+        "pc_eigenvalue": 3.40771,
+        "original_feature": "is_ip_host",
+        "feature_group": "C_hostname_domain",
+        "loading": 0.354206,
+        "abs_loading": 0.354206,
+        "squared_loading_share": 0.125462
+      },
+      {
+        "principal_component": "PC3",
+        "pc_index": 3,
+        "pc_explained_variance_ratio": 0.094658,
+        "pc_eigenvalue": 3.40771,
+        "original_feature": "url_digit_ratio",
+        "feature_group": "B_characters",
+        "loading": 0.344592,
+        "abs_loading": 0.344592,
+        "squared_loading_share": 0.118743
+      },
+      {
+        "principal_component": "PC3",
+        "pc_index": 3,
+        "pc_explained_variance_ratio": 0.094658,
+        "pc_eigenvalue": 3.40771,
+        "original_feature": "has_explicit_port",
+        "feature_group": "C_hostname_domain",
+        "loading": 0.208101,
+        "abs_loading": 0.208101,
+        "squared_loading_share": 0.043306
+      },
+      {
+        "principal_component": "PC3",
+        "pc_index": 3,
+        "pc_explained_variance_ratio": 0.094658,
+        "pc_eigenvalue": 3.40771,
+        "original_feature": "path_to_url_ratio",
+        "feature_group": "A_structure",
+        "loading": -0.175231,
+        "abs_loading": 0.175231,
+        "squared_loading_share": 0.030706
+      }
+    ],
+    "PC4": [
+      {
+        "principal_component": "PC4",
+        "pc_index": 4,
+        "pc_explained_variance_ratio": 0.08869,
+        "pc_eigenvalue": 3.19284,
+        "original_feature": "subdomain_count",
+        "feature_group": "A_structure",
+        "loading": 0.442805,
+        "abs_loading": 0.442805,
+        "squared_loading_share": 0.196077
+      },
+      {
+        "principal_component": "PC4",
+        "pc_index": 4,
+        "pc_explained_variance_ratio": 0.08869,
+        "pc_eigenvalue": 3.19284,
+        "original_feature": "hostname_label_count",
+        "feature_group": "A_structure",
+        "loading": 0.429683,
+        "abs_loading": 0.429683,
+        "squared_loading_share": 0.184628
+      },
+      {
+        "principal_component": "PC4",
+        "pc_index": 4,
+        "pc_explained_variance_ratio": 0.08869,
+        "pc_eigenvalue": 3.19284,
+        "original_feature": "subdomain_to_host_ratio",
+        "feature_group": "D_url_patterns",
+        "loading": 0.381681,
+        "abs_loading": 0.381681,
+        "squared_loading_share": 0.145681
+      },
+      {
+        "principal_component": "PC4",
+        "pc_index": 4,
+        "pc_explained_variance_ratio": 0.08869,
+        "pc_eigenvalue": 3.19284,
+        "original_feature": "registrable_domain_length",
+        "feature_group": "C_hostname_domain",
+        "loading": -0.364247,
+        "abs_loading": 0.364247,
+        "squared_loading_share": 0.132676
+      },
+      {
+        "principal_component": "PC4",
+        "pc_index": 4,
+        "pc_explained_variance_ratio": 0.08869,
+        "pc_eigenvalue": 3.19284,
+        "original_feature": "avg_hostname_label_length",
+        "feature_group": "C_hostname_domain",
+        "loading": -0.31809,
+        "abs_loading": 0.31809,
+        "squared_loading_share": 0.101181
+      },
+      {
+        "principal_component": "PC4",
+        "pc_index": 4,
+        "pc_explained_variance_ratio": 0.08869,
+        "pc_eigenvalue": 3.19284,
+        "original_feature": "url_dot_count",
+        "feature_group": "B_characters",
+        "loading": 0.307274,
+        "abs_loading": 0.307274,
+        "squared_loading_share": 0.094417
+      }
+    ],
+    "PC5": [
+      {
+        "principal_component": "PC5",
+        "pc_index": 5,
+        "pc_explained_variance_ratio": 0.060019,
+        "pc_eigenvalue": 2.160689,
+        "original_feature": "query_length",
+        "feature_group": "A_structure",
+        "loading": 0.538212,
+        "abs_loading": 0.538212,
+        "squared_loading_share": 0.289672
+      },
+      {
+        "principal_component": "PC5",
+        "pc_index": 5,
+        "pc_explained_variance_ratio": 0.060019,
+        "pc_eigenvalue": 2.160689,
+        "original_feature": "query_param_count",
+        "feature_group": "A_structure",
+        "loading": 0.532764,
+        "abs_loading": 0.532764,
+        "squared_loading_share": 0.283837
+      },
+      {
+        "principal_component": "PC5",
+        "pc_index": 5,
+        "pc_explained_variance_ratio": 0.060019,
+        "pc_eigenvalue": 2.160689,
+        "original_feature": "path_to_url_ratio",
+        "feature_group": "A_structure",
+        "loading": -0.337824,
+        "abs_loading": 0.337824,
+        "squared_loading_share": 0.114125
+      },
+      {
+        "principal_component": "PC5",
+        "pc_index": 5,
+        "pc_explained_variance_ratio": 0.060019,
+        "pc_eigenvalue": 2.160689,
+        "original_feature": "path_length",
+        "feature_group": "A_structure",
+        "loading": -0.220233,
+        "abs_loading": 0.220233,
+        "squared_loading_share": 0.048503
+      },
+      {
+        "principal_component": "PC5",
+        "pc_index": 5,
+        "pc_explained_variance_ratio": 0.060019,
+        "pc_eigenvalue": 2.160689,
+        "original_feature": "path_segment_count",
+        "feature_group": "A_structure",
+        "loading": -0.191042,
+        "abs_loading": 0.191042,
+        "squared_loading_share": 0.036497
+      },
+      {
+        "principal_component": "PC5",
+        "pc_index": 5,
+        "pc_explained_variance_ratio": 0.060019,
+        "pc_eigenvalue": 2.160689,
+        "original_feature": "url_hyphen_count",
+        "feature_group": "B_characters",
+        "loading": -0.188129,
+        "abs_loading": 0.188129,
+        "squared_loading_share": 0.035392
+      }
+    ]
+  },
+  "top_feature_correlations_pc1_to_pc5": [
+    {
+      "principal_component": "PC1",
+      "original_feature": "url_length",
+      "feature_group": "A_structure",
+      "correlation_with_pc": 0.932904,
+      "abs_correlation": 0.932904
+    },
+    {
+      "principal_component": "PC1",
+      "original_feature": "url_entropy",
+      "feature_group": "C_hostname_domain",
+      "correlation_with_pc": 0.898197,
+      "abs_correlation": 0.898197
+    },
+    {
+      "principal_component": "PC1",
+      "original_feature": "special_char_count",
+      "feature_group": "B_characters",
+      "correlation_with_pc": 0.801564,
+      "abs_correlation": 0.801564
+    },
+    {
+      "principal_component": "PC1",
+      "original_feature": "url_digit_count",
+      "feature_group": "B_characters",
+      "correlation_with_pc": 0.78601,
+      "abs_correlation": 0.78601
+    },
+    {
+      "principal_component": "PC1",
+      "original_feature": "path_length",
+      "feature_group": "A_structure",
+      "correlation_with_pc": 0.785419,
+      "abs_correlation": 0.785419
+    },
+    {
+      "principal_component": "PC1",
+      "original_feature": "path_segment_count",
+      "feature_group": "A_structure",
+      "correlation_with_pc": 0.725866,
+      "abs_correlation": 0.725866
+    },
+    {
+      "principal_component": "PC1",
+      "original_feature": "path_to_url_ratio",
+      "feature_group": "A_structure",
+      "correlation_with_pc": 0.631659,
+      "abs_correlation": 0.631659
+    },
+    {
+      "principal_component": "PC1",
+      "original_feature": "url_hyphen_count",
+      "feature_group": "B_characters",
+      "correlation_with_pc": 0.589594,
+      "abs_correlation": 0.589594
+    },
+    {
+      "principal_component": "PC1",
+      "original_feature": "url_digit_ratio",
+      "feature_group": "B_characters",
+      "correlation_with_pc": 0.534583,
+      "abs_correlation": 0.534583
+    },
+    {
+      "principal_component": "PC1",
+      "original_feature": "query_length",
+      "feature_group": "A_structure",
+      "correlation_with_pc": 0.496561,
+      "abs_correlation": 0.496561
+    },
+    {
+      "principal_component": "PC1",
+      "original_feature": "query_param_count",
+      "feature_group": "A_structure",
+      "correlation_with_pc": 0.492397,
+      "abs_correlation": 0.492397
+    },
+    {
+      "principal_component": "PC1",
+      "original_feature": "url_dot_count",
+      "feature_group": "B_characters",
+      "correlation_with_pc": 0.444631,
+      "abs_correlation": 0.444631
+    },
+    {
+      "principal_component": "PC1",
+      "original_feature": "has_hex_or_long_encoded_run",
+      "feature_group": "D_url_patterns",
+      "correlation_with_pc": 0.332452,
+      "abs_correlation": 0.332452
+    },
+    {
+      "principal_component": "PC1",
+      "original_feature": "percent_encoded_count",
+      "feature_group": "B_characters",
+      "correlation_with_pc": 0.259244,
+      "abs_correlation": 0.259244
+    },
+    {
+      "principal_component": "PC1",
+      "original_feature": "hostname_digit_count",
+      "feature_group": "B_characters",
+      "correlation_with_pc": 0.255684,
+      "abs_correlation": 0.255684
+    },
+    {
+      "principal_component": "PC1",
+      "original_feature": "subdomain_to_host_ratio",
+      "feature_group": "D_url_patterns",
+      "correlation_with_pc": 0.247451,
+      "abs_correlation": 0.247451
+    },
+    {
+      "principal_component": "PC1",
+      "original_feature": "suspicious_keyword_count",
+      "feature_group": "D_url_patterns",
+      "correlation_with_pc": 0.243535,
+      "abs_correlation": 0.243535
+    },
+    {
+      "principal_component": "PC1",
+      "original_feature": "hostname_digit_ratio",
+      "feature_group": "B_characters",
+      "correlation_with_pc": 0.221388,
+      "abs_correlation": 0.221388
+    },
+    {
+      "principal_component": "PC1",
+      "original_feature": "hostname_length",
+      "feature_group": "A_structure",
+      "correlation_with_pc": 0.219168,
+      "abs_correlation": 0.219168
+    },
+    {
+      "principal_component": "PC1",
+      "original_feature": "hostname_entropy",
+      "feature_group": "C_hostname_domain",
+      "correlation_with_pc": 0.206195,
+      "abs_correlation": 0.206195
+    },
+    {
+      "principal_component": "PC1",
+      "original_feature": "hostname_hyphen_count",
+      "feature_group": "C_hostname_domain",
+      "correlation_with_pc": 0.20512,
+      "abs_correlation": 0.20512
+    },
+    {
+      "principal_component": "PC1",
+      "original_feature": "avg_hostname_label_length",
+      "feature_group": "C_hostname_domain",
+      "correlation_with_pc": 0.171591,
+      "abs_correlation": 0.171591
+    },
+    {
+      "principal_component": "PC1",
+      "original_feature": "has_brand_like_subdomain_depth",
+      "feature_group": "D_url_patterns",
+      "correlation_with_pc": 0.15873,
+      "abs_correlation": 0.15873
+    },
+    {
+      "principal_component": "PC1",
+      "original_feature": "subdomain_count",
+      "feature_group": "A_structure",
+      "correlation_with_pc": 0.146987,
+      "abs_correlation": 0.146987
+    },
+    {
+      "principal_component": "PC1",
+      "original_feature": "at_symbol_count",
+      "feature_group": "B_characters",
+      "correlation_with_pc": 0.131777,
+      "abs_correlation": 0.131777
+    },
+    {
+      "principal_component": "PC1",
+      "original_feature": "double_slash_in_path",
+      "feature_group": "B_characters",
+      "correlation_with_pc": 0.122819,
+      "abs_correlation": 0.122819
+    },
+    {
+      "principal_component": "PC1",
+      "original_feature": "fragment_length",
+      "feature_group": "A_structure",
+      "correlation_with_pc": 0.100022,
+      "abs_correlation": 0.100022
+    },
+    {
+      "principal_component": "PC1",
+      "original_feature": "is_ip_host",
+      "feature_group": "C_hostname_domain",
+      "correlation_with_pc": 0.090576,
+      "abs_correlation": 0.090576
+    },
+    {
+      "principal_component": "PC1",
+      "original_feature": "hostname_label_count",
+      "feature_group": "A_structure",
+      "correlation_with_pc": 0.087246,
+      "abs_correlation": 0.087246
+    },
+    {
+      "principal_component": "PC1",
+      "original_feature": "max_hostname_label_length",
+      "feature_group": "C_hostname_domain",
+      "correlation_with_pc": 0.082121,
+      "abs_correlation": 0.082121
+    },
+    {
+      "principal_component": "PC1",
+      "original_feature": "suspicious_keyword_in_host",
+      "feature_group": "D_url_patterns",
+      "correlation_with_pc": 0.06815,
+      "abs_correlation": 0.06815
+    },
+    {
+      "principal_component": "PC1",
+      "original_feature": "is_known_shortener",
+      "feature_group": "D_url_patterns",
+      "correlation_with_pc": -0.055425,
+      "abs_correlation": 0.055425
+    },
+    {
+      "principal_component": "PC1",
+      "original_feature": "is_punycode",
+      "feature_group": "C_hostname_domain",
+      "correlation_with_pc": 0.028725,
+      "abs_correlation": 0.028725
+    },
+    {
+      "principal_component": "PC1",
+      "original_feature": "has_explicit_port",
+      "feature_group": "C_hostname_domain",
+      "correlation_with_pc": 0.028021,
+      "abs_correlation": 0.028021
+    },
+    {
+      "principal_component": "PC1",
+      "original_feature": "registrable_domain_length",
+      "feature_group": "C_hostname_domain",
+      "correlation_with_pc": -0.02768,
+      "abs_correlation": 0.02768
+    },
+    {
+      "principal_component": "PC1",
+      "original_feature": "public_suffix_length",
+      "feature_group": "C_hostname_domain",
+      "correlation_with_pc": -0.010557,
+      "abs_correlation": 0.010557
+    },
+    {
+      "principal_component": "PC2",
+      "original_feature": "hostname_length",
+      "feature_group": "A_structure",
+      "correlation_with_pc": 0.924846,
+      "abs_correlation": 0.924846
+    },
+    {
+      "principal_component": "PC2",
+      "original_feature": "hostname_entropy",
+      "feature_group": "C_hostname_domain",
+      "correlation_with_pc": 0.83843,
+      "abs_correlation": 0.83843
+    },
+    {
+      "principal_component": "PC2",
+      "original_feature": "max_hostname_label_length",
+      "feature_group": "C_hostname_domain",
+      "correlation_with_pc": 0.785491,
+      "abs_correlation": 0.785491
+    },
+    {
+      "principal_component": "PC2",
+      "original_feature": "avg_hostname_label_length",
+      "feature_group": "C_hostname_domain",
+      "correlation_with_pc": 0.724374,
+      "abs_correlation": 0.724374
+    },
+    {
+      "principal_component": "PC2",
+      "original_feature": "hostname_label_count",
+      "feature_group": "A_structure",
+      "correlation_with_pc": 0.508331,
+      "abs_correlation": 0.508331
+    },
+    {
+      "principal_component": "PC2",
+      "original_feature": "hostname_hyphen_count",
+      "feature_group": "C_hostname_domain",
+      "correlation_with_pc": 0.476532,
+      "abs_correlation": 0.476532
+    },
+    {
+      "principal_component": "PC2",
+      "original_feature": "subdomain_to_host_ratio",
+      "feature_group": "D_url_patterns",
+      "correlation_with_pc": 0.474853,
+      "abs_correlation": 0.474853
+    },
+    {
+      "principal_component": "PC2",
+      "original_feature": "subdomain_count",
+      "feature_group": "A_structure",
+      "correlation_with_pc": 0.470267,
+      "abs_correlation": 0.470267
+    },
+    {
+      "principal_component": "PC2",
+      "original_feature": "registrable_domain_length",
+      "feature_group": "C_hostname_domain",
+      "correlation_with_pc": 0.460188,
+      "abs_correlation": 0.460188
+    },
+    {
+      "principal_component": "PC2",
+      "original_feature": "path_to_url_ratio",
+      "feature_group": "A_structure",
+      "correlation_with_pc": -0.453123,
+      "abs_correlation": 0.453123
+    },
+    {
+      "principal_component": "PC2",
+      "original_feature": "has_brand_like_subdomain_depth",
+      "feature_group": "D_url_patterns",
+      "correlation_with_pc": 0.389726,
+      "abs_correlation": 0.389726
+    },
+    {
+      "principal_component": "PC2",
+      "original_feature": "path_segment_count",
+      "feature_group": "A_structure",
+      "correlation_with_pc": -0.36605,
+      "abs_correlation": 0.36605
+    },
+    {
+      "principal_component": "PC2",
+      "original_feature": "path_length",
+      "feature_group": "A_structure",
+      "correlation_with_pc": -0.340369,
+      "abs_correlation": 0.340369
+    },
+    {
+      "principal_component": "PC2",
+      "original_feature": "hostname_digit_count",
+      "feature_group": "B_characters",
+      "correlation_with_pc": 0.281544,
+      "abs_correlation": 0.281544
+    }
+  ],
+  "runtime_seconds": 1590.75,
+  "generated_charts": [
+    "reports/charts/statistical_analysis/01_pca_scree_and_cumulative_variance.png",
+    "reports/charts/statistical_analysis/02_pca_2d_projections_pc1_pc2_pc3.png",
+    "reports/charts/statistical_analysis/03_pca_component_loadings_heatmap.png",
+    "reports/charts/statistical_analysis/04_pca_classification_comparison.png"
+  ]
+}

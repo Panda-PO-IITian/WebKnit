@@ -1,0 +1,1330 @@
+{
+  "schema_version": "1.0",
+  "generated_at_utc": "2026-11-19T20:04:19.008243+00:00",
+  "validation": {
+    "logistic_regression": {
+      "applicable": true,
+      "score_type": "probability",
+      "calibration_applied": false,
+      "binning_method": "10-bin uniform [0.0, 1.0] (plus quantile-bin sensitivity check)",
+      "brier_score": 0.074618,
+      "log_loss": 0.268529,
+      "ece_uniform_10bin": 0.041997,
+      "ece_quantile_10bin": 0.046178,
+      "mean_predicted_score": 0.342752,
+      "empirical_phishing_rate": 0.341509,
+      "reliability_bins": [
+        {
+          "bin_index": 0,
+          "bin_lower": 0.0,
+          "bin_upper": 0.1,
+          "count": 43047,
+          "mean_predicted_score": 0.031866,
+          "empirical_phishing_rate": 0.048087,
+          "abs_calibration_gap": 0.016221
+        },
+        {
+          "bin_index": 1,
+          "bin_lower": 0.1,
+          "bin_upper": 0.2,
+          "count": 33755,
+          "mean_predicted_score": 0.151479,
+          "empirical_phishing_rate": 0.108606,
+          "abs_calibration_gap": 0.042873
+        },
+        {
+          "bin_index": 2,
+          "bin_lower": 0.2,
+          "bin_upper": 0.3,
+          "count": 15168,
+          "mean_predicted_score": 0.237848,
+          "empirical_phishing_rate": 0.149987,
+          "abs_calibration_gap": 0.087861
+        },
+        {
+          "bin_index": 3,
+          "bin_lower": 0.3,
+          "bin_upper": 0.4,
+          "count": 3921,
+          "mean_predicted_score": 0.349438,
+          "empirical_phishing_rate": 0.314971,
+          "abs_calibration_gap": 0.034467
+        },
+        {
+          "bin_index": 4,
+          "bin_lower": 0.4,
+          "bin_upper": 0.5,
+          "count": 1949,
+          "mean_predicted_score": 0.446488,
+          "empirical_phishing_rate": 0.533607,
+          "abs_calibration_gap": 0.087119
+        },
+        {
+          "bin_index": 5,
+          "bin_lower": 0.5,
+          "bin_upper": 0.6,
+          "count": 1505,
+          "mean_predicted_score": 0.550704,
+          "empirical_phishing_rate": 0.756811,
+          "abs_calibration_gap": 0.206107
+        },
+        {
+          "bin_index": 6,
+          "bin_lower": 0.6,
+          "bin_upper": 0.7,
+          "count": 1791,
+          "mean_predicted_score": 0.652362,
+          "empirical_phishing_rate": 0.859855,
+          "abs_calibration_gap": 0.207493
+        },
+        {
+          "bin_index": 7,
+          "bin_lower": 0.7,
+          "bin_upper": 0.8,
+          "count": 2531,
+          "mean_predicted_score": 0.750829,
+          "empirical_phishing_rate": 0.9032,
+          "abs_calibration_gap": 0.152371
+        },
+        {
+          "bin_index": 8,
+          "bin_lower": 0.8,
+          "bin_upper": 0.9,
+          "count": 4504,
+          "mean_predicted_score": 0.861419,
+          "empirical_phishing_rate": 0.978686,
+          "abs_calibration_gap": 0.117266
+        },
+        {
+          "bin_index": 9,
+          "bin_lower": 0.9,
+          "bin_upper": 1.0,
+          "count": 26660,
+          "mean_predicted_score": 0.979116,
+          "empirical_phishing_rate": 0.98976,
+          "abs_calibration_gap": 0.010644
+        }
+      ],
+      "per_source_calibration": {
+        "mendeley_phishing_2024_combined": {
+          "count": 86804,
+          "empirical_phishing_rate": 0.206546,
+          "mean_predicted_score": 0.254774,
+          "brier_score": 0.041084,
+          "log_loss": 0.170327,
+          "ece_uniform_10bin": 0.059746
+        },
+        "mendeley_phishing_2024_phishing_only": {
+          "count": 7011,
+          "empirical_phishing_rate": 1.0,
+          "mean_predicted_score": 0.733012,
+          "brier_score": 0.17983,
+          "log_loss": null,
+          "ece_uniform_10bin": 0.266988
+        },
+        "uci_967_phiusiil": {
+          "count": 41016,
+          "empirical_phishing_rate": 0.51458,
+          "mean_predicted_score": 0.462235,
+          "brier_score": 0.127603,
+          "log_loss": 0.429735,
+          "ece_uniform_10bin": 0.06787
+        }
+      },
+      "interpretation_warning": "Raw classifier scores reflect training benchmark prevalence (~34.6% phishing), NOT real-world browsing prevalence. Do not interpret raw scores as true real-world probabilities."
+    },
+    "decision_tree": {
+      "applicable": true,
+      "score_type": "probability",
+      "calibration_applied": false,
+      "binning_method": "10-bin uniform [0.0, 1.0] (plus quantile-bin sensitivity check)",
+      "brier_score": 0.055449,
+      "log_loss": 0.227943,
+      "ece_uniform_10bin": 0.015579,
+      "ece_quantile_10bin": 0.013111,
+      "mean_predicted_score": 0.333421,
+      "empirical_phishing_rate": 0.341509,
+      "reliability_bins": [
+        {
+          "bin_index": 0,
+          "bin_lower": 0.0,
+          "bin_upper": 0.1,
+          "count": 65245,
+          "mean_predicted_score": 0.015724,
+          "empirical_phishing_rate": 0.031589,
+          "abs_calibration_gap": 0.015865
+        },
+        {
+          "bin_index": 1,
+          "bin_lower": 0.1,
+          "bin_upper": 0.2,
+          "count": 20326,
+          "mean_predicted_score": 0.143573,
+          "empirical_phishing_rate": 0.134655,
+          "abs_calibration_gap": 0.008918
+        },
+        {
+          "bin_index": 2,
+          "bin_lower": 0.2,
+          "bin_upper": 0.3,
+          "count": 5304,
+          "mean_predicted_score": 0.250911,
+          "empirical_phishing_rate": 0.276018,
+          "abs_calibration_gap": 0.025107
+        },
+        {
+          "bin_index": 3,
+          "bin_lower": 0.3,
+          "bin_upper": 0.4,
+          "count": 2496,
+          "mean_predicted_score": 0.343686,
+          "empirical_phishing_rate": 0.235978,
+          "abs_calibration_gap": 0.107708
+        },
+        {
+          "bin_index": 4,
+          "bin_lower": 0.4,
+          "bin_upper": 0.5,
+          "count": 1504,
+          "mean_predicted_score": 0.444351,
+          "empirical_phishing_rate": 0.462101,
+          "abs_calibration_gap": 0.01775
+        },
+        {
+          "bin_index": 5,
+          "bin_lower": 0.5,
+          "bin_upper": 0.6,
+          "count": 1696,
+          "mean_predicted_score": 0.555174,
+          "empirical_phishing_rate": 0.696344,
+          "abs_calibration_gap": 0.141171
+        },
+        {
+          "bin_index": 6,
+          "bin_lower": 0.6,
+          "bin_upper": 0.7,
+          "count": 1294,
+          "mean_predicted_score": 0.655814,
+          "empirical_phishing_rate": 0.739567,
+          "abs_calibration_gap": 0.083753
+        },
+        {
+          "bin_index": 7,
+          "bin_lower": 0.7,
+          "bin_upper": 0.8,
+          "count": 1006,
+          "mean_predicted_score": 0.751724,
+          "empirical_phishing_rate": 0.804175,
+          "abs_calibration_gap": 0.052451
+        },
+        {
+          "bin_index": 8,
+          "bin_lower": 0.8,
+          "bin_upper": 0.9,
+          "count": 1203,
+          "mean_predicted_score": 0.854915,
+          "empirical_phishing_rate": 0.829593,
+          "abs_calibration_gap": 0.025322
+        },
+        {
+          "bin_index": 9,
+          "bin_lower": 0.9,
+          "bin_upper": 1.0,
+          "count": 34757,
+          "mean_predicted_score": 0.994892,
+          "empirical_phishing_rate": 0.994188,
+          "abs_calibration_gap": 0.000703
+        }
+      ],
+      "per_source_calibration": {
+        "mendeley_phishing_2024_combined": {
+          "count": 86804,
+          "empirical_phishing_rate": 0.206546,
+          "mean_predicted_score": 0.226966,
+          "brier_score": 0.023781,
+          "log_loss": 0.105049,
+          "ece_uniform_10bin": 0.02042
+        },
+        "mendeley_phishing_2024_phishing_only": {
+          "count": 7011,
+          "empirical_phishing_rate": 1.0,
+          "mean_predicted_score": 0.824054,
+          "brier_score": 0.159731,
+          "log_loss": null,
+          "ece_uniform_10bin": 0.175946
+        },
+        "uci_967_phiusiil": {
+          "count": 41016,
+          "empirical_phishing_rate": 0.51458,
+          "mean_predicted_score": 0.474851,
+          "brier_score": 0.104644,
+          "log_loss": 0.345343,
+          "ece_uniform_10bin": 0.039728
+        }
+      },
+      "interpretation_warning": "Raw classifier scores reflect training benchmark prevalence (~34.6% phishing), NOT real-world browsing prevalence. Do not interpret raw scores as true real-world probabilities."
+    },
+    "random_forest": {
+      "applicable": true,
+      "score_type": "probability",
+      "calibration_applied": false,
+      "binning_method": "10-bin uniform [0.0, 1.0] (plus quantile-bin sensitivity check)",
+      "brier_score": 0.050767,
+      "log_loss": 0.18325,
+      "ece_uniform_10bin": 0.017177,
+      "ece_quantile_10bin": 0.021196,
+      "mean_predicted_score": 0.332356,
+      "empirical_phishing_rate": 0.341509,
+      "reliability_bins": [
+        {
+          "bin_index": 0,
+          "bin_lower": 0.0,
+          "bin_upper": 0.1,
+          "count": 65192,
+          "mean_predicted_score": 0.028672,
+          "empirical_phishing_rate": 0.026215,
+          "abs_calibration_gap": 0.002457
+        },
+        {
+          "bin_index": 1,
+          "bin_lower": 0.1,
+          "bin_upper": 0.2,
+          "count": 21648,
+          "mean_predicted_score": 0.145318,
+          "empirical_phishing_rate": 0.13179,
+          "abs_calibration_gap": 0.013528
+        },
+        {
+          "bin_index": 2,
+          "bin_lower": 0.2,
+          "bin_upper": 0.3,
+          "count": 4433,
+          "mean_predicted_score": 0.245647,
+          "empirical_phishing_rate": 0.225806,
+          "abs_calibration_gap": 0.01984
+        },
+        {
+          "bin_index": 3,
+          "bin_lower": 0.3,
+          "bin_upper": 0.4,
+          "count": 2213,
+          "mean_predicted_score": 0.344881,
+          "empirical_phishing_rate": 0.351107,
+          "abs_calibration_gap": 0.006226
+        },
+        {
+          "bin_index": 4,
+          "bin_lower": 0.4,
+          "bin_upper": 0.5,
+          "count": 2062,
+          "mean_predicted_score": 0.453045,
+          "empirical_phishing_rate": 0.63967,
+          "abs_calibration_gap": 0.186626
+        },
+        {
+          "bin_index": 5,
+          "bin_lower": 0.5,
+          "bin_upper": 0.6,
+          "count": 1457,
+          "mean_predicted_score": 0.54815,
+          "empirical_phishing_rate": 0.730954,
+          "abs_calibration_gap": 0.182804
+        },
+        {
+          "bin_index": 6,
+          "bin_lower": 0.6,
+          "bin_upper": 0.7,
+          "count": 1301,
+          "mean_predicted_score": 0.645355,
+          "empirical_phishing_rate": 0.84166,
+          "abs_calibration_gap": 0.196305
+        },
+        {
+          "bin_index": 7,
+          "bin_lower": 0.7,
+          "bin_upper": 0.8,
+          "count": 1406,
+          "mean_predicted_score": 0.75021,
+          "empirical_phishing_rate": 0.891181,
+          "abs_calibration_gap": 0.140971
+        },
+        {
+          "bin_index": 8,
+          "bin_lower": 0.8,
+          "bin_upper": 0.9,
+          "count": 2428,
+          "mean_predicted_score": 0.854878,
+          "empirical_phishing_rate": 0.969934,
+          "abs_calibration_gap": 0.115056
+        },
+        {
+          "bin_index": 9,
+          "bin_lower": 0.9,
+          "bin_upper": 1.0,
+          "count": 32691,
+          "mean_predicted_score": 0.986262,
+          "empirical_phishing_rate": 0.997798,
+          "abs_calibration_gap": 0.011536
+        }
+      ],
+      "per_source_calibration": {
+        "mendeley_phishing_2024_combined": {
+          "count": 86804,
+          "empirical_phishing_rate": 0.206546,
+          "mean_predicted_score": 0.228639,
+          "brier_score": 0.018926,
+          "log_loss": 0.08204,
+          "ece_uniform_10bin": 0.026817
+        },
+        "mendeley_phishing_2024_phishing_only": {
+          "count": 7011,
+          "empirical_phishing_rate": 1.0,
+          "mean_predicted_score": 0.808858,
+          "brier_score": 0.152837,
+          "log_loss": null,
+          "ece_uniform_10bin": 0.191142
+        },
+        "uci_967_phiusiil": {
+          "count": 41016,
+          "empirical_phishing_rate": 0.51458,
+          "mean_predicted_score": 0.470409,
+          "brier_score": 0.100707,
+          "log_loss": 0.325641,
+          "ece_uniform_10bin": 0.04417
+        }
+      },
+      "interpretation_warning": "Raw classifier scores reflect training benchmark prevalence (~34.6% phishing), NOT real-world browsing prevalence. Do not interpret raw scores as true real-world probabilities."
+    },
+    "knn": {
+      "applicable": true,
+      "score_type": "probability",
+      "calibration_applied": false,
+      "binning_method": "10-bin uniform [0.0, 1.0] (plus quantile-bin sensitivity check)",
+      "brier_score": 0.069118,
+      "log_loss": 0.466549,
+      "ece_uniform_10bin": 0.026683,
+      "ece_quantile_10bin": 0.03111,
+      "mean_predicted_score": 0.322591,
+      "empirical_phishing_rate": 0.341509,
+      "reliability_bins": [
+        {
+          "bin_index": 0,
+          "bin_lower": 0.0,
+          "bin_upper": 0.1,
+          "count": 71633,
+          "mean_predicted_score": 0.016437,
+          "empirical_phishing_rate": 0.051275,
+          "abs_calibration_gap": 0.034838
+        },
+        {
+          "bin_index": 1,
+          "bin_lower": 0.1,
+          "bin_upper": 0.2,
+          "count": 11056,
+          "mean_predicted_score": 0.149896,
+          "empirical_phishing_rate": 0.161722,
+          "abs_calibration_gap": 0.011827
+        },
+        {
+          "bin_index": 2,
+          "bin_lower": 0.2,
+          "bin_upper": 0.3,
+          "count": 8055,
+          "mean_predicted_score": 0.255008,
+          "empirical_phishing_rate": 0.235009,
+          "abs_calibration_gap": 0.019999
+        },
+        {
+          "bin_index": 3,
+          "bin_lower": 0.3,
+          "bin_upper": 0.4,
+          "count": 3698,
+          "mean_predicted_score": 0.345543,
+          "empirical_phishing_rate": 0.332612,
+          "abs_calibration_gap": 0.012931
+        },
+        {
+          "bin_index": 4,
+          "bin_lower": 0.4,
+          "bin_upper": 0.5,
+          "count": 1882,
+          "mean_predicted_score": 0.443872,
+          "empirical_phishing_rate": 0.460149,
+          "abs_calibration_gap": 0.016276
+        },
+        {
+          "bin_index": 5,
+          "bin_lower": 0.5,
+          "bin_upper": 0.6,
+          "count": 1498,
+          "mean_predicted_score": 0.540934,
+          "empirical_phishing_rate": 0.608812,
+          "abs_calibration_gap": 0.067878
+        },
+        {
+          "bin_index": 6,
+          "bin_lower": 0.6,
+          "bin_upper": 0.7,
+          "count": 1363,
+          "mean_predicted_score": 0.648593,
+          "empirical_phishing_rate": 0.708731,
+          "abs_calibration_gap": 0.060138
+        },
+        {
+          "bin_index": 7,
+          "bin_lower": 0.7,
+          "bin_upper": 0.8,
+          "count": 1134,
+          "mean_predicted_score": 0.751878,
+          "empirical_phishing_rate": 0.855379,
+          "abs_calibration_gap": 0.103501
+        },
+        {
+          "bin_index": 8,
+          "bin_lower": 0.8,
+          "bin_upper": 0.9,
+          "count": 1576,
+          "mean_predicted_score": 0.850071,
+          "empirical_phishing_rate": 0.923858,
+          "abs_calibration_gap": 0.073787
+        },
+        {
+          "bin_index": 9,
+          "bin_lower": 0.9,
+          "bin_upper": 1.0,
+          "count": 32936,
+          "mean_predicted_score": 0.989997,
+          "empirical_phishing_rate": 0.980447,
+          "abs_calibration_gap": 0.00955
+        }
+      ],
+      "per_source_calibration": {
+        "mendeley_phishing_2024_combined": {
+          "count": 86804,
+          "empirical_phishing_rate": 0.206546,
+          "mean_predicted_score": 0.22109,
+          "brier_score": 0.028894,
+          "log_loss": 0.178876,
+          "ece_uniform_10bin": 0.014846
+        },
+        "mendeley_phishing_2024_phishing_only": {
+          "count": 7011,
+          "empirical_phishing_rate": 1.0,
+          "mean_predicted_score": 0.793615,
+          "brier_score": 0.181466,
+          "log_loss": null,
+          "ece_uniform_10bin": 0.206385
+        },
+        "uci_967_phiusiil": {
+          "count": 41016,
+          "empirical_phishing_rate": 0.51458,
+          "mean_predicted_score": 0.456887,
+          "brier_score": 0.13504,
+          "log_loss": 0.742533,
+          "ece_uniform_10bin": 0.066994
+        }
+      },
+      "interpretation_warning": "Raw classifier scores reflect training benchmark prevalence (~34.6% phishing), NOT real-world browsing prevalence. Do not interpret raw scores as true real-world probabilities."
+    },
+    "naive_bayes": {
+      "applicable": true,
+      "score_type": "probability",
+      "calibration_applied": false,
+      "binning_method": "10-bin uniform [0.0, 1.0] (plus quantile-bin sensitivity check)",
+      "brier_score": 0.223974,
+      "log_loss": 3.061258,
+      "ece_uniform_10bin": 0.22368,
+      "ece_quantile_10bin": 0.192423,
+      "mean_predicted_score": 0.149086,
+      "empirical_phishing_rate": 0.341509,
+      "reliability_bins": [
+        {
+          "bin_index": 0,
+          "bin_lower": 0.0,
+          "bin_upper": 0.1,
+          "count": 113241,
+          "mean_predicted_score": 0.000695,
+          "empirical_phishing_rate": 0.241185,
+          "abs_calibration_gap": 0.24049
+        },
+        {
+          "bin_index": 1,
+          "bin_lower": 0.1,
+          "bin_upper": 0.2,
+          "count": 483,
+          "mean_predicted_score": 0.146729,
+          "empirical_phishing_rate": 0.724638,
+          "abs_calibration_gap": 0.577909
+        },
+        {
+          "bin_index": 2,
+          "bin_lower": 0.2,
+          "bin_upper": 0.3,
+          "count": 430,
+          "mean_predicted_score": 0.246057,
+          "empirical_phishing_rate": 0.655814,
+          "abs_calibration_gap": 0.409757
+        },
+        {
+          "bin_index": 3,
+          "bin_lower": 0.3,
+          "bin_upper": 0.4,
+          "count": 243,
+          "mean_predicted_score": 0.348074,
+          "empirical_phishing_rate": 0.744856,
+          "abs_calibration_gap": 0.396782
+        },
+        {
+          "bin_index": 4,
+          "bin_lower": 0.4,
+          "bin_upper": 0.5,
+          "count": 238,
+          "mean_predicted_score": 0.450809,
+          "empirical_phishing_rate": 0.840336,
+          "abs_calibration_gap": 0.389528
+        },
+        {
+          "bin_index": 5,
+          "bin_lower": 0.5,
+          "bin_upper": 0.6,
+          "count": 217,
+          "mean_predicted_score": 0.552323,
+          "empirical_phishing_rate": 0.788018,
+          "abs_calibration_gap": 0.235695
+        },
+        {
+          "bin_index": 6,
+          "bin_lower": 0.6,
+          "bin_upper": 0.7,
+          "count": 309,
+          "mean_predicted_score": 0.655629,
+          "empirical_phishing_rate": 0.747573,
+          "abs_calibration_gap": 0.091944
+        },
+        {
+          "bin_index": 7,
+          "bin_lower": 0.7,
+          "bin_upper": 0.8,
+          "count": 864,
+          "mean_predicted_score": 0.77146,
+          "empirical_phishing_rate": 0.880787,
+          "abs_calibration_gap": 0.109327
+        },
+        {
+          "bin_index": 8,
+          "bin_lower": 0.8,
+          "bin_upper": 0.9,
+          "count": 514,
+          "mean_predicted_score": 0.851627,
+          "empirical_phishing_rate": 0.801556,
+          "abs_calibration_gap": 0.050071
+        },
+        {
+          "bin_index": 9,
+          "bin_lower": 0.9,
+          "bin_upper": 1.0,
+          "count": 18292,
+          "mean_predicted_score": 0.99647,
+          "empirical_phishing_rate": 0.882681,
+          "abs_calibration_gap": 0.113789
+        }
+      ],
+      "per_source_calibration": {
+        "mendeley_phishing_2024_combined": {
+          "count": 86804,
+          "empirical_phishing_rate": 0.206546,
+          "mean_predicted_score": 0.112659,
+          "brier_score": 0.143482,
+          "log_loss": 1.886426,
+          "ece_uniform_10bin": 0.141348
+        },
+        "mendeley_phishing_2024_phishing_only": {
+          "count": 7011,
+          "empirical_phishing_rate": 1.0,
+          "mean_predicted_score": 0.229601,
+          "brier_score": 0.76245,
+          "log_loss": null,
+          "ece_uniform_10bin": 0.770399
+        },
+        "uci_967_phiusiil": {
+          "count": 41016,
+          "empirical_phishing_rate": 0.51458,
+          "mean_predicted_score": 0.212414,
+          "brier_score": 0.30228,
+          "log_loss": 4.196201,
+          "ece_uniform_10bin": 0.306984
+        }
+      },
+      "interpretation_warning": "Raw classifier scores reflect training benchmark prevalence (~34.6% phishing), NOT real-world browsing prevalence. Do not interpret raw scores as true real-world probabilities."
+    },
+    "svm": {
+      "applicable": false,
+      "score_type": "decision_margin",
+      "calibration_applied": false,
+      "note": "Raw LinearSVC outputs are signed hyperplane margins, not calibrated probabilities. Probability calibration metrics (Brier, Log loss, ECE) are intentionally omitted rather than treating raw margins as probabilities."
+    }
+  },
+  "test": {
+    "logistic_regression": {
+      "applicable": true,
+      "score_type": "probability",
+      "calibration_applied": false,
+      "binning_method": "10-bin uniform [0.0, 1.0] (plus quantile-bin sensitivity check)",
+      "brier_score": 0.079618,
+      "log_loss": 0.291222,
+      "ece_uniform_10bin": 0.039656,
+      "ece_quantile_10bin": 0.043924,
+      "mean_predicted_score": 0.374225,
+      "empirical_phishing_rate": 0.344738,
+      "reliability_bins": [
+        {
+          "bin_index": 0,
+          "bin_lower": 0.0,
+          "bin_upper": 0.1,
+          "count": 35237,
+          "mean_predicted_score": 0.04582,
+          "empirical_phishing_rate": 0.055964,
+          "abs_calibration_gap": 0.010144
+        },
+        {
+          "bin_index": 1,
+          "bin_lower": 0.1,
+          "bin_upper": 0.2,
+          "count": 36672,
+          "mean_predicted_score": 0.153071,
+          "empirical_phishing_rate": 0.081397,
+          "abs_calibration_gap": 0.071674
+        },
+        {
+          "bin_index": 2,
+          "bin_lower": 0.2,
+          "bin_upper": 0.3,
+          "count": 14848,
+          "mean_predicted_score": 0.23697,
+          "empirical_phishing_rate": 0.153152,
+          "abs_calibration_gap": 0.083818
+        },
+        {
+          "bin_index": 3,
+          "bin_lower": 0.3,
+          "bin_upper": 0.4,
+          "count": 4067,
+          "mean_predicted_score": 0.346304,
+          "empirical_phishing_rate": 0.273174,
+          "abs_calibration_gap": 0.073129
+        },
+        {
+          "bin_index": 4,
+          "bin_lower": 0.4,
+          "bin_upper": 0.5,
+          "count": 2817,
+          "mean_predicted_score": 0.445796,
+          "empirical_phishing_rate": 0.329783,
+          "abs_calibration_gap": 0.116013
+        },
+        {
+          "bin_index": 5,
+          "bin_lower": 0.5,
+          "bin_upper": 0.6,
+          "count": 1961,
+          "mean_predicted_score": 0.550042,
+          "empirical_phishing_rate": 0.534421,
+          "abs_calibration_gap": 0.015621
+        },
+        {
+          "bin_index": 6,
+          "bin_lower": 0.6,
+          "bin_upper": 0.7,
+          "count": 2028,
+          "mean_predicted_score": 0.652181,
+          "empirical_phishing_rate": 0.658777,
+          "abs_calibration_gap": 0.006596
+        },
+        {
+          "bin_index": 7,
+          "bin_lower": 0.7,
+          "bin_upper": 0.8,
+          "count": 2507,
+          "mean_predicted_score": 0.750047,
+          "empirical_phishing_rate": 0.808935,
+          "abs_calibration_gap": 0.058888
+        },
+        {
+          "bin_index": 8,
+          "bin_lower": 0.8,
+          "bin_upper": 0.9,
+          "count": 4286,
+          "mean_predicted_score": 0.856679,
+          "empirical_phishing_rate": 0.894074,
+          "abs_calibration_gap": 0.037394
+        },
+        {
+          "bin_index": 9,
+          "bin_lower": 0.9,
+          "bin_upper": 1.0,
+          "count": 29055,
+          "mean_predicted_score": 0.983884,
+          "empirical_phishing_rate": 0.980898,
+          "abs_calibration_gap": 0.002986
+        }
+      ],
+      "per_source_calibration": {
+        "mendeley_phishing_2024_combined": {
+          "count": 84977,
+          "empirical_phishing_rate": 0.20349,
+          "mean_predicted_score": 0.280522,
+          "brier_score": 0.059139,
+          "log_loss": 0.232131,
+          "ece_uniform_10bin": 0.077032
+        },
+        "mendeley_phishing_2024_phishing_only": {
+          "count": 10014,
+          "empirical_phishing_rate": 1.0,
+          "mean_predicted_score": 0.910693,
+          "brier_score": 0.044239,
+          "log_loss": null,
+          "ece_uniform_10bin": 0.089307
+        },
+        "uci_967_phiusiil": {
+          "count": 38487,
+          "empirical_phishing_rate": 0.486112,
+          "mean_predicted_score": 0.441532,
+          "brier_score": 0.134038,
+          "log_loss": 0.460097,
+          "ece_uniform_10bin": 0.064836
+        }
+      },
+      "interpretation_warning": "Raw classifier scores reflect training benchmark prevalence (~34.6% phishing), NOT real-world browsing prevalence. Do not interpret raw scores as true real-world probabilities."
+    },
+    "decision_tree": {
+      "applicable": true,
+      "score_type": "probability",
+      "calibration_applied": false,
+      "binning_method": "10-bin uniform [0.0, 1.0] (plus quantile-bin sensitivity check)",
+      "brier_score": 0.06065,
+      "log_loss": 0.229762,
+      "ece_uniform_10bin": 0.034067,
+      "ece_quantile_10bin": 0.036859,
+      "mean_predicted_score": 0.378761,
+      "empirical_phishing_rate": 0.344738,
+      "reliability_bins": [
+        {
+          "bin_index": 0,
+          "bin_lower": 0.0,
+          "bin_upper": 0.1,
+          "count": 58040,
+          "mean_predicted_score": 0.019906,
+          "empirical_phishing_rate": 0.019917,
+          "abs_calibration_gap": 1.1e-05
+        },
+        {
+          "bin_index": 1,
+          "bin_lower": 0.1,
+          "bin_upper": 0.2,
+          "count": 18511,
+          "mean_predicted_score": 0.143617,
+          "empirical_phishing_rate": 0.131922,
+          "abs_calibration_gap": 0.011695
+        },
+        {
+          "bin_index": 2,
+          "bin_lower": 0.2,
+          "bin_upper": 0.3,
+          "count": 6215,
+          "mean_predicted_score": 0.250888,
+          "empirical_phishing_rate": 0.14819,
+          "abs_calibration_gap": 0.102698
+        },
+        {
+          "bin_index": 3,
+          "bin_lower": 0.3,
+          "bin_upper": 0.4,
+          "count": 2119,
+          "mean_predicted_score": 0.340109,
+          "empirical_phishing_rate": 0.282681,
+          "abs_calibration_gap": 0.057428
+        },
+        {
+          "bin_index": 4,
+          "bin_lower": 0.4,
+          "bin_upper": 0.5,
+          "count": 1390,
+          "mean_predicted_score": 0.444288,
+          "empirical_phishing_rate": 0.366906,
+          "abs_calibration_gap": 0.077382
+        },
+        {
+          "bin_index": 5,
+          "bin_lower": 0.5,
+          "bin_upper": 0.6,
+          "count": 1054,
+          "mean_predicted_score": 0.554267,
+          "empirical_phishing_rate": 0.513283,
+          "abs_calibration_gap": 0.040984
+        },
+        {
+          "bin_index": 6,
+          "bin_lower": 0.6,
+          "bin_upper": 0.7,
+          "count": 6132,
+          "mean_predicted_score": 0.627359,
+          "empirical_phishing_rate": 0.122635,
+          "abs_calibration_gap": 0.504724
+        },
+        {
+          "bin_index": 7,
+          "bin_lower": 0.7,
+          "bin_upper": 0.8,
+          "count": 1055,
+          "mean_predicted_score": 0.744728,
+          "empirical_phishing_rate": 0.746919,
+          "abs_calibration_gap": 0.002192
+        },
+        {
+          "bin_index": 8,
+          "bin_lower": 0.8,
+          "bin_upper": 0.9,
+          "count": 1269,
+          "mean_predicted_score": 0.852477,
+          "empirical_phishing_rate": 0.829787,
+          "abs_calibration_gap": 0.02269
+        },
+        {
+          "bin_index": 9,
+          "bin_lower": 0.9,
+          "bin_upper": 1.0,
+          "count": 37693,
+          "mean_predicted_score": 0.996106,
+          "empirical_phishing_rate": 0.988327,
+          "abs_calibration_gap": 0.007779
+        }
+      ],
+      "per_source_calibration": {
+        "mendeley_phishing_2024_combined": {
+          "count": 84977,
+          "empirical_phishing_rate": 0.20349,
+          "mean_predicted_score": 0.265606,
+          "brier_score": 0.051465,
+          "log_loss": 0.211535,
+          "ece_uniform_10bin": 0.062116
+        },
+        "mendeley_phishing_2024_phishing_only": {
+          "count": 10014,
+          "empirical_phishing_rate": 1.0,
+          "mean_predicted_score": 0.973662,
+          "brier_score": 0.016591,
+          "log_loss": null,
+          "ece_uniform_10bin": 0.026338
+        },
+        "uci_967_phiusiil": {
+          "count": 38487,
+          "empirical_phishing_rate": 0.486112,
+          "mean_predicted_score": 0.473811,
+          "brier_score": 0.092393,
+          "log_loss": 0.313239,
+          "ece_uniform_10bin": 0.014762
+        }
+      },
+      "interpretation_warning": "Raw classifier scores reflect training benchmark prevalence (~34.6% phishing), NOT real-world browsing prevalence. Do not interpret raw scores as true real-world probabilities."
+    },
+    "random_forest": {
+      "applicable": true,
+      "score_type": "probability",
+      "calibration_applied": false,
+      "binning_method": "10-bin uniform [0.0, 1.0] (plus quantile-bin sensitivity check)",
+      "brier_score": 0.04427,
+      "log_loss": 0.163661,
+      "ece_uniform_10bin": 0.027959,
+      "ece_quantile_10bin": 0.026955,
+      "mean_predicted_score": 0.360927,
+      "empirical_phishing_rate": 0.344738,
+      "reliability_bins": [
+        {
+          "bin_index": 0,
+          "bin_lower": 0.0,
+          "bin_upper": 0.1,
+          "count": 53824,
+          "mean_predicted_score": 0.031128,
+          "empirical_phishing_rate": 0.014139,
+          "abs_calibration_gap": 0.016989
+        },
+        {
+          "bin_index": 1,
+          "bin_lower": 0.1,
+          "bin_upper": 0.2,
+          "count": 29197,
+          "mean_predicted_score": 0.144978,
+          "empirical_phishing_rate": 0.089358,
+          "abs_calibration_gap": 0.055619
+        },
+        {
+          "bin_index": 2,
+          "bin_lower": 0.2,
+          "bin_upper": 0.3,
+          "count": 4960,
+          "mean_predicted_score": 0.246325,
+          "empirical_phishing_rate": 0.185081,
+          "abs_calibration_gap": 0.061244
+        },
+        {
+          "bin_index": 3,
+          "bin_lower": 0.3,
+          "bin_upper": 0.4,
+          "count": 2186,
+          "mean_predicted_score": 0.345259,
+          "empirical_phishing_rate": 0.317932,
+          "abs_calibration_gap": 0.027327
+        },
+        {
+          "bin_index": 4,
+          "bin_lower": 0.4,
+          "bin_upper": 0.5,
+          "count": 1586,
+          "mean_predicted_score": 0.449264,
+          "empirical_phishing_rate": 0.421185,
+          "abs_calibration_gap": 0.028078
+        },
+        {
+          "bin_index": 5,
+          "bin_lower": 0.5,
+          "bin_upper": 0.6,
+          "count": 1357,
+          "mean_predicted_score": 0.552665,
+          "empirical_phishing_rate": 0.579219,
+          "abs_calibration_gap": 0.026554
+        },
+        {
+          "bin_index": 6,
+          "bin_lower": 0.6,
+          "bin_upper": 0.7,
+          "count": 1161,
+          "mean_predicted_score": 0.649427,
+          "empirical_phishing_rate": 0.752799,
+          "abs_calibration_gap": 0.103373
+        },
+        {
+          "bin_index": 7,
+          "bin_lower": 0.7,
+          "bin_upper": 0.8,
+          "count": 1483,
+          "mean_predicted_score": 0.758025,
+          "empirical_phishing_rate": 0.874579,
+          "abs_calibration_gap": 0.116554
+        },
+        {
+          "bin_index": 8,
+          "bin_lower": 0.8,
+          "bin_upper": 0.9,
+          "count": 2602,
+          "mean_predicted_score": 0.853153,
+          "empirical_phishing_rate": 0.938893,
+          "abs_calibration_gap": 0.08574
+        },
+        {
+          "bin_index": 9,
+          "bin_lower": 0.9,
+          "bin_upper": 1.0,
+          "count": 35122,
+          "mean_predicted_score": 0.988852,
+          "empirical_phishing_rate": 0.995501,
+          "abs_calibration_gap": 0.006649
+        }
+      ],
+      "per_source_calibration": {
+        "mendeley_phishing_2024_combined": {
+          "count": 84977,
+          "empirical_phishing_rate": 0.20349,
+          "mean_predicted_score": 0.242723,
+          "brier_score": 0.026171,
+          "log_loss": 0.112997,
+          "ece_uniform_10bin": 0.039805
+        },
+        "mendeley_phishing_2024_phishing_only": {
+          "count": 10014,
+          "empirical_phishing_rate": 1.0,
+          "mean_predicted_score": 0.956462,
+          "brier_score": 0.018684,
+          "log_loss": null,
+          "ece_uniform_10bin": 0.043538
+        },
+        "uci_967_phiusiil": {
+          "count": 38487,
+          "empirical_phishing_rate": 0.486112,
+          "mean_predicted_score": 0.466963,
+          "brier_score": 0.09089,
+          "log_loss": 0.30018,
+          "ece_uniform_10bin": 0.023219
+        }
+      },
+      "interpretation_warning": "Raw classifier scores reflect training benchmark prevalence (~34.6% phishing), NOT real-world browsing prevalence. Do not interpret raw scores as true real-world probabilities."
+    },
+    "knn": {
+      "applicable": true,
+      "score_type": "probability",
+      "calibration_applied": false,
+      "binning_method": "10-bin uniform [0.0, 1.0] (plus quantile-bin sensitivity check)",
+      "brier_score": 0.067892,
+      "log_loss": 0.37493,
+      "ece_uniform_10bin": 0.038526,
+      "ece_quantile_10bin": 0.036073,
+      "mean_predicted_score": 0.360677,
+      "empirical_phishing_rate": 0.344738,
+      "reliability_bins": [
+        {
+          "bin_index": 0,
+          "bin_lower": 0.0,
+          "bin_upper": 0.1,
+          "count": 58014,
+          "mean_predicted_score": 0.019864,
+          "empirical_phishing_rate": 0.0428,
+          "abs_calibration_gap": 0.022936
+        },
+        {
+          "bin_index": 1,
+          "bin_lower": 0.1,
+          "bin_upper": 0.2,
+          "count": 14625,
+          "mean_predicted_score": 0.152096,
+          "empirical_phishing_rate": 0.116718,
+          "abs_calibration_gap": 0.035378
+        },
+        {
+          "bin_index": 2,
+          "bin_lower": 0.2,
+          "bin_upper": 0.3,
+          "count": 11338,
+          "mean_predicted_score": 0.253178,
+          "empirical_phishing_rate": 0.138384,
+          "abs_calibration_gap": 0.114793
+        },
+        {
+          "bin_index": 3,
+          "bin_lower": 0.3,
+          "bin_upper": 0.4,
+          "count": 4645,
+          "mean_predicted_score": 0.352033,
+          "empirical_phishing_rate": 0.237029,
+          "abs_calibration_gap": 0.115004
+        },
+        {
+          "bin_index": 4,
+          "bin_lower": 0.4,
+          "bin_upper": 0.5,
+          "count": 3908,
+          "mean_predicted_score": 0.44132,
+          "empirical_phishing_rate": 0.253582,
+          "abs_calibration_gap": 0.187737
+        },
+        {
+          "bin_index": 5,
+          "bin_lower": 0.5,
+          "bin_upper": 0.6,
+          "count": 2128,
+          "mean_predicted_score": 0.539027,
+          "empirical_phishing_rate": 0.445959,
+          "abs_calibration_gap": 0.093069
+        },
+        {
+          "bin_index": 6,
+          "bin_lower": 0.6,
+          "bin_upper": 0.7,
+          "count": 1613,
+          "mean_predicted_score": 0.647635,
+          "empirical_phishing_rate": 0.635462,
+          "abs_calibration_gap": 0.012173
+        },
+        {
+          "bin_index": 7,
+          "bin_lower": 0.7,
+          "bin_upper": 0.8,
+          "count": 1362,
+          "mean_predicted_score": 0.749403,
+          "empirical_phishing_rate": 0.816446,
+          "abs_calibration_gap": 0.067044
+        },
+        {
+          "bin_index": 8,
+          "bin_lower": 0.8,
+          "bin_upper": 0.9,
+          "count": 1551,
+          "mean_predicted_score": 0.848785,
+          "empirical_phishing_rate": 0.903933,
+          "abs_calibration_gap": 0.055148
+        },
+        {
+          "bin_index": 9,
+          "bin_lower": 0.9,
+          "bin_upper": 1.0,
+          "count": 34294,
+          "mean_predicted_score": 0.991615,
+          "empirical_phishing_rate": 0.981979,
+          "abs_calibration_gap": 0.009636
+        }
+      ],
+      "per_source_calibration": {
+        "mendeley_phishing_2024_combined": {
+          "count": 84977,
+          "empirical_phishing_rate": 0.20349,
+          "mean_predicted_score": 0.252348,
+          "brier_score": 0.045519,
+          "log_loss": 0.236831,
+          "ece_uniform_10bin": 0.048857
+        },
+        "mendeley_phishing_2024_phishing_only": {
+          "count": 10014,
+          "empirical_phishing_rate": 1.0,
+          "mean_predicted_score": 0.928253,
+          "brier_score": 0.039934,
+          "log_loss": null,
+          "ece_uniform_10bin": 0.071747
+        },
+        "uci_967_phiusiil": {
+          "count": 38487,
+          "empirical_phishing_rate": 0.486112,
+          "mean_predicted_score": 0.452184,
+          "brier_score": 0.124564,
+          "log_loss": 0.719917,
+          "ece_uniform_10bin": 0.060986
+        }
+      },
+      "interpretation_warning": "Raw classifier scores reflect training benchmark prevalence (~34.6% phishing), NOT real-world browsing prevalence. Do not interpret raw scores as true real-world probabilities."
+    },
+    "naive_bayes": {
+      "applicable": true,
+      "score_type": "probability",
+      "calibration_applied": false,
+      "binning_method": "10-bin uniform [0.0, 1.0] (plus quantile-bin sensitivity check)",
+      "brier_score": 0.229971,
+      "log_loss": 3.139808,
+      "ece_uniform_10bin": 0.228326,
+      "ece_quantile_10bin": 0.189613,
+      "mean_predicted_score": 0.155126,
+      "empirical_phishing_rate": 0.344738,
+      "reliability_bins": [
+        {
+          "bin_index": 0,
+          "bin_lower": 0.0,
+          "bin_upper": 0.1,
+          "count": 111675,
+          "mean_predicted_score": 0.001139,
+          "empirical_phishing_rate": 0.246653,
+          "abs_calibration_gap": 0.245514
+        },
+        {
+          "bin_index": 1,
+          "bin_lower": 0.1,
+          "bin_upper": 0.2,
+          "count": 416,
+          "mean_predicted_score": 0.146969,
+          "empirical_phishing_rate": 0.639423,
+          "abs_calibration_gap": 0.492454
+        },
+        {
+          "bin_index": 2,
+          "bin_lower": 0.2,
+          "bin_upper": 0.3,
+          "count": 245,
+          "mean_predicted_score": 0.248269,
+          "empirical_phishing_rate": 0.608163,
+          "abs_calibration_gap": 0.359895
+        },
+        {
+          "bin_index": 3,
+          "bin_lower": 0.3,
+          "bin_upper": 0.4,
+          "count": 189,
+          "mean_predicted_score": 0.350837,
+          "empirical_phishing_rate": 0.650794,
+          "abs_calibration_gap": 0.299957
+        },
+        {
+          "bin_index": 4,
+          "bin_lower": 0.4,
+          "bin_upper": 0.5,
+          "count": 234,
+          "mean_predicted_score": 0.450789,
+          "empirical_phishing_rate": 0.739316,
+          "abs_calibration_gap": 0.288528
+        },
+        {
+          "bin_index": 5,
+          "bin_lower": 0.5,
+          "bin_upper": 0.6,
+          "count": 252,
+          "mean_predicted_score": 0.549566,
+          "empirical_phishing_rate": 0.674603,
+          "abs_calibration_gap": 0.125037
+        },
+        {
+          "bin_index": 6,
+          "bin_lower": 0.6,
+          "bin_upper": 0.7,
+          "count": 310,
+          "mean_predicted_score": 0.649852,
+          "empirical_phishing_rate": 0.716129,
+          "abs_calibration_gap": 0.066278
+        },
+        {
+          "bin_index": 7,
+          "bin_lower": 0.7,
+          "bin_upper": 0.8,
+          "count": 295,
+          "mean_predicted_score": 0.753336,
+          "empirical_phishing_rate": 0.772881,
+          "abs_calibration_gap": 0.019545
+        },
+        {
+          "bin_index": 8,
+          "bin_lower": 0.8,
+          "bin_upper": 0.9,
+          "count": 524,
+          "mean_predicted_score": 0.852633,
+          "empirical_phishing_rate": 0.746183,
+          "abs_calibration_gap": 0.10645
+        },
+        {
+          "bin_index": 9,
+          "bin_lower": 0.9,
+          "bin_upper": 1.0,
+          "count": 19338,
+          "mean_predicted_score": 0.996789,
+          "empirical_phishing_rate": 0.866067,
+          "abs_calibration_gap": 0.130722
+        }
+      ],
+      "per_source_calibration": {
+        "mendeley_phishing_2024_combined": {
+          "count": 84977,
+          "empirical_phishing_rate": 0.20349,
+          "mean_predicted_score": 0.111382,
+          "brier_score": 0.154414,
+          "log_loss": 2.104865,
+          "ece_uniform_10bin": 0.151323
+        },
+        "mendeley_phishing_2024_phishing_only": {
+          "count": 10014,
+          "empirical_phishing_rate": 1.0,
+          "mean_predicted_score": 0.390983,
+          "brier_score": 0.602507,
+          "log_loss": null,
+          "ece_uniform_10bin": 0.609017
+        },
+        "uci_967_phiusiil": {
+          "count": 38487,
+          "empirical_phishing_rate": 0.486112,
+          "mean_predicted_score": 0.19034,
+          "brier_score": 0.299865,
+          "log_loss": 4.178718,
+          "ece_uniform_10bin": 0.301884
+        }
+      },
+      "interpretation_warning": "Raw classifier scores reflect training benchmark prevalence (~34.6% phishing), NOT real-world browsing prevalence. Do not interpret raw scores as true real-world probabilities."
+    },
+    "svm": {
+      "applicable": false,
+      "score_type": "decision_margin",
+      "calibration_applied": false,
+      "note": "Raw LinearSVC outputs are signed hyperplane margins, not calibrated probabilities. Probability calibration metrics (Brier, Log loss, ECE) are intentionally omitted rather than treating raw margins as probabilities."
+    }
+  }
+}

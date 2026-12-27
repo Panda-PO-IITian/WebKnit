@@ -1,0 +1,7 @@
+cluster_id,cluster_label,record_count,share_pct,unique_registrable_domains,legitimate_count,phishing_count,legitimate_pct,phishing_pct,mean_url_length,mean_hostname_length,mean_path_length,mean_query_length,mean_subdomain_count,mean_subdomain_to_host_ratio,mean_hostname_digit_count,mean_url_digit_ratio,mean_hostname_hyphen_count,mean_url_entropy,mean_suspicious_keyword_count,mean_is_ip_host,mean_has_hex_or_long_encoded_run
+0,Cluster 0,9133,91.33,9133,6674,2459,73.08,26.92,27.4726,19.1979,7.6307,0.6063,0.9008,0.1534,0.1141,0.0187,0.107,3.6272,0.0,0.0,0.0
+1,Cluster 1,46,0.46,46,0,46,0.0,100.0,26.8261,13.1304,12.6957,0.9348,0.0,0.0,10.1304,0.4466,0.0,3.7868,0.0,1.0,0.0
+2,Cluster 2,150,1.5,150,2,148,1.33,98.67,46.4667,17.3667,27.9133,1.0467,0.2667,0.0511,0.0933,0.0141,0.1,4.1323,1.0,0.0,0.0
+3,Cluster 3,25,0.25,25,0,25,0.0,100.0,18.16,12.56,0.64,0.0,0.0,0.0,9.56,0.7525,0.0,3.1314,0.0,1.0,0.0
+4,Cluster 4,17,0.17,17,17,0,100.0,0.0,22.9412,22.8824,0.0588,0.0,1.0,0.1337,0.2353,0.0125,0.0,3.5126,0.0,0.0,0.0
+-1,Noise (-1),629,6.29,629,119,510,18.92,81.08,84.8744,24.2337,35.5056,24.5246,0.9889,0.2085,1.7583,0.1377,0.5644,4.3893,0.4054,0.0207,0.2051

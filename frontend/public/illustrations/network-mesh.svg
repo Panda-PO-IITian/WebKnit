@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" fill="none" aria-hidden="true">
+  <defs>
+    <linearGradient id="meshLine" x1="0" y1="0" x2="640" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#356DF3" stop-opacity="0.22" />
+      <stop offset="50%" stop-color="#20B8D4" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#356DF3" stop-opacity="0.06" />
+    </linearGradient>
+  </defs>
+  <g stroke="url(#meshLine)" stroke-width="1.25">
+    <path d="M40 180 L140 80 L260 120 L380 55 L500 110 L600 45" />
+    <path d="M90 210 L210 155 L330 180 L450 135 L580 175" />
+    <path d="M140 80 L210 155 L260 120 L330 180 L380 55 L450 135 L500 110" />
+  </g>
+  <g fill="#356DF3" fill-opacity="0.28">
+    <circle cx="140" cy="80" r="4" />
+    <circle cx="260" cy="120" r="5" />
+    <circle cx="380" cy="55" r="4.5" />
+    <circle cx="500" cy="110" r="4" />
+    <circle cx="210" cy="155" r="3.5" />
+    <circle cx="330" cy="180" r="4" />
+    <circle cx="450" cy="135" r="3.5" />
+  </g>
+  <g fill="#20B8D4" fill-opacity="0.32">
+    <circle cx="40" cy="180" r="3" />
+    <circle cx="600" cy="45" r="3.5" />
+    <circle cx="580" cy="175" r="3" />
+  </g>
+</svg>

@@ -1,0 +1,193 @@
+{
+  "schema_version": "1.0",
+  "registry_name": "WebKnit Brand Candidates Review Queue (Non-Active)",
+  "registry_version": "1.0.0",
+  "last_updated": "2026-11-20",
+  "usage_warning": "NON-ACTIVE REVIEW QUEUE. Entries in this file MUST NEVER be loaded by OfficialDomainMatcher or presented as verified official domains in the public application.",
+  "pending_domains_for_existing_brands": [
+    {
+      "brand_id": "telegram",
+      "candidate_hostname": "t.me",
+      "verification_status": "pending_review",
+      "reason": "Official Telegram shortlink domain, but paths point to arbitrary user-created channels, bots, and groups; requires explicit UGC/redirect scoping policy before deciding whether to classify as verified or shared-link infrastructure.",
+      "reviewed_at": "2026-11-20"
+    },
+    {
+      "brand_id": "discord",
+      "candidate_hostname": "discord.gg",
+      "verification_status": "pending_review",
+      "reason": "Official Discord invite shortlink domain, heavily abused to funnel users into attacker-controlled Discord servers; requires separate invite-link trust policy.",
+      "reviewed_at": "2026-11-20"
+    },
+    {
+      "brand_id": "valve_steam",
+      "candidate_hostname": "s.team",
+      "verification_status": "pending_review",
+      "reason": "Shortlink domain used for user-generated Steam invites; requires separate shortlink scoping.",
+      "reviewed_at": "2026-11-20"
+    },
+    {
+      "brand_id": "microsoft",
+      "candidate_hostname": "aka.ms",
+      "verification_status": "pending_review",
+      "reason": "Official Microsoft URL shortener; held for explicit redirect-target verification policy in Block 8.",
+      "reviewed_at": "2026-11-20"
+    },
+    {
+      "brand_id": "airtel",
+      "candidate_hostname": "airtel.com",
+      "verification_status": "pending_review",
+      "reason": "Global Bharti Airtel corporate domain; requires direct corporate legal confirmation separate from consumer portal airtel.in.",
+      "reviewed_at": "2026-11-20"
+    },
+    {
+      "brand_id": "vodafone_idea_vi",
+      "candidate_hostname": "vodafoneidea.com",
+      "verification_status": "pending_review",
+      "reason": "Corporate email/company domain mentioned in support contacts; pending standalone corporate portal verification separate from consumer myvi.in.",
+      "reviewed_at": "2026-11-20"
+    },
+    {
+      "brand_id": "pnb",
+      "candidate_hostname": "netpnb.com",
+      "verification_status": "pending_review",
+      "reason": "Legacy PNB internet banking domain; pending direct confirmation of post-.bank.in active status vs deprecation.",
+      "reviewed_at": "2026-11-20"
+    },
+    {
+      "brand_id": "bank_of_baroda",
+      "candidate_hostname": "bobibanking.com",
+      "verification_status": "pending_review",
+      "reason": "Legacy Bank of Baroda netbanking domain; pending direct post-.bank.in confirmation.",
+      "reviewed_at": "2026-11-20"
+    },
+    {
+      "brand_id": "union_bank_of_india",
+      "candidate_hostname": "unionbankonline.co.in",
+      "verification_status": "pending_review",
+      "reason": "Legacy Union Bank netbanking domain; pending direct post-.bank.in confirmation.",
+      "reviewed_at": "2026-11-20"
+    },
+    {
+      "brand_id": "irctc",
+      "candidate_hostname": "irctctourism.com",
+      "verification_status": "pending_review",
+      "reason": "Auxiliary IRCTC tourism portal; pending independent primary-source legal confirmation separate from irctc.co.in.",
+      "reviewed_at": "2026-11-20"
+    },
+    {
+      "brand_id": "visa",
+      "candidate_hostname": "visa.co.in",
+      "verification_status": "pending_review",
+      "reason": "Regional Visa India domain; pending standalone regional legal confirmation.",
+      "reviewed_at": "2026-11-20"
+    },
+    {
+      "brand_id": "amazon",
+      "candidate_hostname": "amazon.co.uk",
+      "verification_status": "pending_review",
+      "reason": "Additional regional Amazon storefront awaiting explicit regional legal verification.",
+      "reviewed_at": "2026-11-20"
+    }
+  ],
+  "unverified_candidate_organizations": [
+    {
+      "candidate_brand_id": "stripe",
+      "display_name": "Stripe",
+      "candidate_hostnames": [
+        "stripe.com"
+      ],
+      "verification_status": "unverified",
+      "reason": "Planned future international payments expansion; primary-source verification not yet executed.",
+      "added_at": "2026-11-20"
+    },
+    {
+      "candidate_brand_id": "zerodha",
+      "display_name": "Zerodha",
+      "candidate_hostnames": [
+        "zerodha.com"
+      ],
+      "verification_status": "unverified",
+      "reason": "Planned future Indian brokerage expansion; SEBI/official primary verification not yet executed.",
+      "added_at": "2026-11-20"
+    },
+    {
+      "candidate_brand_id": "epfo",
+      "display_name": "EPFO (Employees' Provident Fund Organisation)",
+      "candidate_hostnames": [
+        "epfindia.gov.in"
+      ],
+      "verification_status": "unverified",
+      "reason": "Planned future Indian government public-service expansion; primary-source verification not yet executed.",
+      "added_at": "2026-11-20"
+    },
+    {
+      "candidate_brand_id": "income_tax_india",
+      "display_name": "Income Tax Department of India",
+      "candidate_hostnames": [
+        "incometax.gov.in"
+      ],
+      "verification_status": "unverified",
+      "reason": "Planned future Indian government public-service expansion; primary-source verification not yet executed.",
+      "added_at": "2026-11-20"
+    }
+  ],
+  "rejected_from_official_brand_registry": [
+    {
+      "hostname": "github.io",
+      "associated_org": "GitHub",
+      "verification_status": "deprecated",
+      "rejection_reason": "Multi-tenant user-controlled static hosting (GitHub Pages). Routed strictly to shared_hosting_providers.json.",
+      "reviewed_at": "2026-11-20"
+    },
+    {
+      "hostname": "blogspot.com",
+      "associated_org": "Google",
+      "verification_status": "deprecated",
+      "rejection_reason": "Multi-tenant user-controlled blogging platform (Blogger). Routed strictly to shared_hosting_providers.json.",
+      "reviewed_at": "2026-11-20"
+    },
+    {
+      "hostname": "web.app",
+      "associated_org": "Google / Firebase",
+      "verification_status": "deprecated",
+      "rejection_reason": "Multi-tenant user-controlled Firebase Hosting namespace. Routed strictly to shared_hosting_providers.json.",
+      "reviewed_at": "2026-11-20"
+    },
+    {
+      "hostname": "firebaseapp.com",
+      "associated_org": "Google / Firebase",
+      "verification_status": "deprecated",
+      "rejection_reason": "Multi-tenant user-controlled Firebase Hosting legacy namespace. Routed strictly to shared_hosting_providers.json.",
+      "reviewed_at": "2026-11-20"
+    },
+    {
+      "hostname": "appspot.com",
+      "associated_org": "Google Cloud",
+      "verification_status": "deprecated",
+      "rejection_reason": "Multi-tenant Google App Engine customer namespace. Routed strictly to shared_hosting_providers.json.",
+      "reviewed_at": "2026-11-20"
+    },
+    {
+      "hostname": "s3.amazonaws.com",
+      "associated_org": "Amazon Web Services",
+      "verification_status": "deprecated",
+      "rejection_reason": "Multi-tenant customer object storage endpoint. Routed strictly to shared_hosting_providers.json.",
+      "reviewed_at": "2026-11-20"
+    },
+    {
+      "hostname": "cloudfront.net",
+      "associated_org": "Amazon Web Services",
+      "verification_status": "deprecated",
+      "rejection_reason": "Multi-tenant customer CDN edge distribution suffix. Routed strictly to shared_hosting_providers.json.",
+      "reviewed_at": "2026-11-20"
+    },
+    {
+      "hostname": "azurewebsites.net",
+      "associated_org": "Microsoft Azure",
+      "verification_status": "deprecated",
+      "rejection_reason": "Multi-tenant Azure App Service customer web app namespace. Routed strictly to shared_hosting_providers.json.",
+      "reviewed_at": "2026-11-20"
+    }
+  ]
+}

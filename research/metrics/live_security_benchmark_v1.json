@@ -1,0 +1,158 @@
+{
+  "benchmark_version": "1.0",
+  "block": 8,
+  "generated_at_utc": "2026-11-20T10:37:39.247456+00:00",
+  "methodology_note": "Measured strictly locally using real Block 3 Random Forest (v1.0.0-block3), real Block 5 Domain Intelligence, real Block 8 risk_policy_v2 synthesis, and deterministic mocked in-memory transports. Network RTT is excluded; real internet latency adds external DNS/RDAP/TLS/HTTP/provider round-trip times bounded by configured per-check timeouts (2-4s) and overall scan timeout (10s).",
+  "configured_bounds": {
+    "dns_query_timeout_seconds": 2.0,
+    "dns_total_timeout_seconds": 4.0,
+    "rdap_timeout_seconds": 4.0,
+    "tls_timeout_seconds": 3.0,
+    "http_request_timeout_seconds": 4.0,
+    "threat_intel_timeout_seconds": 4.0,
+    "overall_scan_timeout_seconds": 10.0,
+    "max_redirects": 5,
+    "html_max_wire_bytes": 524288,
+    "html_max_decompressed_bytes": 1048576,
+    "offline_max_batch_size": 20,
+    "live_max_batch_size": 5,
+    "live_check_concurrency": 2
+  },
+  "security_boundary_overhead": {
+    "destination_policy_validation": {
+      "runs": 200,
+      "min_ms": 0.0763,
+      "median_ms": 0.083,
+      "mean_ms": 0.283,
+      "p95_ms": 0.1307,
+      "max_ms": 38.2368
+    },
+    "third_party_privacy_gate": {
+      "runs": 200,
+      "min_ms": 0.01,
+      "median_ms": 0.0109,
+      "mean_ms": 0.013,
+      "p95_ms": 0.0179,
+      "max_ms": 0.1324
+    }
+  },
+  "component_software_overhead_mocked_transport": {
+    "dns_cold": {
+      "runs": 15,
+      "min_ms": 0.1793,
+      "median_ms": 0.2296,
+      "mean_ms": 0.2982,
+      "p95_ms": 0.812,
+      "max_ms": 0.812
+    },
+    "dns_cache_hit": {
+      "runs": 15,
+      "min_ms": 0.0642,
+      "median_ms": 0.078,
+      "mean_ms": 0.1031,
+      "p95_ms": 0.383,
+      "max_ms": 0.383
+    },
+    "rdap_cold": {
+      "runs": 15,
+      "min_ms": 0.2645,
+      "median_ms": 0.3317,
+      "mean_ms": 0.4464,
+      "p95_ms": 1.3397,
+      "max_ms": 1.3397
+    },
+    "rdap_cache_hit": {
+      "runs": 15,
+      "min_ms": 0.0637,
+      "median_ms": 0.0749,
+      "mean_ms": 0.0934,
+      "p95_ms": 0.3003,
+      "max_ms": 0.3003
+    },
+    "tls_cold": {
+      "runs": 15,
+      "min_ms": 0.1676,
+      "median_ms": 0.1922,
+      "mean_ms": 0.2602,
+      "p95_ms": 0.8917,
+      "max_ms": 0.8917
+    },
+    "tls_cache_hit": {
+      "runs": 15,
+      "min_ms": 0.0646,
+      "median_ms": 0.0731,
+      "mean_ms": 0.0899,
+      "p95_ms": 0.2131,
+      "max_ms": 0.2131
+    },
+    "redirect_2_hops": {
+      "runs": 15,
+      "min_ms": 0.3976,
+      "median_ms": 0.4927,
+      "mean_ms": 0.5529,
+      "p95_ms": 1.1008,
+      "max_ms": 1.1008
+    },
+    "static_html_48kib": {
+      "runs": 15,
+      "min_ms": 6.5319,
+      "median_ms": 7.1582,
+      "mean_ms": 7.4854,
+      "p95_ms": 9.6323,
+      "max_ms": 9.6323
+    },
+    "threat_intel_2_providers_cold": {
+      "runs": 15,
+      "min_ms": 0.4916,
+      "median_ms": 0.6763,
+      "mean_ms": 0.7344,
+      "p95_ms": 1.1951,
+      "max_ms": 1.1951
+    },
+    "threat_intel_2_providers_cache_hit": {
+      "runs": 15,
+      "min_ms": 0.0628,
+      "median_ms": 0.0835,
+      "mean_ms": 0.1018,
+      "p95_ms": 0.2987,
+      "max_ms": 0.2987
+    }
+  },
+  "end_to_end_scan_latency": {
+    "offline_single_scan": {
+      "runs": 10,
+      "min_ms": 55.4478,
+      "median_ms": 58.3591,
+      "mean_ms": 62.4851,
+      "p95_ms": 106.0373,
+      "max_ms": 106.0373
+    },
+    "live_all_6_checks_cold_mocked": {
+      "runs": 10,
+      "min_ms": 64.3966,
+      "median_ms": 66.9092,
+      "mean_ms": 67.4763,
+      "p95_ms": 70.8053,
+      "max_ms": 70.8053
+    },
+    "live_all_6_checks_warm_cache_mocked": {
+      "runs": 10,
+      "min_ms": 65.5528,
+      "median_ms": 66.737,
+      "mean_ms": 67.6361,
+      "p95_ms": 72.4913,
+      "max_ms": 72.4913
+    },
+    "offline_batch_20_urls_total_ms": 1304.74,
+    "offline_batch_20_succeeded": 20,
+    "live_batch_5_urls_total_ms": 379.73,
+    "live_batch_5_succeeded": 5
+  },
+  "memory_rss_mb": {
+    "before_init": 193.78,
+    "after_model_and_services_init": 309.64,
+    "after_all_benchmarks": 317.7,
+    "benchmark_delta_mb": 8.06
+  },
+  "model_load_count": 1
+}

@@ -1,0 +1,126 @@
+{
+  "dataset_id": "uci_942_rt_iot2022",
+  "official_source": "https://archive.ics.uci.edu/dataset/942/rt-iot2022",
+  "license": "CC BY 4.0",
+  "citation": "B. S. Sharmila & R. Nagapadma, Cybersecurity (2023)",
+  "zip_sha256": "bcaa24d62abbb1215be576d5cf9c02dfcb0bb7c4c2f5a00e03055afaa1ed109e",
+  "zip_sha256_verified": true,
+  "csv_sha256": "956956c09c1764584fa08acd0f6876475626bcedcd6a6b1f8c492c2e9a2089ea",
+  "raw_rows": 123117,
+  "raw_columns": 85,
+  "raw_null_values": 0,
+  "exact_duplicates_removed": 5195,
+  "deduplicated_rows": 117922,
+  "min_flow_duration_filter_sec": 0.001,
+  "rows_excluded_sub_ms_or_zero": 101779,
+  "eligible_continuous_rows": 16143,
+  "target_raw_column": "flow_duration",
+  "target_model_column": "log10_flow_duration_ms",
+  "target_unique_values": 15762,
+  "target_unique_ratio_pct": 97.64,
+  "target_raw_seconds_summary": {
+    "min": 0.001002,
+    "p25": 0.055962,
+    "median": 0.885449,
+    "p75": 29.035681,
+    "p95": 62.097982,
+    "max": 21728.3356
+  },
+  "target_log10_ms_summary": {
+    "mean": 3.0529,
+    "std": 1.3321,
+    "min": 0.0009,
+    "p25": 1.7479,
+    "median": 2.9472,
+    "p75": 4.4629,
+    "max": 7.337
+  },
+  "numeric_feature_count": 30,
+  "categorical_feature_count": 2,
+  "allowed_numeric_features": [
+    "fwd_pkts_tot",
+    "bwd_pkts_tot",
+    "fwd_data_pkts_tot",
+    "bwd_data_pkts_tot",
+    "down_up_ratio",
+    "fwd_header_size_tot",
+    "fwd_header_size_min",
+    "fwd_header_size_max",
+    "bwd_header_size_tot",
+    "bwd_header_size_min",
+    "bwd_header_size_max",
+    "flow_FIN_flag_count",
+    "flow_SYN_flag_count",
+    "flow_RST_flag_count",
+    "fwd_PSH_flag_count",
+    "bwd_PSH_flag_count",
+    "flow_ACK_flag_count",
+    "fwd_pkts_payload.min",
+    "fwd_pkts_payload.max",
+    "fwd_pkts_payload.tot",
+    "fwd_pkts_payload.avg",
+    "fwd_pkts_payload.std",
+    "bwd_pkts_payload.min",
+    "bwd_pkts_payload.max",
+    "bwd_pkts_payload.tot",
+    "bwd_pkts_payload.avg",
+    "bwd_pkts_payload.std",
+    "fwd_init_window_size",
+    "bwd_init_window_size",
+    "fwd_last_window_size"
+  ],
+  "allowed_categorical_features": [
+    "proto",
+    "service"
+  ],
+  "excluded_leakage_columns_count": 37,
+  "split_strategy": "GroupShuffleSplit(group=id.orig_p, 70/15/15, seed=42)",
+  "group_overlaps": {
+    "train_val": 0,
+    "train_test": 0,
+    "val_test": 0
+  },
+  "split_counts": {
+    "train": {
+      "rows": 11313,
+      "unique_id_orig_p": 8632,
+      "target_mean": 3.0598,
+      "target_std": 1.3331
+    },
+    "val": {
+      "rows": 2417,
+      "unique_id_orig_p": 1850,
+      "target_mean": 3.0141,
+      "target_std": 1.3234
+    },
+    "test": {
+      "rows": 2413,
+      "unique_id_orig_p": 1850,
+      "target_mean": 3.0598,
+      "target_std": 1.3365
+    }
+  },
+  "attack_type_counts": {
+    "Thing_Speak": 7565,
+    "MQTT_Publish": 4139,
+    "ARP_poisioning": 3726,
+    "DDOS_Slowloris": 438,
+    "Wipro_bulb": 207,
+    "Metasploit_Brute_Force_SSH": 34,
+    "NMAP_UDP_SCAN": 23,
+    "NMAP_FIN_SCAN": 4,
+    "NMAP_XMAS_TREE_SCAN": 4,
+    "NMAP_TCP_scan": 3
+  },
+  "service_counts": {
+    "dns": 5547,
+    "mqtt": 4132,
+    "http": 3059,
+    "ssl": 2656,
+    "-": 564,
+    "ntp": 109,
+    "irc": 28,
+    "ssh": 28,
+    "dhcp": 20
+  }
+}

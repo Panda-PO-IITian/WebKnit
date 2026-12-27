@@ -1,0 +1,1235 @@
+{
+  "schema_version": "1.0",
+  "generated_at_utc": "2026-11-19T20:04:19.008243+00:00",
+  "models": {
+    "logistic_regression": {
+      "model_name": "logistic_regression",
+      "method": "standardized_linear_coefficient_magnitude",
+      "features": [
+        {
+          "feature": "avg_hostname_label_length",
+          "coefficient": 3.648978,
+          "importance": 3.648978,
+          "direction": "increases_phishing_score"
+        },
+        {
+          "feature": "special_char_count",
+          "coefficient": -2.859062,
+          "importance": 2.859062,
+          "direction": "decreases_phishing_score"
+        },
+        {
+          "feature": "subdomain_count",
+          "coefficient": -2.448858,
+          "importance": 2.448858,
+          "direction": "decreases_phishing_score"
+        },
+        {
+          "feature": "hostname_digit_count",
+          "coefficient": 2.329875,
+          "importance": 2.329875,
+          "direction": "increases_phishing_score"
+        },
+        {
+          "feature": "registrable_domain_length",
+          "coefficient": -2.310446,
+          "importance": 2.310446,
+          "direction": "decreases_phishing_score"
+        },
+        {
+          "feature": "max_hostname_label_length",
+          "coefficient": -1.958455,
+          "importance": 1.958455,
+          "direction": "decreases_phishing_score"
+        },
+        {
+          "feature": "url_length",
+          "coefficient": 1.349193,
+          "importance": 1.349193,
+          "direction": "increases_phishing_score"
+        },
+        {
+          "feature": "hostname_label_count",
+          "coefficient": 1.314211,
+          "importance": 1.314211,
+          "direction": "increases_phishing_score"
+        },
+        {
+          "feature": "suspicious_keyword_count",
+          "coefficient": 1.181192,
+          "importance": 1.181192,
+          "direction": "increases_phishing_score"
+        },
+        {
+          "feature": "path_length",
+          "coefficient": 1.15233,
+          "importance": 1.15233,
+          "direction": "increases_phishing_score"
+        },
+        {
+          "feature": "query_param_count",
+          "coefficient": 0.869012,
+          "importance": 0.869012,
+          "direction": "increases_phishing_score"
+        },
+        {
+          "feature": "is_ip_host",
+          "coefficient": 0.803939,
+          "importance": 0.803939,
+          "direction": "increases_phishing_score"
+        },
+        {
+          "feature": "url_digit_count",
+          "coefficient": 0.781407,
+          "importance": 0.781407,
+          "direction": "increases_phishing_score"
+        },
+        {
+          "feature": "hostname_length",
+          "coefficient": 0.760431,
+          "importance": 0.760431,
+          "direction": "increases_phishing_score"
+        },
+        {
+          "feature": "hostname_hyphen_count",
+          "coefficient": 0.753968,
+          "importance": 0.753968,
+          "direction": "increases_phishing_score"
+        },
+        {
+          "feature": "fragment_length",
+          "coefficient": 0.673739,
+          "importance": 0.673739,
+          "direction": "increases_phishing_score"
+        },
+        {
+          "feature": "subdomain_to_host_ratio",
+          "coefficient": -0.576036,
+          "importance": 0.576036,
+          "direction": "decreases_phishing_score"
+        },
+        {
+          "feature": "path_to_url_ratio",
+          "coefficient": -0.563256,
+          "importance": 0.563256,
+          "direction": "decreases_phishing_score"
+        },
+        {
+          "feature": "hostname_digit_ratio",
+          "coefficient": -0.538974,
+          "importance": 0.538974,
+          "direction": "decreases_phishing_score"
+        },
+        {
+          "feature": "query_length",
+          "coefficient": 0.49751,
+          "importance": 0.49751,
+          "direction": "increases_phishing_score"
+        },
+        {
+          "feature": "at_symbol_count",
+          "coefficient": 0.423149,
+          "importance": 0.423149,
+          "direction": "increases_phishing_score"
+        },
+        {
+          "feature": "is_known_shortener",
+          "coefficient": 0.411727,
+          "importance": 0.411727,
+          "direction": "increases_phishing_score"
+        },
+        {
+          "feature": "percent_encoded_count",
+          "coefficient": 0.324371,
+          "importance": 0.324371,
+          "direction": "increases_phishing_score"
+        },
+        {
+          "feature": "hostname_entropy",
+          "coefficient": 0.323098,
+          "importance": 0.323098,
+          "direction": "increases_phishing_score"
+        },
+        {
+          "feature": "url_hyphen_count",
+          "coefficient": -0.276548,
+          "importance": 0.276548,
+          "direction": "decreases_phishing_score"
+        },
+        {
+          "feature": "double_slash_in_path",
+          "coefficient": 0.263683,
+          "importance": 0.263683,
+          "direction": "increases_phishing_score"
+        },
+        {
+          "feature": "url_entropy",
+          "coefficient": -0.249165,
+          "importance": 0.249165,
+          "direction": "decreases_phishing_score"
+        },
+        {
+          "feature": "path_segment_count",
+          "coefficient": -0.208923,
+          "importance": 0.208923,
+          "direction": "decreases_phishing_score"
+        },
+        {
+          "feature": "has_explicit_port",
+          "coefficient": 0.165129,
+          "importance": 0.165129,
+          "direction": "increases_phishing_score"
+        },
+        {
+          "feature": "url_digit_ratio",
+          "coefficient": -0.143007,
+          "importance": 0.143007,
+          "direction": "decreases_phishing_score"
+        },
+        {
+          "feature": "has_brand_like_subdomain_depth",
+          "coefficient": 0.022191,
+          "importance": 0.022191,
+          "direction": "increases_phishing_score"
+        },
+        {
+          "feature": "public_suffix_length",
+          "coefficient": 0.020478,
+          "importance": 0.020478,
+          "direction": "increases_phishing_score"
+        },
+        {
+          "feature": "is_punycode",
+          "coefficient": 0.017852,
+          "importance": 0.017852,
+          "direction": "increases_phishing_score"
+        },
+        {
+          "feature": "url_dot_count",
+          "coefficient": -0.015468,
+          "importance": 0.015468,
+          "direction": "decreases_phishing_score"
+        },
+        {
+          "feature": "suspicious_keyword_in_host",
+          "coefficient": -0.007482,
+          "importance": 0.007482,
+          "direction": "decreases_phishing_score"
+        },
+        {
+          "feature": "has_hex_or_long_encoded_run",
+          "coefficient": 0.003478,
+          "importance": 0.003478,
+          "direction": "increases_phishing_score"
+        }
+      ]
+    },
+    "decision_tree": {
+      "model_name": "decision_tree",
+      "method": "mean_decrease_in_impurity_gini",
+      "features": [
+        {
+          "feature": "subdomain_to_host_ratio",
+          "importance": 0.513408,
+          "direction": "nonlinear"
+        },
+        {
+          "feature": "hostname_digit_ratio",
+          "importance": 0.149995,
+          "direction": "nonlinear"
+        },
+        {
+          "feature": "hostname_length",
+          "importance": 0.074841,
+          "direction": "nonlinear"
+        },
+        {
+          "feature": "subdomain_count",
+          "importance": 0.071894,
+          "direction": "nonlinear"
+        },
+        {
+          "feature": "public_suffix_length",
+          "importance": 0.041514,
+          "direction": "nonlinear"
+        },
+        {
+          "feature": "path_to_url_ratio",
+          "importance": 0.035735,
+          "direction": "nonlinear"
+        },
+        {
+          "feature": "suspicious_keyword_count",
+          "importance": 0.029861,
+          "direction": "nonlinear"
+        },
+        {
+          "feature": "url_dot_count",
+          "importance": 0.010096,
+          "direction": "nonlinear"
+        },
+        {
+          "feature": "path_length",
+          "importance": 0.007684,
+          "direction": "nonlinear"
+        },
+        {
+          "feature": "hostname_digit_count",
+          "importance": 0.007482,
+          "direction": "nonlinear"
+        },
+        {
+          "feature": "max_hostname_label_length",
+          "importance": 0.007082,
+          "direction": "nonlinear"
+        },
+        {
+          "feature": "url_entropy",
+          "importance": 0.006363,
+          "direction": "nonlinear"
+        },
+        {
+          "feature": "hostname_entropy",
+          "importance": 0.005857,
+          "direction": "nonlinear"
+        },
+        {
+          "feature": "special_char_count",
+          "importance": 0.005833,
+          "direction": "nonlinear"
+        },
+        {
+          "feature": "registrable_domain_length",
+          "importance": 0.004535,
+          "direction": "nonlinear"
+        },
+        {
+          "feature": "url_digit_count",
+          "importance": 0.004399,
+          "direction": "nonlinear"
+        },
+        {
+          "feature": "avg_hostname_label_length",
+          "importance": 0.00392,
+          "direction": "nonlinear"
+        },
+        {
+          "feature": "url_length",
+          "importance": 0.003735,
+          "direction": "nonlinear"
+        },
+        {
+          "feature": "path_segment_count",
+          "importance": 0.003487,
+          "direction": "nonlinear"
+        },
+        {
+          "feature": "url_digit_ratio",
+          "importance": 0.002638,
+          "direction": "nonlinear"
+        },
+        {
+          "feature": "hostname_label_count",
+          "importance": 0.002507,
+          "direction": "nonlinear"
+        },
+        {
+          "feature": "hostname_hyphen_count",
+          "importance": 0.001806,
+          "direction": "nonlinear"
+        },
+        {
+          "feature": "url_hyphen_count",
+          "importance": 0.001633,
+          "direction": "nonlinear"
+        },
+        {
+          "feature": "at_symbol_count",
+          "importance": 0.000884,
+          "direction": "nonlinear"
+        },
+        {
+          "feature": "query_param_count",
+          "importance": 0.00075,
+          "direction": "nonlinear"
+        },
+        {
+          "feature": "has_brand_like_subdomain_depth",
+          "importance": 0.000718,
+          "direction": "nonlinear"
+        },
+        {
+          "feature": "fragment_length",
+          "importance": 0.000593,
+          "direction": "nonlinear"
+        },
+        {
+          "feature": "query_length",
+          "importance": 0.000449,
+          "direction": "nonlinear"
+        },
+        {
+          "feature": "has_hex_or_long_encoded_run",
+          "importance": 0.000199,
+          "direction": "nonlinear"
+        },
+        {
+          "feature": "suspicious_keyword_in_host",
+          "importance": 9e-05,
+          "direction": "nonlinear"
+        },
+        {
+          "feature": "percent_encoded_count",
+          "importance": 1.1e-05,
+          "direction": "nonlinear"
+        },
+        {
+          "feature": "double_slash_in_path",
+          "importance": 0.0,
+          "direction": "nonlinear"
+        },
+        {
+          "feature": "is_ip_host",
+          "importance": 0.0,
+          "direction": "nonlinear"
+        },
+        {
+          "feature": "is_punycode",
+          "importance": 0.0,
+          "direction": "nonlinear"
+        },
+        {
+          "feature": "has_explicit_port",
+          "importance": 0.0,
+          "direction": "nonlinear"
+        },
+        {
+          "feature": "is_known_shortener",
+          "importance": 0.0,
+          "direction": "nonlinear"
+        }
+      ]
+    },
+    "random_forest": {
+      "model_name": "random_forest",
+      "method": "mean_decrease_in_impurity_gini",
+      "features": [
+        {
+          "feature": "subdomain_to_host_ratio",
+          "importance": 0.230215,
+          "direction": "nonlinear"
+        },
+        {
+          "feature": "subdomain_count",
+          "importance": 0.132808,
+          "direction": "nonlinear"
+        },
+        {
+          "feature": "hostname_label_count",
+          "importance": 0.120955,
+          "direction": "nonlinear"
+        },
+        {
+          "feature": "url_dot_count",
+          "importance": 0.051402,
+          "direction": "nonlinear"
+        },
+        {
+          "feature": "hostname_digit_count",
+          "importance": 0.049195,
+          "direction": "nonlinear"
+        },
+        {
+          "feature": "hostname_digit_ratio",
+          "importance": 0.042177,
+          "direction": "nonlinear"
+        },
+        {
+          "feature": "suspicious_keyword_count",
+          "importance": 0.035933,
+          "direction": "nonlinear"
+        },
+        {
+          "feature": "hostname_entropy",
+          "importance": 0.035316,
+          "direction": "nonlinear"
+        },
+        {
+          "feature": "avg_hostname_label_length",
+          "importance": 0.033445,
+          "direction": "nonlinear"
+        },
+        {
+          "feature": "public_suffix_length",
+          "importance": 0.030202,
+          "direction": "nonlinear"
+        },
+        {
+          "feature": "url_entropy",
+          "importance": 0.0269,
+          "direction": "nonlinear"
+        },
+        {
+          "feature": "path_to_url_ratio",
+          "importance": 0.023563,
+          "direction": "nonlinear"
+        },
+        {
+          "feature": "registrable_domain_length",
+          "importance": 0.02329,
+          "direction": "nonlinear"
+        },
+        {
+          "feature": "hostname_length",
+          "importance": 0.022558,
+          "direction": "nonlinear"
+        },
+        {
+          "feature": "path_length",
+          "importance": 0.020235,
+          "direction": "nonlinear"
+        },
+        {
+          "feature": "url_length",
+          "importance": 0.018796,
+          "direction": "nonlinear"
+        },
+        {
+          "feature": "max_hostname_label_length",
+          "importance": 0.015096,
+          "direction": "nonlinear"
+        },
+        {
+          "feature": "hostname_hyphen_count",
+          "importance": 0.015058,
+          "direction": "nonlinear"
+        },
+        {
+          "feature": "url_digit_ratio",
+          "importance": 0.014581,
+          "direction": "nonlinear"
+        },
+        {
+          "feature": "url_digit_count",
+          "importance": 0.013961,
+          "direction": "nonlinear"
+        },
+        {
+          "feature": "special_char_count",
+          "importance": 0.012386,
+          "direction": "nonlinear"
+        },
+        {
+          "feature": "path_segment_count",
+          "importance": 0.009152,
+          "direction": "nonlinear"
+        },
+        {
+          "feature": "url_hyphen_count",
+          "importance": 0.006024,
+          "direction": "nonlinear"
+        },
+        {
+          "feature": "query_length",
+          "importance": 0.005655,
+          "direction": "nonlinear"
+        },
+        {
+          "feature": "query_param_count",
+          "importance": 0.002993,
+          "direction": "nonlinear"
+        },
+        {
+          "feature": "at_symbol_count",
+          "importance": 0.002369,
+          "direction": "nonlinear"
+        },
+        {
+          "feature": "has_hex_or_long_encoded_run",
+          "importance": 0.001831,
+          "direction": "nonlinear"
+        },
+        {
+          "feature": "has_brand_like_subdomain_depth",
+          "importance": 0.001524,
+          "direction": "nonlinear"
+        },
+        {
+          "feature": "double_slash_in_path",
+          "importance": 0.00072,
+          "direction": "nonlinear"
+        },
+        {
+          "feature": "suspicious_keyword_in_host",
+          "importance": 0.000458,
+          "direction": "nonlinear"
+        },
+        {
+          "feature": "percent_encoded_count",
+          "importance": 0.000439,
+          "direction": "nonlinear"
+        },
+        {
+          "feature": "fragment_length",
+          "importance": 0.000311,
+          "direction": "nonlinear"
+        },
+        {
+          "feature": "has_explicit_port",
+          "importance": 0.000259,
+          "direction": "nonlinear"
+        },
+        {
+          "feature": "is_ip_host",
+          "importance": 0.000168,
+          "direction": "nonlinear"
+        },
+        {
+          "feature": "is_known_shortener",
+          "importance": 1.9e-05,
+          "direction": "nonlinear"
+        },
+        {
+          "feature": "is_punycode",
+          "importance": 6e-06,
+          "direction": "nonlinear"
+        }
+      ]
+    },
+    "knn": {
+      "model_name": "knn",
+      "method": "none_native_use_permutation_importance",
+      "features": []
+    },
+    "naive_bayes": {
+      "model_name": "naive_bayes",
+      "method": "gaussian_nb_standardized_class_mean_difference",
+      "features": [
+        {
+          "feature": "subdomain_count",
+          "standardized_mean_diff": -0.654697,
+          "importance": 0.654697,
+          "direction": "higher_in_legitimate"
+        },
+        {
+          "feature": "hostname_label_count",
+          "standardized_mean_diff": -0.629238,
+          "importance": 0.629238,
+          "direction": "higher_in_legitimate"
+        },
+        {
+          "feature": "hostname_digit_count",
+          "standardized_mean_diff": 0.521547,
+          "importance": 0.521547,
+          "direction": "higher_in_phishing"
+        },
+        {
+          "feature": "avg_hostname_label_length",
+          "standardized_mean_diff": 0.515879,
+          "importance": 0.515879,
+          "direction": "higher_in_phishing"
+        },
+        {
+          "feature": "hostname_hyphen_count",
+          "standardized_mean_diff": 0.448828,
+          "importance": 0.448828,
+          "direction": "higher_in_phishing"
+        },
+        {
+          "feature": "suspicious_keyword_count",
+          "standardized_mean_diff": 0.394586,
+          "importance": 0.394586,
+          "direction": "higher_in_phishing"
+        },
+        {
+          "feature": "url_digit_count",
+          "standardized_mean_diff": 0.313539,
+          "importance": 0.313539,
+          "direction": "higher_in_phishing"
+        },
+        {
+          "feature": "hostname_digit_ratio",
+          "standardized_mean_diff": 0.306975,
+          "importance": 0.306975,
+          "direction": "higher_in_phishing"
+        },
+        {
+          "feature": "url_digit_ratio",
+          "standardized_mean_diff": 0.296835,
+          "importance": 0.296835,
+          "direction": "higher_in_phishing"
+        },
+        {
+          "feature": "url_entropy",
+          "standardized_mean_diff": 0.278108,
+          "importance": 0.278108,
+          "direction": "higher_in_phishing"
+        },
+        {
+          "feature": "max_hostname_label_length",
+          "standardized_mean_diff": 0.2453,
+          "importance": 0.2453,
+          "direction": "higher_in_phishing"
+        },
+        {
+          "feature": "has_hex_or_long_encoded_run",
+          "standardized_mean_diff": 0.233764,
+          "importance": 0.233764,
+          "direction": "higher_in_phishing"
+        },
+        {
+          "feature": "hostname_entropy",
+          "standardized_mean_diff": 0.225478,
+          "importance": 0.225478,
+          "direction": "higher_in_phishing"
+        },
+        {
+          "feature": "query_param_count",
+          "standardized_mean_diff": 0.221332,
+          "importance": 0.221332,
+          "direction": "higher_in_phishing"
+        },
+        {
+          "feature": "query_length",
+          "standardized_mean_diff": 0.217318,
+          "importance": 0.217318,
+          "direction": "higher_in_phishing"
+        },
+        {
+          "feature": "url_length",
+          "standardized_mean_diff": 0.212056,
+          "importance": 0.212056,
+          "direction": "higher_in_phishing"
+        },
+        {
+          "feature": "url_hyphen_count",
+          "standardized_mean_diff": -0.17878,
+          "importance": 0.17878,
+          "direction": "higher_in_legitimate"
+        },
+        {
+          "feature": "has_brand_like_subdomain_depth",
+          "standardized_mean_diff": 0.158653,
+          "importance": 0.158653,
+          "direction": "higher_in_phishing"
+        },
+        {
+          "feature": "path_segment_count",
+          "standardized_mean_diff": 0.137463,
+          "importance": 0.137463,
+          "direction": "higher_in_phishing"
+        },
+        {
+          "feature": "hostname_length",
+          "standardized_mean_diff": 0.125931,
+          "importance": 0.125931,
+          "direction": "higher_in_phishing"
+        },
+        {
+          "feature": "at_symbol_count",
+          "standardized_mean_diff": 0.109751,
+          "importance": 0.109751,
+          "direction": "higher_in_phishing"
+        },
+        {
+          "feature": "is_ip_host",
+          "standardized_mean_diff": 0.107761,
+          "importance": 0.107761,
+          "direction": "higher_in_phishing"
+        },
+        {
+          "feature": "url_dot_count",
+          "standardized_mean_diff": -0.104173,
+          "importance": 0.104173,
+          "direction": "higher_in_legitimate"
+        },
+        {
+          "feature": "is_known_shortener",
+          "standardized_mean_diff": 0.076228,
+          "importance": 0.076228,
+          "direction": "higher_in_phishing"
+        },
+        {
+          "feature": "suspicious_keyword_in_host",
+          "standardized_mean_diff": 0.071523,
+          "importance": 0.071523,
+          "direction": "higher_in_phishing"
+        },
+        {
+          "feature": "registrable_domain_length",
+          "standardized_mean_diff": -0.068801,
+          "importance": 0.068801,
+          "direction": "higher_in_legitimate"
+        },
+        {
+          "feature": "path_length",
+          "standardized_mean_diff": 0.066652,
+          "importance": 0.066652,
+          "direction": "higher_in_phishing"
+        },
+        {
+          "feature": "double_slash_in_path",
+          "standardized_mean_diff": 0.062434,
+          "importance": 0.062434,
+          "direction": "higher_in_phishing"
+        },
+        {
+          "feature": "percent_encoded_count",
+          "standardized_mean_diff": 0.053399,
+          "importance": 0.053399,
+          "direction": "higher_in_phishing"
+        },
+        {
+          "feature": "has_explicit_port",
+          "standardized_mean_diff": 0.039117,
+          "importance": 0.039117,
+          "direction": "higher_in_phishing"
+        },
+        {
+          "feature": "subdomain_to_host_ratio",
+          "standardized_mean_diff": -0.019229,
+          "importance": 0.019229,
+          "direction": "higher_in_legitimate"
+        },
+        {
+          "feature": "public_suffix_length",
+          "standardized_mean_diff": -0.018109,
+          "importance": 0.018109,
+          "direction": "higher_in_legitimate"
+        },
+        {
+          "feature": "fragment_length",
+          "standardized_mean_diff": 0.016514,
+          "importance": 0.016514,
+          "direction": "higher_in_phishing"
+        },
+        {
+          "feature": "special_char_count",
+          "standardized_mean_diff": -0.011532,
+          "importance": 0.011532,
+          "direction": "higher_in_legitimate"
+        },
+        {
+          "feature": "path_to_url_ratio",
+          "standardized_mean_diff": -0.009106,
+          "importance": 0.009106,
+          "direction": "higher_in_legitimate"
+        },
+        {
+          "feature": "is_punycode",
+          "standardized_mean_diff": 0.007559,
+          "importance": 0.007559,
+          "direction": "higher_in_phishing"
+        }
+      ]
+    },
+    "svm": {
+      "model_name": "svm",
+      "method": "standardized_linear_coefficient_magnitude",
+      "features": [
+        {
+          "feature": "url_length",
+          "coefficient": -4.495963,
+          "importance": 4.495963,
+          "direction": "decreases_phishing_score"
+        },
+        {
+          "feature": "fragment_length",
+          "coefficient": 3.940232,
+          "importance": 3.940232,
+          "direction": "increases_phishing_score"
+        },
+        {
+          "feature": "path_length",
+          "coefficient": 3.578141,
+          "importance": 3.578141,
+          "direction": "increases_phishing_score"
+        },
+        {
+          "feature": "query_length",
+          "coefficient": 3.292534,
+          "importance": 3.292534,
+          "direction": "increases_phishing_score"
+        },
+        {
+          "feature": "avg_hostname_label_length",
+          "coefficient": 1.710235,
+          "importance": 1.710235,
+          "direction": "increases_phishing_score"
+        },
+        {
+          "feature": "registrable_domain_length",
+          "coefficient": -0.944018,
+          "importance": 0.944018,
+          "direction": "decreases_phishing_score"
+        },
+        {
+          "feature": "hostname_digit_count",
+          "coefficient": 0.91093,
+          "importance": 0.91093,
+          "direction": "increases_phishing_score"
+        },
+        {
+          "feature": "subdomain_count",
+          "coefficient": -0.863009,
+          "importance": 0.863009,
+          "direction": "decreases_phishing_score"
+        },
+        {
+          "feature": "hostname_length",
+          "coefficient": 0.806327,
+          "importance": 0.806327,
+          "direction": "increases_phishing_score"
+        },
+        {
+          "feature": "hostname_label_count",
+          "coefficient": 0.78972,
+          "importance": 0.78972,
+          "direction": "increases_phishing_score"
+        },
+        {
+          "feature": "max_hostname_label_length",
+          "coefficient": -0.705652,
+          "importance": 0.705652,
+          "direction": "decreases_phishing_score"
+        },
+        {
+          "feature": "special_char_count",
+          "coefficient": -0.605856,
+          "importance": 0.605856,
+          "direction": "decreases_phishing_score"
+        },
+        {
+          "feature": "is_ip_host",
+          "coefficient": 0.478529,
+          "importance": 0.478529,
+          "direction": "increases_phishing_score"
+        },
+        {
+          "feature": "suspicious_keyword_count",
+          "coefficient": 0.397788,
+          "importance": 0.397788,
+          "direction": "increases_phishing_score"
+        },
+        {
+          "feature": "subdomain_to_host_ratio",
+          "coefficient": -0.340057,
+          "importance": 0.340057,
+          "direction": "decreases_phishing_score"
+        },
+        {
+          "feature": "hostname_digit_ratio",
+          "coefficient": -0.263484,
+          "importance": 0.263484,
+          "direction": "decreases_phishing_score"
+        },
+        {
+          "feature": "hostname_hyphen_count",
+          "coefficient": 0.211397,
+          "importance": 0.211397,
+          "direction": "increases_phishing_score"
+        },
+        {
+          "feature": "query_param_count",
+          "coefficient": 0.171044,
+          "importance": 0.171044,
+          "direction": "increases_phishing_score"
+        },
+        {
+          "feature": "path_to_url_ratio",
+          "coefficient": -0.168143,
+          "importance": 0.168143,
+          "direction": "decreases_phishing_score"
+        },
+        {
+          "feature": "url_hyphen_count",
+          "coefficient": -0.144312,
+          "importance": 0.144312,
+          "direction": "decreases_phishing_score"
+        },
+        {
+          "feature": "at_symbol_count",
+          "coefficient": 0.137456,
+          "importance": 0.137456,
+          "direction": "increases_phishing_score"
+        },
+        {
+          "feature": "is_known_shortener",
+          "coefficient": 0.113496,
+          "importance": 0.113496,
+          "direction": "increases_phishing_score"
+        },
+        {
+          "feature": "url_digit_count",
+          "coefficient": 0.111517,
+          "importance": 0.111517,
+          "direction": "increases_phishing_score"
+        },
+        {
+          "feature": "double_slash_in_path",
+          "coefficient": 0.09128,
+          "importance": 0.09128,
+          "direction": "increases_phishing_score"
+        },
+        {
+          "feature": "path_segment_count",
+          "coefficient": -0.091185,
+          "importance": 0.091185,
+          "direction": "decreases_phishing_score"
+        },
+        {
+          "feature": "has_explicit_port",
+          "coefficient": 0.076843,
+          "importance": 0.076843,
+          "direction": "increases_phishing_score"
+        },
+        {
+          "feature": "hostname_entropy",
+          "coefficient": 0.074475,
+          "importance": 0.074475,
+          "direction": "increases_phishing_score"
+        },
+        {
+          "feature": "url_entropy",
+          "coefficient": -0.048034,
+          "importance": 0.048034,
+          "direction": "decreases_phishing_score"
+        },
+        {
+          "feature": "percent_encoded_count",
+          "coefficient": 0.036705,
+          "importance": 0.036705,
+          "direction": "increases_phishing_score"
+        },
+        {
+          "feature": "url_dot_count",
+          "coefficient": -0.021586,
+          "importance": 0.021586,
+          "direction": "decreases_phishing_score"
+        },
+        {
+          "feature": "public_suffix_length",
+          "coefficient": -0.013328,
+          "importance": 0.013328,
+          "direction": "decreases_phishing_score"
+        },
+        {
+          "feature": "has_hex_or_long_encoded_run",
+          "coefficient": 0.010511,
+          "importance": 0.010511,
+          "direction": "increases_phishing_score"
+        },
+        {
+          "feature": "suspicious_keyword_in_host",
+          "coefficient": -0.008467,
+          "importance": 0.008467,
+          "direction": "decreases_phishing_score"
+        },
+        {
+          "feature": "is_punycode",
+          "coefficient": 0.008408,
+          "importance": 0.008408,
+          "direction": "increases_phishing_score"
+        },
+        {
+          "feature": "url_digit_ratio",
+          "coefficient": 0.008005,
+          "importance": 0.008005,
+          "direction": "increases_phishing_score"
+        },
+        {
+          "feature": "has_brand_like_subdomain_depth",
+          "coefficient": 0.007632,
+          "importance": 0.007632,
+          "direction": "increases_phishing_score"
+        }
+      ]
+    },
+    "random_forest_validation_permutation": {
+      "model_name": "random_forest",
+      "method": "validation_permutation_importance_pr_auc_drop (n=15000, repeats=5)",
+      "features": [
+        {
+          "feature": "subdomain_to_host_ratio",
+          "pr_auc_drop_mean": 0.202571,
+          "pr_auc_drop_std": 0.001356
+        },
+        {
+          "feature": "subdomain_count",
+          "pr_auc_drop_mean": 0.02899,
+          "pr_auc_drop_std": 0.000664
+        },
+        {
+          "feature": "hostname_label_count",
+          "pr_auc_drop_mean": 0.014421,
+          "pr_auc_drop_std": 0.000756
+        },
+        {
+          "feature": "avg_hostname_label_length",
+          "pr_auc_drop_mean": 0.013413,
+          "pr_auc_drop_std": 0.000497
+        },
+        {
+          "feature": "public_suffix_length",
+          "pr_auc_drop_mean": 0.013203,
+          "pr_auc_drop_std": 0.000487
+        },
+        {
+          "feature": "registrable_domain_length",
+          "pr_auc_drop_mean": 0.012857,
+          "pr_auc_drop_std": 0.000777
+        },
+        {
+          "feature": "suspicious_keyword_count",
+          "pr_auc_drop_mean": 0.011088,
+          "pr_auc_drop_std": 0.000549
+        },
+        {
+          "feature": "hostname_entropy",
+          "pr_auc_drop_mean": 0.009143,
+          "pr_auc_drop_std": 0.000409
+        },
+        {
+          "feature": "path_length",
+          "pr_auc_drop_mean": 0.008925,
+          "pr_auc_drop_std": 0.001014
+        },
+        {
+          "feature": "special_char_count",
+          "pr_auc_drop_mean": 0.008489,
+          "pr_auc_drop_std": 0.000259
+        },
+        {
+          "feature": "hostname_length",
+          "pr_auc_drop_mean": 0.008379,
+          "pr_auc_drop_std": 0.000134
+        },
+        {
+          "feature": "url_dot_count",
+          "pr_auc_drop_mean": 0.008221,
+          "pr_auc_drop_std": 0.000267
+        },
+        {
+          "feature": "path_to_url_ratio",
+          "pr_auc_drop_mean": 0.007192,
+          "pr_auc_drop_std": 0.001043
+        },
+        {
+          "feature": "max_hostname_label_length",
+          "pr_auc_drop_mean": 0.005249,
+          "pr_auc_drop_std": 0.000444
+        },
+        {
+          "feature": "hostname_digit_count",
+          "pr_auc_drop_mean": 0.004061,
+          "pr_auc_drop_std": 0.000195
+        },
+        {
+          "feature": "path_segment_count",
+          "pr_auc_drop_mean": 0.003374,
+          "pr_auc_drop_std": 0.000427
+        },
+        {
+          "feature": "hostname_digit_ratio",
+          "pr_auc_drop_mean": 0.002875,
+          "pr_auc_drop_std": 0.000129
+        },
+        {
+          "feature": "url_entropy",
+          "pr_auc_drop_mean": 0.002417,
+          "pr_auc_drop_std": 0.000233
+        },
+        {
+          "feature": "hostname_hyphen_count",
+          "pr_auc_drop_mean": 0.00229,
+          "pr_auc_drop_std": 0.000158
+        },
+        {
+          "feature": "url_digit_count",
+          "pr_auc_drop_mean": 0.002113,
+          "pr_auc_drop_std": 0.000393
+        },
+        {
+          "feature": "url_length",
+          "pr_auc_drop_mean": 0.001536,
+          "pr_auc_drop_std": 0.000313
+        },
+        {
+          "feature": "url_digit_ratio",
+          "pr_auc_drop_mean": 0.001455,
+          "pr_auc_drop_std": 0.000356
+        },
+        {
+          "feature": "query_length",
+          "pr_auc_drop_mean": 0.001273,
+          "pr_auc_drop_std": 8.6e-05
+        },
+        {
+          "feature": "url_hyphen_count",
+          "pr_auc_drop_mean": 0.001028,
+          "pr_auc_drop_std": 5.1e-05
+        },
+        {
+          "feature": "at_symbol_count",
+          "pr_auc_drop_mean": 0.000834,
+          "pr_auc_drop_std": 2.6e-05
+        },
+        {
+          "feature": "query_param_count",
+          "pr_auc_drop_mean": 0.000623,
+          "pr_auc_drop_std": 5.3e-05
+        },
+        {
+          "feature": "has_hex_or_long_encoded_run",
+          "pr_auc_drop_mean": 0.000475,
+          "pr_auc_drop_std": 7.9e-05
+        },
+        {
+          "feature": "double_slash_in_path",
+          "pr_auc_drop_mean": 0.000376,
+          "pr_auc_drop_std": 5.8e-05
+        },
+        {
+          "feature": "percent_encoded_count",
+          "pr_auc_drop_mean": 0.000176,
+          "pr_auc_drop_std": 6e-06
+        },
+        {
+          "feature": "fragment_length",
+          "pr_auc_drop_mean": 0.0001,
+          "pr_auc_drop_std": 3.2e-05
+        },
+        {
+          "feature": "has_brand_like_subdomain_depth",
+          "pr_auc_drop_mean": 8.4e-05,
+          "pr_auc_drop_std": 3.7e-05
+        },
+        {
+          "feature": "has_explicit_port",
+          "pr_auc_drop_mean": 6.2e-05,
+          "pr_auc_drop_std": 2.5e-05
+        },
+        {
+          "feature": "suspicious_keyword_in_host",
+          "pr_auc_drop_mean": 3.1e-05,
+          "pr_auc_drop_std": 2.9e-05
+        },
+        {
+          "feature": "is_ip_host",
+          "pr_auc_drop_mean": 1.3e-05,
+          "pr_auc_drop_std": 6e-06
+        },
+        {
+          "feature": "is_known_shortener",
+          "pr_auc_drop_mean": 8e-06,
+          "pr_auc_drop_std": 2e-06
+        },
+        {
+          "feature": "is_punycode",
+          "pr_auc_drop_mean": -0.0,
+          "pr_auc_drop_std": 0.0
+        }
+      ]
+    }
+  }
+}

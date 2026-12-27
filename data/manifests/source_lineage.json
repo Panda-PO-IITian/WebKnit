@@ -1,0 +1,197 @@
+{
+  "schema_version": "1.0",
+  "policy": "dataset_source is strictly an auditing and subgroup-evaluation attribute. It MUST NOT be used as a predictive feature in any URL classifier. Parent and derivative datasets must not be merged indiscriminately.",
+  "documented_lineage_edges": [
+    {
+      "parent_dataset_id": "uci_967_phiusiil",
+      "child_dataset_id": "mendeley_philegit_100k",
+      "relationship_type": "documented_parent_source",
+      "evidence": "PhiLegit-100K official description and README explicitly state it was constructed by integrating PhiUSIIL (Prasad & Chandra, 2024) and LegitPhish (Potpelwar et al., 2025).",
+      "merging_risk": "Combining PhiLegit-100K with PhiUSIIL would duplicate URLs and inflate evaluation metrics if split naively."
+    },
+    {
+      "parent_dataset_id": "mendeley_legitphish",
+      "child_dataset_id": "mendeley_philegit_100k",
+      "relationship_type": "documented_parent_source",
+      "evidence": "PhiLegit-100K official description and README explicitly state it was constructed by integrating PhiUSIIL (Prasad & Chandra, 2024) and LegitPhish (Potpelwar et al., 2025).",
+      "merging_risk": "Combining PhiLegit-100K with LegitPhish duplicates URLs and inherits LegitPhish's Wikipedia/Stack Overflow legitimate-source bias."
+    },
+    {
+      "parent_dataset_id": "mendeley_phishing_2024_combined",
+      "child_dataset_id": "mendeley_phishing_2024_phishing_only",
+      "relationship_type": "same_publication_companion_file",
+      "evidence": "Both 'URL dataset.csv' and 'Phishing URLs.csv' are distributed inside Mendeley DOI 10.17632/vfszbj9b36.1; empirical overlap must be measured before treating them as separate pools.",
+      "merging_risk": "Treating companion files from the same DOI as independent datasets introduces massive exact-URL and domain leakage."
+    }
+  ],
+  "empirically_detected_overlap_edges": [
+    {
+      "dataset_a": "uci_967_phiusiil",
+      "dataset_b": "mendeley_philegit_100k",
+      "inferred_relationship": "substantial_shared_upstream_pool",
+      "canonical_url_overlap": 80338,
+      "canonical_pct_of_dataset_a": 34.2012,
+      "canonical_pct_of_dataset_b": 80.3798,
+      "same_label_canonical_overlap": 80338,
+      "conflicting_label_canonical_overlap": 0,
+      "registrable_domain_overlap": 64115,
+      "domain_pct_of_dataset_a": 36.5309,
+      "domain_pct_of_dataset_b": 85.0546
+    },
+    {
+      "dataset_a": "mendeley_phishing_2024_phishing_only",
+      "dataset_b": "mendeley_phishing_2026",
+      "inferred_relationship": "mendeley_phishing_2024_phishing_only is largely a subset of mendeley_phishing_2026",
+      "canonical_url_overlap": 53587,
+      "canonical_pct_of_dataset_a": 99.9646,
+      "canonical_pct_of_dataset_b": 41.838,
+      "same_label_canonical_overlap": 53587,
+      "conflicting_label_canonical_overlap": 0,
+      "registrable_domain_overlap": 8932,
+      "domain_pct_of_dataset_a": 100.0,
+      "domain_pct_of_dataset_b": 94.8699
+    },
+    {
+      "dataset_a": "uci_967_phiusiil",
+      "dataset_b": "mendeley_legitphish",
+      "inferred_relationship": "substantial_shared_upstream_pool",
+      "canonical_url_overlap": 36945,
+      "canonical_pct_of_dataset_a": 15.7281,
+      "canonical_pct_of_dataset_b": 36.6267,
+      "same_label_canonical_overlap": 36944,
+      "conflicting_label_canonical_overlap": 0,
+      "registrable_domain_overlap": 36531,
+      "domain_pct_of_dataset_a": 20.8143,
+      "domain_pct_of_dataset_b": 58.1982
+    },
+    {
+      "dataset_a": "mendeley_legitphish",
+      "dataset_b": "mendeley_philegit_100k",
+      "inferred_relationship": "substantial_shared_upstream_pool",
+      "canonical_url_overlap": 33191,
+      "canonical_pct_of_dataset_a": 32.9051,
+      "canonical_pct_of_dataset_b": 33.2083,
+      "same_label_canonical_overlap": 33190,
+      "conflicting_label_canonical_overlap": 0,
+      "registrable_domain_overlap": 24927,
+      "domain_pct_of_dataset_a": 39.7116,
+      "domain_pct_of_dataset_b": 33.068
+    },
+    {
+      "dataset_a": "uci_967_phiusiil",
+      "dataset_b": "mendeley_phishing_2026",
+      "inferred_relationship": "substantial_shared_upstream_pool",
+      "canonical_url_overlap": 4083,
+      "canonical_pct_of_dataset_a": 1.7382,
+      "canonical_pct_of_dataset_b": 3.1878,
+      "same_label_canonical_overlap": 4080,
+      "conflicting_label_canonical_overlap": 3,
+      "registrable_domain_overlap": 1368,
+      "domain_pct_of_dataset_a": 0.7794,
+      "domain_pct_of_dataset_b": 14.53
+    },
+    {
+      "dataset_a": "uci_967_phiusiil",
+      "dataset_b": "mendeley_phishing_2024_phishing_only",
+      "inferred_relationship": "substantial_shared_upstream_pool",
+      "canonical_url_overlap": 4027,
+      "canonical_pct_of_dataset_a": 1.7144,
+      "canonical_pct_of_dataset_b": 7.5122,
+      "same_label_canonical_overlap": 4024,
+      "conflicting_label_canonical_overlap": 3,
+      "registrable_domain_overlap": 1276,
+      "domain_pct_of_dataset_a": 0.727,
+      "domain_pct_of_dataset_b": 14.2857
+    },
+    {
+      "dataset_a": "uci_967_phiusiil",
+      "dataset_b": "mendeley_url_phish_v2",
+      "inferred_relationship": "substantial_shared_upstream_pool",
+      "canonical_url_overlap": 2369,
+      "canonical_pct_of_dataset_a": 1.0085,
+      "canonical_pct_of_dataset_b": 2.0584,
+      "same_label_canonical_overlap": 2364,
+      "conflicting_label_canonical_overlap": 5,
+      "registrable_domain_overlap": 7200,
+      "domain_pct_of_dataset_a": 4.1024,
+      "domain_pct_of_dataset_b": 7.9249
+    },
+    {
+      "dataset_a": "uci_967_phiusiil",
+      "dataset_b": "mendeley_phishing_2024_combined",
+      "inferred_relationship": "substantial_shared_upstream_pool",
+      "canonical_url_overlap": 1711,
+      "canonical_pct_of_dataset_a": 0.7284,
+      "canonical_pct_of_dataset_b": 0.3803,
+      "same_label_canonical_overlap": 1711,
+      "conflicting_label_canonical_overlap": 0,
+      "registrable_domain_overlap": 7759,
+      "domain_pct_of_dataset_a": 4.4209,
+      "domain_pct_of_dataset_b": 5.8093
+    },
+    {
+      "dataset_a": "mendeley_philegit_100k",
+      "dataset_b": "mendeley_phishing_2026",
+      "inferred_relationship": "substantial_shared_upstream_pool",
+      "canonical_url_overlap": 1194,
+      "canonical_pct_of_dataset_a": 1.1946,
+      "canonical_pct_of_dataset_b": 0.9322,
+      "same_label_canonical_overlap": 1194,
+      "conflicting_label_canonical_overlap": 0,
+      "registrable_domain_overlap": 772,
+      "domain_pct_of_dataset_a": 1.0241,
+      "domain_pct_of_dataset_b": 8.1997
+    },
+    {
+      "dataset_a": "mendeley_philegit_100k",
+      "dataset_b": "mendeley_phishing_2024_phishing_only",
+      "inferred_relationship": "substantial_shared_upstream_pool",
+      "canonical_url_overlap": 1167,
+      "canonical_pct_of_dataset_a": 1.1676,
+      "canonical_pct_of_dataset_b": 2.177,
+      "same_label_canonical_overlap": 1167,
+      "conflicting_label_canonical_overlap": 0,
+      "registrable_domain_overlap": 703,
+      "domain_pct_of_dataset_a": 0.9326,
+      "domain_pct_of_dataset_b": 7.8706
+    }
+  ],
+  "dataset_unique_counts": {
+    "uci_967_phiusiil": {
+      "unique_exact_urls": 235370,
+      "unique_canonical_urls": 234898,
+      "unique_registrable_domains": 175509
+    },
+    "mendeley_legitphish": {
+      "unique_exact_urls": 100873,
+      "unique_canonical_urls": 100869,
+      "unique_registrable_domains": 62770
+    },
+    "mendeley_url_phish_v2": {
+      "unique_exact_urls": 115231,
+      "unique_canonical_urls": 115088,
+      "unique_registrable_domains": 90853
+    },
+    "mendeley_philegit_100k": {
+      "unique_exact_urls": 100000,
+      "unique_canonical_urls": 99948,
+      "unique_registrable_domains": 75381
+    },
+    "mendeley_phishing_2024_combined": {
+      "unique_exact_urls": 450176,
+      "unique_canonical_urls": 449897,
+      "unique_registrable_domains": 133561
+    },
+    "mendeley_phishing_2024_phishing_only": {
+      "unique_exact_urls": 54805,
+      "unique_canonical_urls": 53606,
+      "unique_registrable_domains": 8932
+    },
+    "mendeley_phishing_2026": {
+      "unique_exact_urls": 129777,
+      "unique_canonical_urls": 128082,
+      "unique_registrable_domains": 9415
+    }
+  },
+  "generated_at_utc": "2026-11-19T18:51:35.657026+00:00"
+}

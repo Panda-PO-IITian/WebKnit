@@ -1,0 +1,144 @@
+# --- Python virtual environments ---
+.venv/
+venv/
+env/
+ENV/
+.conda/
+conda-meta/
+
+# --- Python bytecode, caches, and packaging artifacts ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.pyd
+.Python
+*.egg-info/
+*.egg
+.installed.cfg
+pip-wheel-metadata/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.pytype/
+.hypothesis/
+.tox/
+.nox/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+
+# --- Jupyter Notebook checkpoints ---
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# --- Node.js & Frontend build output ---
+node_modules/
+frontend/node_modules/
+dist/
+build/
+frontend/dist/
+frontend/build/
+.vite/
+frontend/.vite/
+*.tsbuildinfo
+frontend/coverage/
+.eslintcache
+
+# --- End-to-end test artifacts ---
+playwright-report/
+test-results/
+blob-report/
+
+# --- Local environment files (keep .env.example tracked) ---
+.env
+.env.local
+.env.*.local
+.env.development
+.env.production
+.env.test
+!.env.example
+
+# --- Sensitive credentials & keys ---
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+*.jks
+secrets/
+.secrets
+*credentials*.json
+*service_account*.json
+*secret*.json
+
+# --- Logs & local runtime state ---
+logs/*
+.webknit/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# --- Temporary, partial download, and scratch files ---
+*.tmp
+*.temp
+*.bak
+*.orig
+*.rej
+*.swp
+*.swo
+*~
+*.part
+*.crdownload
+*.download
+tmp/
+temp/
+
+# --- OS generated files ---
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# --- Editor & IDE files ---
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.code-workspace
+
+
+# Private research inputs and generated outputs
+/data/raw/
+/data/interim/
+/data/processed/
+/data/sample/
+/data/manifests/splits/*.parquet
+/data/manifests/download_receipt.json
+/data/manifests/preparation_log.json
+/research/regression_lab/data/
+/reports/
+/research/regression_lab/*.csv
+*.zip
+*.rar
+.env.*
+!.env.example
+
+# Local deployment state and generated research files
+.vercel/
+*.sqlite*
+*.parquet
+*.pkl
+*.joblib
+!/artifacts/models/*/model.joblib
+!/experiments/phase3/candidate.joblib
+!/experiments/phase3/control.joblib

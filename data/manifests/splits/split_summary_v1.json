@@ -1,0 +1,230 @@
+{
+  "schema_version": "1.0",
+  "corpus_version": "webknit_url_corpus_v1",
+  "feature_schema_version": "url_features_v1",
+  "split_id": "webknit_url_corpus_v1_domain_grouped_seed42",
+  "split_seed": 42,
+  "target_ratios": {
+    "train": 0.7,
+    "val": 0.15,
+    "test": 0.15
+  },
+  "grouping_unit": "registrable_domain (offline tldextract 5.4.0, include_psl_private_domains=False)",
+  "stratification_strategy": "domain-size-bucket x class-profile stratified group allocation",
+  "created_at_utc": "2026-11-19T19:24:17.529892+00:00",
+  "split_manifest_path": "data/manifests/splits/split_manifest_v1.parquet",
+  "split_manifest_sha256": "b91034534acd3a022c2497bbbf265edce97b3f2439856bacbbae9a6c04e0a958",
+  "corpus_accounting": {
+    "corpus_version": "webknit_url_corpus_v1",
+    "approved_sources": [
+      "mendeley_phishing_2024_combined",
+      "mendeley_phishing_2024_phishing_only",
+      "uci_967_phiusiil"
+    ],
+    "source_input_rows": {
+      "mendeley_phishing_2024_combined": 449896,
+      "mendeley_phishing_2024_phishing_only": 53602,
+      "uci_967_phiusiil": 234889
+    },
+    "raw_combined_rows": 738387,
+    "cross_source_label_conflicts": 0,
+    "cross_source_canonical_duplicates_collapsed": 5759,
+    "unique_canonical_urls_before_validity_filter": 732628,
+    "excluded_invalid_or_ungroupable_rows": 421,
+    "eligible_rows": 732207,
+    "eligible_legitimate_0": 478795,
+    "eligible_phishing_1": 253412,
+    "eligible_unique_registrable_domains": 308889
+  },
+  "leakage_verification": {
+    "zero_domain_overlap_verified": true,
+    "zero_canonical_url_overlap_verified": true,
+    "zero_unresolved_label_conflicts_verified": true,
+    "domain_overlaps": {
+      "train_val": 0,
+      "train_test": 0,
+      "val_test": 0
+    },
+    "canonical_url_overlaps": {
+      "train_val": 0,
+      "train_test": 0,
+      "val_test": 0
+    }
+  },
+  "overall_distribution": {
+    "rows": 732207,
+    "row_share_pct": 100.0,
+    "registrable_domains": 308889,
+    "domain_share_pct": 100.0,
+    "legitimate_0": 478795,
+    "phishing_1": 253412,
+    "legitimate_pct": 65.3907,
+    "phishing_pct": 34.6093
+  },
+  "split_distributions": {
+    "train": {
+      "rows": 463898,
+      "row_share_pct": 63.3561,
+      "registrable_domains": 218763,
+      "domain_share_pct": 70.8225,
+      "legitimate_0": 302547,
+      "phishing_1": 161351,
+      "legitimate_pct": 65.2184,
+      "phishing_pct": 34.7816
+    },
+    "val": {
+      "rows": 134831,
+      "row_share_pct": 18.4143,
+      "registrable_domains": 45064,
+      "domain_share_pct": 14.5891,
+      "legitimate_0": 88785,
+      "phishing_1": 46046,
+      "legitimate_pct": 65.8491,
+      "phishing_pct": 34.1509
+    },
+    "test": {
+      "rows": 133478,
+      "row_share_pct": 18.2295,
+      "registrable_domains": 45062,
+      "domain_share_pct": 14.5884,
+      "legitimate_0": 87463,
+      "phishing_1": 46015,
+      "legitimate_pct": 65.5262,
+      "phishing_pct": 34.4738
+    }
+  },
+  "source_distributions": {
+    "mendeley_phishing_2024_combined": {
+      "overall": {
+        "rows": 449493,
+        "row_share_pct": 61.3888,
+        "registrable_domains": 133561,
+        "domain_share_pct": 43.2392,
+        "legitimate_0": 345618,
+        "phishing_1": 103875,
+        "legitimate_pct": 76.8906,
+        "phishing_pct": 23.1094
+      },
+      "by_split": {
+        "train": {
+          "rows": 277712,
+          "row_share_pct": 61.7834,
+          "registrable_domains": 95429,
+          "domain_share_pct": 71.4497,
+          "legitimate_0": 209058,
+          "phishing_1": 68654,
+          "legitimate_pct": 75.2787,
+          "phishing_pct": 24.7213
+        },
+        "val": {
+          "rows": 86804,
+          "row_share_pct": 19.3115,
+          "registrable_domains": 19026,
+          "domain_share_pct": 14.2452,
+          "legitimate_0": 68875,
+          "phishing_1": 17929,
+          "legitimate_pct": 79.3454,
+          "phishing_pct": 20.6546
+        },
+        "test": {
+          "rows": 84977,
+          "row_share_pct": 18.9051,
+          "registrable_domains": 19106,
+          "domain_share_pct": 14.3051,
+          "legitimate_0": 67685,
+          "phishing_1": 17292,
+          "legitimate_pct": 79.651,
+          "phishing_pct": 20.349
+        }
+      }
+    },
+    "mendeley_phishing_2024_phishing_only": {
+      "overall": {
+        "rows": 53536,
+        "row_share_pct": 7.3116,
+        "registrable_domains": 8909,
+        "domain_share_pct": 2.8842,
+        "legitimate_0": 0,
+        "phishing_1": 53536,
+        "legitimate_pct": 0.0,
+        "phishing_pct": 100.0
+      },
+      "by_split": {
+        "train": {
+          "rows": 36511,
+          "row_share_pct": 68.199,
+          "registrable_domains": 6391,
+          "domain_share_pct": 71.7364,
+          "legitimate_0": 0,
+          "phishing_1": 36511,
+          "legitimate_pct": 0.0,
+          "phishing_pct": 100.0
+        },
+        "val": {
+          "rows": 7011,
+          "row_share_pct": 13.0959,
+          "registrable_domains": 1273,
+          "domain_share_pct": 14.2889,
+          "legitimate_0": 0,
+          "phishing_1": 7011,
+          "legitimate_pct": 0.0,
+          "phishing_pct": 100.0
+        },
+        "test": {
+          "rows": 10014,
+          "row_share_pct": 18.7052,
+          "registrable_domains": 1245,
+          "domain_share_pct": 13.9746,
+          "legitimate_0": 0,
+          "phishing_1": 10014,
+          "legitimate_pct": 0.0,
+          "phishing_pct": 100.0
+        }
+      }
+    },
+    "uci_967_phiusiil": {
+      "overall": {
+        "rows": 229178,
+        "row_share_pct": 31.2996,
+        "registrable_domains": 173490,
+        "domain_share_pct": 56.1658,
+        "legitimate_0": 133177,
+        "phishing_1": 96001,
+        "legitimate_pct": 58.1107,
+        "phishing_pct": 41.8893
+      },
+      "by_split": {
+        "train": {
+          "rows": 149675,
+          "row_share_pct": 65.3095,
+          "registrable_domains": 122156,
+          "domain_share_pct": 70.411,
+          "legitimate_0": 93489,
+          "phishing_1": 56186,
+          "legitimate_pct": 62.4613,
+          "phishing_pct": 37.5387
+        },
+        "val": {
+          "rows": 41016,
+          "row_share_pct": 17.897,
+          "registrable_domains": 25709,
+          "domain_share_pct": 14.8187,
+          "legitimate_0": 19910,
+          "phishing_1": 21106,
+          "legitimate_pct": 48.542,
+          "phishing_pct": 51.458
+        },
+        "test": {
+          "rows": 38487,
+          "row_share_pct": 16.7935,
+          "registrable_domains": 25625,
+          "domain_share_pct": 14.7703,
+          "legitimate_0": 19778,
+          "phishing_1": 18709,
+          "legitimate_pct": 51.3888,
+          "phishing_pct": 48.6112
+        }
+      }
+    }
+  }
+}
