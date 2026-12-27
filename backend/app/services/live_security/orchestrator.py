@@ -132,6 +132,10 @@ class LiveSecurityOrchestrator:
                     limits=self._limits,
                 ),
             ]
+            if settings.cloudflare_security_enabled:
+                from .threat_intelligence.cloudflare import CloudflareSecurityAdapter
+
+                adapters.append(CloudflareSecurityAdapter(shared_http, self._limits))
             self._threat_intel = ThreatIntelligenceService(
                 enabled=settings.threat_intel_enabled,
                 adapters=adapters,

@@ -45,7 +45,7 @@ const CHECK_DESCRIPTORS: readonly CheckDescriptor[] = [
   {
     key: "threat_intelligence",
     label: "External threat intelligence",
-    description: "Shares the URL with enabled providers only after separate consent.",
+    description: "Checks reputation with an external provider after separate consent.",
   },
 ];
 

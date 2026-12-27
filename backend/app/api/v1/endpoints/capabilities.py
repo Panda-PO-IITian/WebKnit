@@ -108,6 +108,14 @@ def get_capabilities(
         ),
     ]
 
+    if s.cloudflare_security_enabled:
+        providers.append(ThreatIntelProviderCapability(
+            provider_id="cloudflare_security", provider_name="Cloudflare Security DNS",
+            threat_categories=["phishing", "malware_distribution"], adapter_implemented=True,
+            enabled_in_config=ti_enabled, credentials_configured=False, available=ti_enabled,
+            status_note="Checks hostname reputation only. No API key required.",
+        ))
+
     any_ti_provider_avail = any(p.available for p in providers)
     ti_unavailable_reason: str | None = None
     if not ti_enabled:

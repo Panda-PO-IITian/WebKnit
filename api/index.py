@@ -19,5 +19,5 @@ app = create_app(Settings(
     enable_active_checks=True,
     enable_html_inspection=True,
     threat_intel_enabled=True,
-    phishtank_enabled=True,
+    cloudflare_security_enabled=True,
 ))

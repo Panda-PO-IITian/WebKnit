@@ -38,3 +38,27 @@ def test_production_scan_modes():
         dns.assert_called_once()
         rdap.assert_called_once()
         assert response.json()["live_security"]["rdap"]["status"] == "timeout"
+
+
+def test_security_dns_discloses_only_hostname():
+    import json
+    from unittest.mock import Mock
+    from backend.app.services.live_security.threat_intelligence.cloudflare import CloudflareSecurityAdapter
+    from backend.app.services.live_security.timeout_policy import LiveCheckLimits
+
+    client = Mock()
+    adapter = CloudflareSecurityAdapter(client, LiveCheckLimits())
+    response = client.fetch_single_url.return_value
+    response.status_code = 200
+    for address, expected in [("1.1.1.1", "no_match"), ("0.0.0.0", "unverified_match")]:
+        response.body = json.dumps({"Status": 0, "Answer": [{"type": 1, "data": address}]}).encode()
+        record = adapter.lookup_url("https://example.org/private?query=secret")
+        assert record.status == expected
+        assert client.fetch_single_url.call_args.args == (
+            "https://security.cloudflare-dns.com/dns-query?name=example.org&type=A",
+        )
+    response.status_code = 403
+    assert adapter.lookup_url("https://example.org").status == "unavailable"
+    client.fetch_single_url.reset_mock()
+    assert adapter.lookup_url("https://127.0.0.1").status == "unsupported_lookup"
+    client.fetch_single_url.assert_not_called()

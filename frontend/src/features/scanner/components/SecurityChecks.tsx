@@ -145,7 +145,7 @@ export function SecurityChecks({ slots, liveSecurity }: SecurityChecksProps) {
 
               {showProviders && liveSecurity && (
                 <div className={styles.providerSublist}>
-                  {liveSecurity.threat_intelligence.provider_results.map((pr) => {
+                  {liveSecurity.threat_intelligence.provider_results.filter(p => p.status !== "disabled" && p.status !== "missing_credentials").map((pr) => {
                     const pStatus = formatProviderItemStatus(pr);
                     return (
                       <div key={pr.provider_id} className={styles.providerSubItem}>

@@ -198,8 +198,9 @@ class ThreatIntelligenceService:
                 self._cache.set(cache_key, rec, ttl_seconds=rec.cache_ttl_seconds)
             summaries.append(_record_to_summary(rec))
 
+        usable = any(p.status in {"match", "no_match", "unverified_match", "stale_match"} for p in summaries)
         return ThreatIntelCheckResult(
-            status="completed",
+            status="completed" if usable else "unavailable",
             consent_granted=True,
             providers_contacted=contacted,
             provider_results=summaries,
@@ -346,6 +347,8 @@ class ThreatIntelligenceService:
                         scope=scope,
                         freshness="stale" if pr.status == "stale_match" else "unverified",
                         description=(
+                            "The security resolver returned a blocking address for this hostname. This is an unverified signal."
+                            if pr.provider_id == "cloudflare_security" else
                             f"{pr.provider_name} has a historical or unverified listing for this URL, "
                             "which is not fresh authoritative confirmation."
                         ),
@@ -374,7 +377,7 @@ class ThreatIntelligenceService:
                         strength=None,
                         scope=scope,
                         freshness="cached_valid" if pr.from_cache else "fresh",
-                        description=f"No known match was found in {pr.provider_name}'s available data.",
+                        description="Cloudflare Security DNS returned a public address. This does not establish page safety." if pr.provider_id == "cloudflare_security" else f"No known match was found in {pr.provider_name}'s available data.",
                         details={
                             "provider_id": pr.provider_id,
                             "provider_name": pr.provider_name,

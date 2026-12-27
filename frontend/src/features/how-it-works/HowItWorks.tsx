@@ -58,7 +58,7 @@ const CAPABILITIES = [
   {
     title: "Optional security checks",
     description:
-      "Standard and batch scans stay offline. Advanced Scan can query DNS and registration services, contact the website or share the URL with a threat provider after separate consent.",
+      "Standard and batch scans stay offline. Advanced Scan can query DNS and registration services, contact the website or check reputation with an external provider after separate consent.",
     icon: Radar,
   },
   {

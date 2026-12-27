@@ -20,7 +20,7 @@ Press Enter for a Standard Scan. Open **Advanced Scan** to choose individual che
 
 - DNS sends the hostname to a resolver. RDAP queries registration information for the registrable domain.
 - TLS contacts the host to examine its certificate. Redirect and static page checks request the address and may follow redirects. The page check reads limited HTML without executing scripts.
-- External threat intelligence requires separate consent to send the URL to PhishTank. Sensitive parameters can block sharing. Provider limits and timeouts can cause partial results.
+- External threat intelligence requires separate consent to check the hostname with Cloudflare Security DNS. This filters domains associated with malware or phishing and cannot assess a specific page. Sensitive parameters can block sharing. Provider limits and timeouts can cause partial results.
 
 The API receives the submitted URL in every mode. Avoid private hostnames and addresses containing credentials, personal information or tokens. A missing result does not establish safety.
 

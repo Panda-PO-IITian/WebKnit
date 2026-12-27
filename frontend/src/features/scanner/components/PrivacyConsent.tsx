@@ -20,6 +20,8 @@ export function PrivacyConsent({
   sensitiveParameters,
   disabled = false,
 }: PrivacyConsentProps) {
+  const active = providers.filter(p => p.available);
+  const hostOnly = active.length === 1 && active[0].provider_id === "cloudflare_security";
   const anyProviderAvailable = providers.some((p) => p.available);
 
   return (
@@ -34,15 +36,14 @@ export function PrivacyConsent({
           data-testid="third-party-consent-checkbox"
         />
         <span>
-          I agree to share this web address with the enabled external security providers for a
-          threat lookup.
+          {hostOnly ? "I agree to share the hostname with Cloudflare Security DNS for this lookup."
+            : "I agree to share this web address with the enabled external security providers for a threat lookup."}
         </span>
       </label>
 
       <p className={styles.consentSubtext}>
-        When enabled and permitted by this server, the submitted address (without URL fragments) may
-        be sent to external threat-intelligence providers rather than staying exclusively inside
-        WebKnit.
+        {hostOnly ? "The path and query stay private for this check. A normal DNS answer cannot guarantee page safety."
+          : "The selected providers can receive the address without its fragment."}
       </p>
 
       {!consentChecked && (
@@ -72,7 +73,7 @@ export function PrivacyConsent({
 
       {providers.length > 0 && (
         <div className={styles.providerPills} aria-label="Configured threat intelligence providers">
-          {providers.map((provider) => (
+          {active.map((provider) => (
             <Badge
               key={provider.provider_id}
               tone={provider.available ? "info" : "neutral"}

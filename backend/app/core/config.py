@@ -87,6 +87,7 @@ class Settings(BaseSettings):
     enable_external_intel: bool = False  # Legacy alias retained; never auto-enables providers
 
     # External Threat-Intelligence Providers (ALL disabled by default; keys never logged/exposed)
+    cloudflare_security_enabled: bool = False
     phishtank_enabled: bool = False
     phishtank_api_key: str = Field(default="", repr=False)
     urlhaus_enabled: bool = False
