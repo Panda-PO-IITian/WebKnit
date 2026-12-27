@@ -92,19 +92,9 @@ export function AdvancedScanOptions({
     <div className={styles.advancedWrap}>
       <Accordion
         title="Advanced Scan"
-        subtitle={
-          selectedCount > 0
-            ? `${selectedCount} optional check${selectedCount === 1 ? "" : "s"} selected`
-            : "Choose optional security checks for this scan"
-        }
+        subtitle="Choose optional security checks for this scan"
         icon={<SlidersHorizontal size={17} aria-hidden="true" color="#356DF3" />}
-        badge={
-          selectedCount > 0 ? (
-            <Badge tone="info">{selectedCount} selected</Badge>
-          ) : (
-            <Badge tone="neutral">Offline default</Badge>
-          )
-        }
+        badge={selectedCount > 0 ? <Badge tone="info">{selectedCount} selected</Badge> : null}
         open={open}
         onToggle={onToggleOpen}
         triggerTestId="advanced-options-toggle"

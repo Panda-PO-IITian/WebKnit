@@ -85,10 +85,12 @@ it("only requests domain checks for the explicit Advanced Scan submission", asyn
   const button = screen.getByTestId("advanced-options-toggle");
   await waitFor(() => expect(button).toBeEnabled());
   const input = screen.getByLabelText(/Web address to inspect/i);
+  expect(button).not.toHaveTextContent(/offline default/i);
   await user.type(input, "example.org/");
   await user.click(button);
   expect(payloads).toHaveLength(0);
   await user.click(screen.getByTestId("live-check-rdap"));
+  expect(button).toHaveTextContent("1 selected");
   await user.click(screen.getByText("Run Advanced Scan"));
   await waitFor(() => expect(payloads).toHaveLength(1));
   expect(payloads[0]).toEqual({
