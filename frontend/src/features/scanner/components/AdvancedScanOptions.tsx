@@ -99,7 +99,7 @@ export function AdvancedScanOptions({
         onToggle={onToggleOpen}
         triggerTestId="advanced-options-toggle"
       >
-        {!capabilities && <p role="status">Check availability could not be confirmed. Try again shortly.</p>}
+        {!capabilities && <p role="status">Checks unlock when the scanner confirms availability. You can keep editing the address.</p>}
         <div className={styles.checksGrid}>
           {CHECK_DESCRIPTORS.map((item) => {
             const checked = options[item.key];

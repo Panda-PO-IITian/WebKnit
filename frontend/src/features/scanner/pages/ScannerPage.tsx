@@ -35,7 +35,7 @@ function SectionFallback() {
 
 export function ScannerPage() {
   const { showToast } = useToast();
-  const { capabilities, backendReachable } = useCapabilities();
+  const { capabilities, backendReachable, retry } = useCapabilities();
   const { entries, addScanResult, clearHistory } = useRecentScans();
 
   const [mode, setMode] = useState<"single" | "batch">("single");
@@ -189,6 +189,7 @@ export function ScannerPage() {
         onChangeBatchText={setBatchText}
         capabilities={capabilities}
         backendReachable={backendReachable}
+        onRetry={retry}
         isScanning={isScanning}
         onSubmitSingle={handleSubmitSingle}
         onSubmitBatch={handleSubmitBatch}

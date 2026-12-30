@@ -14,6 +14,7 @@ export interface ScannerHeroProps {
   onChangeBatchText: (next: string) => void;
   capabilities: CapabilitiesResponse | null;
   backendReachable: boolean | null;
+  onRetry?: () => void;
   isScanning: boolean;
   onSubmitSingle: (url: string, checks?: LiveCheckOptions, consent?: boolean) => void;
   onSubmitBatch: (urls: string[]) => void;
@@ -29,6 +30,7 @@ export function ScannerHero({
   onChangeBatchText,
   capabilities,
   backendReachable,
+  onRetry,
   isScanning,
   onSubmitSingle,
   onSubmitBatch,
@@ -101,13 +103,19 @@ export function ScannerHero({
               <div className={styles.modeStatusPill} aria-live="polite">
                 <span
                   className={`${styles.statusDot} ${
-                    backendReachable === false ? styles.statusDotOffline : styles.statusDotOk
+                    backendReachable !== true ? styles.statusDotOffline : styles.statusDotOk
                   }`}
                   aria-hidden="true"
                 />
-                {backendReachable === false
-                  ? "Backend API unreachable"
-                  : "Offline analysis active"}
+                {backendReachable === null ? "Connecting to scanner…" : backendReachable ? (
+                  "Offline analysis active"
+                ) : (
+                  <>Checks unavailable
+                    <button type="button" style={{textDecoration:"underline",cursor:"pointer"}} onClick={onRetry}>
+                      Retry connection
+                    </button>
+                  </>
+                )}
               </div>
             </div>
 

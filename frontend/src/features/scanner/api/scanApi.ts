@@ -41,7 +41,7 @@ export function fetchCapabilities(signal?: AbortSignal): Promise<CapabilitiesRes
   return apiRequest<CapabilitiesResponse>("/api/v1/capabilities", {
     method: "GET",
     signal,
-    timeoutMs: 8_000,
+    timeoutMs: 20_000,
   });
 }
 
